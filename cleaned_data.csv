@@ -1,0 +1,151 @@
+Order_ID,Order_Date,Customer_ID,Product,Category,Quantity,Unit_Price,Total_Sales,City,Payment_Mode
+ORD0001,2025-11-24,CUST1029,Laptop,Electronics,1.0,45000.0,45000.0,Thane,Upi
+ORD0002,2025-10-07,CUST1012,Laptop,Electronics,7.0,40500.0,283500.0,Mumbai,Card
+ORD0003,2025-09-16,CUST1070,Laptop,Accessories,1.0,500.0,500.0,Pune,Card
+ORD0004,2025-08-18,CUST1055,Mouse,Accessories,5.0,450.0,2250.0,Thane,Cash
+ORD0005,2025-03-21,Unknown,Phone,Electronics,6.0,16200.0,97200.0,Mumbai,Cash
+ORD0006,2025-06-26,CUST1059,Mouse,Gadgets,5.0,450.0,2250.0,Pune,Upi
+ORD0007,2025-07-13,CUST1025,Laptop,Gadgets,5.0,45000.0,225000.0,Mumbai,Upi
+ORD0008,2025-01-24,CUST1030,Monitor,Electronics,4.0,12000.0,48000.0,Mumbai,Net Banking
+ORD0009,2025-05-23,CUST1046,Keyboard,Electronics,6.0,900.0,5400.0,Unknown,Cash
+ORD0010,2025-02-06,CUST1060,Mouse,Accessories,3.0,500.0,1500.0,Thane,Cash
+ORD0011,2025-11-24,CUST1030,Monitor,Electronics,4.0,12000.0,48000.0,Mumbai,Cash
+ORD0012,2025-07-25,CUST1041,Headphones,Electronics,2.0,12000.0,3000.0,Ulhasnagar,Net Banking
+ORD0013,2025-07-22,CUST1018,Monitor,Electronics,8.0,12000.0,96000.0,Kalyan,Cash
+ORD0014,2025-10-11,CUST1018,Keyboard,Gadgets,7.0,900.0,6300.0,Thane,Net Banking
+ORD0015,2025-02-16,CUST1021,Tablet,Gadgets,1.0,13500.0,13500.0,Thane,Net Banking
+ORD0016,2025-11-02,CUST1060,Phone,Gadgets,7.0,49500.0,346500.0,Ulhasnagar,Cash
+ORD0017,2025-10-11,CUST1069,Tablet,Accessories,1.0,13500.0,13500.0,Pune,Cash
+ORD0018,2025-02-27,Unknown,Headphones,Gadgets,7.0,1500.0,10500.0,Dombivli,Cash
+ORD0019,2025-09-14,CUST1039,Tablet,Gadgets,3.0,13500.0,40500.0,Pune,Card
+ORD0020,2025-03-20,CUST1042,Headphones,Accessories,3.0,1350.0,4050.0,Ulhasnagar,Upi
+ORD0021,2025-02-27,CUST1031,Headphones,Gadgets,5.0,1500.0,7500.0,Mumbai,Upi
+ORD0022,2025-02-13,CUST1017,Monitor,Electronics,8.0,10800.0,86400.0,Ulhasnagar,Net Banking
+ORD0023,2025-10-09,CUST1070,Phone,Gadgets,5.0,19800.0,99000.0,Thane,Card
+ORD0024,2025-06-09,CUST1058,Keyboard,Electronics,4.0,990.0,5940.0,Ulhasnagar,Card
+ORD0025,2025-04-26,CUST1071,Laptop,Electronics,6.0,40500.0,243000.0,Ulhasnagar,Card
+ORD0026,2025-01-04,CUST1005,Laptop,Accessories,1.0,45000.0,45000.0,Mumbai,Upi
+ORD0027,2025-09-21,CUST1070,Phone,Electronics,5.0,19800.0,99000.0,Thane,Net Banking
+ORD0028,2025-05-05,CUST1013,Tablet,Electronics,8.0,16500.0,132000.0,Thane,Net Banking
+ORD0029,2025-07-01,CUST1007,Keyboard,Gadgets,7.0,990.0,6930.0,Pune,Upi
+ORD0030,2025-02-01,Unknown,Keyboard,Electronics,6.0,810.0,4860.0,Thane,Net Banking
+ORD0031,2025-03-13,CUST1032,Keyboard,Electronics,3.0,900.0,2700.0,Dombivli,Net Banking
+ORD0032,2025-10-09,CUST1031,Laptop,Electronics,1.0,40500.0,40500.0,Mumbai,Net Banking
+ORD0033,2025-09-06,CUST1022,Keyboard,Accessories,4.0,990.0,3960.0,Mumbai,Upi
+ORD0034,2025-07-19,CUST1072,Headphones,Gadgets,8.0,1500.0,12000.0,Dombivli,Net Banking
+ORD0035,2025-03-21,CUST1075,Phone,Gadgets,5.0,18000.0,90000.0,Mumbai,Upi
+ORD0036,2025-06-10,CUST1068,Laptop,Electronics,1.0,49500.0,49500.0,Unknown,Upi
+ORD0037,2025-09-18,CUST1009,Laptop,Gadgets,3.0,40500.0,121500.0,Ulhasnagar,Card
+ORD0038,2025-07-26,CUST1011,Laptop,Accessories,4.0,40500.0,162000.0,Ulhasnagar,Cash
+ORD0039,2025-05-14,CUST1051,Headphones,Electronics,6.0,18000.0,108000.0,Kalyan,Cash
+ORD0040,2025-08-23,CUST1080,Headphones,Gadgets,2.0,1350.0,2700.0,Dombivli,Upi
+ORD0041,2025-02-07,CUST1045,Mouse,Electronics,4.0,500.0,2000.0,Thane,Card
+ORD0042,2025-07-09,CUST1039,Headphones,Gadgets,3.0,1650.0,4950.0,Ulhasnagar,Upi
+ORD0043,2025-10-11,CUST1015,Headphones,Electronics,2.0,1500.0,3000.0,Kalyan,Card
+ORD0044,2025-05-20,Unknown,Headphones,Gadgets,4.0,1500.0,6000.0,Thane,Net Banking
+ORD0045,2025-05-09,CUST1055,Tablet,Accessories,1.0,13500.0,13500.0,Pune,Upi
+ORD0046,2025-01-02,CUST1057,Headphones,Gadgets,3.0,1500.0,4500.0,Thane,Net Banking
+ORD0047,2025-10-15,CUST1020,Laptop,Gadgets,2.0,40500.0,81000.0,Pune,Upi
+ORD0048,2025-10-11,CUST1006,Mouse,Accessories,3.0,550.0,1650.0,Thane,Cash
+ORD0049,2025-01-21,CUST1014,Headphones,Accessories,4.0,1500.0,6000.0,Pune,Net Banking
+ORD0050,2025-11-14,CUST1023,Monitor,Accessories,3.0,12000.0,36000.0,Thane,Upi
+ORD0051,2025-04-02,CUST1032,Monitor,Accessories,6.0,13200.0,79200.0,Pune,Card
+ORD0052,2025-02-25,CUST1026,Keyboard,Accessories,1.0,12000.0,990.0,Thane,Cash
+ORD0053,2025-06-06,CUST1025,Tablet,Accessories,4.0,15000.0,60000.0,Mumbai,Cash
+ORD0054,2025-05-23,CUST1066,Tablet,Accessories,2.0,15000.0,30000.0,Kalyan,Cash
+ORD0055,2025-01-15,CUST1034,Laptop,Electronics,5.0,45000.0,225000.0,Ulhasnagar,Upi
+ORD0056,2025-11-02,CUST1078,Keyboard,Gadgets,6.0,900.0,5400.0,Dombivli,Upi
+ORD0057,2025-07-17,CUST1056,Mouse,Electronics,4.0,500.0,2000.0,Mumbai,Card
+ORD0058,2025-07-06,CUST1041,Keyboard,Gadgets,2.0,900.0,1800.0,Ulhasnagar,Upi
+ORD0059,2025-06-03,Unknown,Mouse,Gadgets,5.0,550.0,2750.0,Kalyan,Cash
+ORD0060,2025-10-11,CUST1049,Phone,Gadgets,4.0,19800.0,79200.0,Pune,Card
+ORD0061,2025-11-12,CUST1001,Mouse,Accessories,5.0,550.0,2750.0,Ulhasnagar,Cash
+ORD0062,2025-04-18,CUST1057,Keyboard,Gadgets,6.0,990.0,5940.0,Dombivli,Card
+ORD0063,2025-09-19,CUST1066,Keyboard,Gadgets,3.0,810.0,2430.0,Kalyan,Cash
+ORD0064,2025-02-17,CUST1026,Tablet,Electronics,4.0,15000.0,60000.0,Thane,Upi
+ORD0065,2025-01-24,CUST1054,Phone,Gadgets,8.0,16200.0,129600.0,Dombivli,Card
+ORD0066,2025-07-16,CUST1001,Keyboard,Electronics,7.0,900.0,6300.0,Thane,Net Banking
+ORD0067,2025-04-23,CUST1032,Phone,Electronics,8.0,16200.0,129600.0,Unknown,Net Banking
+ORD0068,2025-03-10,CUST1079,Tablet,Gadgets,8.0,15000.0,120000.0,Dombivli,Net Banking
+ORD0069,2025-10-08,CUST1034,Keyboard,Electronics,3.0,990.0,2970.0,Dombivli,Cash
+ORD0070,2025-09-24,CUST1010,Keyboard,Gadgets,4.0,900.0,3600.0,Dombivli,Cash
+ORD0071,2025-05-01,CUST1011,Headphones,Electronics,6.0,1500.0,9000.0,Ulhasnagar,Card
+ORD0072,2025-04-29,CUST1054,Keyboard,Accessories,3.0,900.0,2700.0,Mumbai,Cash
+ORD0073,2025-10-05,Unknown,Keyboard,Accessories,7.0,810.0,5670.0,Thane,Upi
+ORD0074,2025-10-22,CUST1039,Keyboard,Accessories,8.0,810.0,6480.0,Kalyan,Net Banking
+ORD0075,2025-10-03,CUST1035,Monitor,Accessories,4.0,13200.0,52800.0,Thane,Net Banking
+ORD0076,2025-01-15,CUST1022,Keyboard,Accessories,6.0,990.0,5940.0,Pune,Card
+ORD0077,2025-11-15,CUST1073,Mouse,Gadgets,1.0,550.0,550.0,Ulhasnagar,Upi
+ORD0078,2025-02-12,CUST1024,Monitor,Electronics,4.0,12000.0,84000.0,Dombivli,Cash
+ORD0079,2025-07-14,CUST1044,Headphones,Accessories,4.0,1650.0,6600.0,Kalyan,Cash
+ORD0080,2025-08-04,CUST1070,Headphones,Electronics,2.0,1650.0,3300.0,Mumbai,Cash
+ORD0081,2025-04-25,CUST1032,Monitor,Electronics,2.0,10800.0,21600.0,Mumbai,Upi
+ORD0082,2025-11-15,CUST1015,Phone,Gadgets,4.0,12000.0,72000.0,Dombivli,Card
+ORD0083,2025-08-27,CUST1078,Monitor,Gadgets,5.0,12000.0,60000.0,Thane,Upi
+ORD0084,2025-03-25,CUST1074,Headphones,Gadgets,2.0,1350.0,2700.0,Kalyan,Net Banking
+ORD0085,2025-07-23,CUST1032,Monitor,Electronics,4.0,10800.0,43200.0,Ulhasnagar,Cash
+ORD0086,2025-11-04,CUST1069,Tablet,Accessories,2.0,13500.0,27000.0,Kalyan,Cash
+ORD0087,2025-02-05,CUST1063,Mouse,Electronics,6.0,450.0,2700.0,Dombivli,Net Banking
+ORD0088,2025-07-05,CUST1023,Monitor,Gadgets,8.0,12000.0,96000.0,Dombivli,Cash
+ORD0089,2025-11-12,CUST1076,Tablet,Accessories,8.0,16500.0,132000.0,Dombivli,Cash
+ORD0090,2025-05-06,Unknown,Tablet,Accessories,2.0,15000.0,30000.0,Dombivli,Net Banking
+ORD0091,2025-06-22,CUST1063,Laptop,Electronics,8.0,45000.0,360000.0,Thane,Cash
+ORD0092,2025-05-13,CUST1002,Headphones,Gadgets,5.0,1500.0,7500.0,Ulhasnagar,Credit Card
+ORD0093,2025-02-13,CUST1031,Phone,Gadgets,7.0,19800.0,138600.0,Ulhasnagar,Net Banking
+ORD0094,2025-11-27,CUST1012,Monitor,Accessories,8.0,13200.0,105600.0,Mumbai,Card
+ORD0095,2025-07-27,CUST1075,Monitor,Accessories,4.0,12000.0,48000.0,Unknown,Net Banking
+ORD0096,2025-10-11,CUST1071,Mouse,Accessories,6.0,550.0,3300.0,Pune,Cash
+ORD0097,2025-08-21,CUST1016,Headphones,Gadgets,5.0,1500.0,7500.0,Thane,Card
+ORD0098,2025-06-11,CUST1062,Laptop,Accessories,3.0,45000.0,135000.0,Thane,Cash
+ORD0099,2025-02-21,CUST1047,Tablet,Electronics,4.0,15000.0,60000.0,Thane,Cash
+ORD0100,2025-01-08,CUST1007,Monitor,Gadgets,3.0,12000.0,36000.0,Mumbai,Cash
+ORD0101,2025-03-06,CUST1074,Monitor,Accessories,8.0,10800.0,86400.0,Mumbai,Net Banking
+ORD0102,2025-09-03,CUST1033,Keyboard,Accessories,-3.0,900.0,5400.0,Mumbai,Upi
+ORD0103,2025-02-03,CUST1007,Keyboard,Electronics,8.0,810.0,6480.0,Ulhasnagar,Card
+ORD0104,2025-10-16,Unknown,Headphones,Accessories,2.0,1500.0,3000.0,Mumbai,Card
+ORD0105,2025-09-25,CUST1076,Keyboard,Accessories,8.0,990.0,7920.0,Kalyan,Cash
+ORD0106,2025-10-19,CUST1028,Mouse,Accessories,1.0,450.0,450.0,Thane,Upi
+ORD0107,2025-03-22,CUST1001,Phone,Accessories,3.0,16200.0,48600.0,Thane,Net Banking
+ORD0108,2025-11-01,CUST1037,Keyboard,Gadgets,5.0,810.0,4050.0,Thane,Cash
+ORD0109,2025-08-21,CUST1076,Laptop,Gadgets,4.0,45000.0,180000.0,Pune,Card
+ORD0110,2025-08-06,CUST1019,Laptop,Electronics,4.0,45000.0,180000.0,Kalyan,Upi
+ORD0111,2025-03-26,CUST1016,Tablet,Accessories,5.0,15000.0,75000.0,Dombivli,Cash
+ORD0112,2025-07-26,CUST1077,Headphones,Electronics,8.0,12000.0,13200.0,Mumbai,Net Banking
+ORD0113,2025-06-15,CUST1030,Mouse,Gadgets,5.0,450.0,2250.0,Mumbai,Upi
+ORD0114,2025-05-18,CUST1067,Mouse,Gadgets,1.0,500.0,500.0,Dombivli,Net Banking
+ORD0115,2025-05-23,CUST1061,Phone,Accessories,7.0,19800.0,138600.0,Mumbai,Net Banking
+ORD0116,2025-06-20,CUST1053,Headphones,Gadgets,2.0,1500.0,3000.0,Kalyan,Net Banking
+ORD0117,2025-05-28,CUST1012,Monitor,Accessories,7.0,-250.0,75600.0,Dombivli,Cash
+ORD0118,2025-06-15,CUST1070,Laptop,Accessories,7.0,40500.0,283500.0,Pune,Net Banking
+ORD0119,2025-01-28,CUST1057,Phone,Electronics,6.0,19800.0,118800.0,Pune,Card
+ORD0120,2025-05-17,Unknown,Mouse,Electronics,3.0,500.0,1500.0,Dombivli,Upi
+ORD0121,2025-11-19,CUST1071,Mouse,Electronics,4.0,500.0,2000.0,Kalyan,Net Banking
+ORD0122,2025-02-17,CUST1020,Phone,Accessories,2.0,19800.0,39600.0,Mumbai,Cash
+ORD0123,2025-09-18,CUST1061,Monitor,Electronics,5.0,13200.0,66000.0,Dombivli,Net Banking
+ORD0124,2025-10-10,CUST1066,Phone,Gadgets,7.0,18000.0,126000.0,Ulhasnagar,Card
+ORD0125,2025-02-05,CUST1035,Headphones,Electronics,7.0,1500.0,10500.0,Ulhasnagar,Cash
+ORD0126,2025-06-02,CUST1069,Tablet,Accessories,8.0,15000.0,120000.0,Dombivli,Cash
+ORD0127,2025-06-20,CUST1025,Mouse,Gadgets,7.0,550.0,3850.0,Kalyan,Card
+ORD0128,2025-10-20,CUST1041,Keyboard,Gadgets,4.0,990.0,3960.0,Mumbai,Net Banking
+ORD0129,2025-07-15,CUST1017,Keyboard,Gadgets,3.0,990.0,2970.0,Unknown,Cash
+ORD0130,2025-02-21,CUST1059,Tablet,Electronics,8.0,13500.0,108000.0,Ulhasnagar,Card
+ORD0131,2025-07-29,CUST1034,Tablet,Accessories,3.0,13500.0,40500.0,Dombivli,Net Banking
+ORD0132,2025-02-11,CUST1063,Tablet,Gadgets,6.0,16500.0,99000.0,Kalyan,Upi
+ORD0133,2025-11-13,CUST1012,Laptop,Accessories,4.0,45000.0,180000.0,Thane,Upi
+ORD0134,2025-11-21,CUST1039,Monitor,Electronics,2.0,13200.0,26400.0,Thane,Upi
+ORD0135,2025-06-16,CUST1048,Tablet,Accessories,1.0,15000.0,15000.0,Kalyan,Card
+ORD0136,2025-05-06,CUST1023,Mouse,Electronics,7.0,500.0,3500.0,Thane,Net Banking
+ORD0137,2025-11-14,CUST1019,Monitor,Electronics,4.0,13200.0,52800.0,Ulhasnagar,Net Banking
+ORD0138,2025-11-23,Unknown,Headphones,Accessories,8.0,1500.0,12000.0,Pune,Cash
+ORD0139,2025-10-07,CUST1076,Phone,Accessories,2.0,19800.0,39600.0,Kalyan,Net Banking
+ORD0140,2025-05-09,CUST1062,Keyboard,Electronics,5.0,900.0,4500.0,Dombivli,Card
+ORD0141,2025-07-15,CUST1038,Mouse,Electronics,6.0,500.0,9999999.0,Pune,Net Banking
+ORD0142,2025-05-21,CUST1030,Laptop,Gadgets,1.0,49500.0,49500.0,Kalyan,Cash
+ORD0143,2025-04-23,CUST1018,Monitor,Gadgets,4.0,12000.0,48000.0,Pune,Upi
+ORD0144,2025-11-18,CUST1005,Monitor,Gadgets,1.0,12000.0,12000.0,Dombivli,Cash
+ORD0145,2025-03-09,CUST1054,Laptop,Electronics,5.0,45000.0,225000.0,Pune,Card
+ORD0146,2025-03-09,CUST1033,Tablet,Accessories,6.0,15000.0,90000.0,Thane,Cash
+ORD0147,2025-06-23,CUST1019,Tablet,Electronics,2.0,16500.0,33000.0,Mumbai,Net Banking
+ORD0148,2025-10-13,CUST1034,Headphones,Gadgets,2.0,1650.0,3300.0,Mumbai,Upi
+ORD0149,2025-08-21,CUST1048,Headphones,Electronics,5.0,1650.0,8250.0,Pune,Card
+ORD0150,2025-08-30,CUST1009,Laptop,Gadgets,6.0,45000.0,270000.0,Pune,Net Banking
