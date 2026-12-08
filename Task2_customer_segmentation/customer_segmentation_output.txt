@@ -1,0 +1,56 @@
+CUSTOMER SEGMENTATION ANALYSIS
+
+Dataset Shape:
+(500, 15)
+
+Column Names:
+['Transaction_ID', 'Order_Date', 'Customer_ID', 'Customer_Name', 'Gender', 'Age', 'Product_Category', 'Product_Name', 'Quantity', 'Unit_Price', 'Discount', 'Total_Sales', 'City', 'Payment_Method', 'Order_Status']
+
+Missing Values:
+Transaction_ID       0
+Order_Date           5
+Customer_ID          3
+Customer_Name       13
+Gender              13
+Age                 20
+Product_Category     0
+Product_Name         0
+Quantity             0
+Unit_Price           0
+Discount             0
+Total_Sales          0
+City                14
+Payment_Method      12
+Order_Status         9
+dtype: int64
+
+Customer Summary:
+  Customer_ID  Total_Purchases  ...  Recency_Days Customer_Segment
+0    CUST1001                2  ...          45.0        Low Value
+1    CUST1002                2  ...         134.0     Medium Value
+2    CUST1003                1  ...         418.0        Low Value
+3    CUST1005                4  ...          70.0       High Value
+4    CUST1006                1  ...         637.0        Low Value
+5    CUST1007                3  ...          79.0     Medium Value
+6    CUST1008                2  ...          27.0       High Value
+7    CUST1009                2  ...         525.0     Medium Value
+8    CUST1010                3  ...         581.0     Medium Value
+9    CUST1011                2  ...         166.0       High Value
+
+[10 rows x 7 columns]
+
+Segment Count:
+Customer_Segment
+Medium Value    57
+Low Value       55
+High Value      55
+Name: count, dtype: int64
+
+Average Spending by Segment:
+Customer_Segment
+High Value      12868.060000
+Low Value        2073.926364
+Medium Value     6104.292105
+Name: Total_Spending, dtype: float64
+
+Customer Segmentation Analysis Completed!
