@@ -1,0 +1,501 @@
+Transaction_ID,Order_Date,Customer_ID,Customer_Name,Gender,Age,Product_Category,Product_Name,Quantity,Unit_Price,Discount,Total_Sales,City,Payment_Method,Order_Status
+TXN10001,2025-01-03,CUST1090,Nisha Iyer,Female,53,Electronics,Webcam,3,2080.00,0.00,6240.00,Mumbai,Wallet,Completed
+TXN10002,2025-01-03,CUST1136,Pooja Kulkarni,Female,54,Clothing,Hoodie,1,1401.00,0.00,1401.00,Chennai,Wallet,Completed
+TXN10003,2025-01-09,CUST1014,Neha Verma,Female,40,Electronics,Webcam,3,2268.00,0.00,6804.00,Pune,Credit Card,Completed
+TXN10004,2025-01-10,CUST1070,Suresh Kulkarni,Male,,Clothing,Kurta,2,845.00,0.00,1690.00,Kolkata,Credit Card,Completed
+TXN10005,2025-01-15,CUST1012,Varun Iyer,Male,23,Clothing,Kurta,1,836.00,0.20,668.80,Thane,Cash on Delivery,Completed
+TXN10006,2025-01-15,CUST1031,,Male,56,Electronics,Power Bank,1,1296.00,0.10,1166.40,Delhi,Debit Card,Completed
+TXN10007,2025-01-16,CUST1091,Aarti Desai,Female,61,Electronics,Webcam,2,2317.00,0.05,4402.30,Ahmedabad,UPI,Completed
+TXN10008,2025-01-16,CUST1104,Roshni Kulkarni,Female,28,Beauty & Personal Care,Perfume,2,1554.00,0.25,2331.00,Ahmedabad,Wallet,Completed
+TXN10009,2025-01-17,CUST1177,,Female,60,Sports & Fitness,Yoga Mat,1,798.00,0.05,758.10,Thane,UPI,Cancelled
+TXN10010,2025-01-22,CUST1087,Sanjay Shah,Male,22,Clothing,Denim Jeans,2,1400.00,0.10,2520.00,Lucknow,Cash on Delivery,Completed
+TXN10011,2025-01-23,CUST1166,Rahul Gupta,Male,37,Books & Stationery,Fountain Pen,1,468.00,0.00,468.00,Hyderabad,Cash on Delivery,Completed
+TXN10012,2025-01-26,CUST1161,Vikram Sharma,Male,44,Groceries,Peanut Butter,2,316.00,0.20,505.60,Bengaluru,Debit Card,Completed
+TXN10013,2025-01-27,CUST1161,Vikram Sharma,Male,44,Clothing,Hoodie,2,1304.00,0.00,2608.00,Bengaluru,UPI,Completed
+TXN10014,2025-01-27,CUST1080,Kavita Iyer,Female,32,Home & Kitchen,Non-Stick Pan,4,836.00,0.00,3344.00,Thane,Debit Card,Completed
+TXN10015,2025-01-30,CUST1119,Kavita Joshi,Female,47,Groceries,Basmati Rice 5kg,4,650.00,0.10,2340.00,Delhi,Credit Card,Completed
+TXN10016,2025-01-30,CUST1016,Vikram Kulkarni,Male,42,Home & Kitchen,Mixer Grinder,1,3618.00,0.10,3256.20,Pune,Cash on Delivery,Returned
+TXN10017,2025-01-30,CUST1135,Roshni Reddy,Female,23,Groceries,Olive Oil 1L,5,787.00,0.05,3738.25,Pune,Debit Card,Completed
+TXN10018,2025-02-01,CUST1162,Sneha Patil,Female,32,Beauty & Personal Care,Face Wash,2,244.00,0.05,463.60,,Net Banking,Returned
+TXN10234,2025-12-20,CUST1028,Aditya Sharma,,64,Groceries,Basmati Rice 5kg,4,689.00,0.20,2204.80,Pune,Debit Card,Completed
+TXN10019,2025-02-03,CUST1155,Vikram Mehta,Male,54,Sports & Fitness,Cricket Bat,3,1775.00,0.20,4260.00,Lucknow,Debit Card,Completed
+TXN10020,2025-02-04,CUST1034,Varun Mehta,Male,26,Groceries,Basmati Rice 5kg,1,633.00,0.15,538.05,,Debit Card,Pending
+TXN10021,2025-02-06,CUST1176,Sanjay Nair,Male,38,Sports & Fitness,Yoga Mat,2,828.00,0.05,1573.20,Mumbai,UPI,Completed
+TXN10022,2025-02-07,CUST1125,Nisha Nair,Female,41,Clothing,Denim Jeans,1,1421.00,0.15,1207.85,Mumbai,Debit Card,Shipped
+TXN10023,2025-02-08,CUST1135,Roshni Reddy,Female,23,Electronics,USB-C Charger,2,1077.00,0.10,1938.60,Pune,UPI,Shipped
+TXN10024,2025-02-10,CUST1160,Aarti Yadav,Female,28,Books & Stationery,Fountain Pen,1,524.00,0.05,497.80,Pune,Wallet,Completed
+TXN10025,2025-02-14,CUST1115,Karan Khan,Male,60,Clothing,Denim Jeans,4,1463.00,0.05,5559.40,Kolkata,Credit Card,Returned
+TXN10026,2025-02-14,CUST1113,Sneha Desai,Female,44,Home & Kitchen,Mixer Grinder,2,3497.00,0.05,6644.30,Hyderabad,UPI,Completed
+TXN10027,2025-02-16,CUST1065,Arjun Singh,Male,24,Electronics,Smartwatch,2,3770.00,0.00,7540.00,Ahmedabad,Net Banking,Completed
+TXN10028,2025-02-17,CUST1042,Pooja Chauhan,Female,44,Clothing,Kurta,2,851.00,0.20,1361.60,Pune,Credit Card,Completed
+TXN10029,2025-02-20,CUST1007,Neha Joshi,Female,39,Home & Kitchen,Bedsheet Set,1,1211.00,0.25,908.25,Mumbai,UPI,Cancelled
+TXN10030,2025-02-21,CUST1167,Meera Singh,Female,47,Clothing,Denim Jeans,1,1416.00,0.15,1203.60,Kolkata,UPI,Shipped
+TXN10031,2025-02-22,CUST1115,Karan Khan,Male,60,Groceries,Basmati Rice 5kg,1,599.00,0.00,599.00,Chennai,Credit Card,Shipped
+TXN10032,2025-02-23,CUST1061,Amit Joshi,Male,50,Clothing,Cotton T-Shirt,2,480.00,0.10,864.00,Pune,Cash on Delivery,Completed
+TXN10033,2025-02-27,CUST1138,Aditya Joshi,Male,40,Electronics,Earbuds,3,1534.00,0.00,4602.00,Jaipur,Credit Card,Completed
+TXN10034,2025-03-03,CUST1048,Aditya Singh,Male,21,Beauty & Personal Care,Face Wash,1,253.00,0.25,189.75,Chennai,Cash on Delivery,Completed
+TXN10035,2025-03-04,CUST1006,Varun Gupta,Male,62,Home & Kitchen,Bedsheet Set,1,1112.00,0.05,1056.40,Bengaluru,Credit Card,Completed
+TXN10036,2025-03-04,CUST1062,Anjali Reddy,Female,41,Beauty & Personal Care,Face Wash,3,264.00,0.00,792.00,Delhi,Debit Card,Pending
+TXN10037,2025-03-06,CUST1045,,Male,64,Books & Stationery,Backpack,2,1315.00,0.00,2630.00,Delhi,Cash on Delivery,Returned
+TXN10038,2025-03-07,CUST1010,Anjali Iyer,Female,58,Clothing,Cotton T-Shirt,4,530.00,0.00,2120.00,Chennai,Credit Card,Pending
+TXN10039,2025-03-09,CUST1122,Varun Patil,Male,19,Clothing,Running Shoes,1,2385.00,0.15,2027.25,Delhi,UPI,Completed
+TXN10040,2025-03-10,CUST1103,Isha Kulkarni,Female,57,Beauty & Personal Care,Perfume,1,1569.00,0.10,1412.10,Jaipur,Cash on Delivery,Completed
+TXN10041,2025-03-12,CUST1022,Kavita Reddy,Female,26,Beauty & Personal Care,Face Wash,6,248.00,0.00,1488.00,Bengaluru,,
+TXN10042,2025-03-12,CUST1076,Harsh Gupta,Male,29,Clothing,Kurta,1,943.00,0.05,895.85,Nashik,Cash on Delivery,Cancelled
+TXN10043,2025-03-13,CUST1158,Roshni Shah,Female,37,Toys & Games,RC Car,3,1655.00,0.00,4965.00,Hyderabad,Credit Card,Completed
+TXN10044,2025-03-17,CUST1174,Aarti Singh,,28,Electronics,Wireless Mouse,2,661.00,0.15,1123.70,Delhi,UPI,Shipped
+TXN10045,2025-03-17,CUST1094,Meera Kulkarni,Female,46,Home & Kitchen,Dinner Set,1,1758.00,0.05,1670.10,Kolkata,Credit Card,Completed
+TXN10046,,CUST1036,Suresh Iyer,Male,43,Groceries,Almonds 500g,1,536.00,0.25,402.00,Surat,UPI,Completed
+TXN10047,2025-03-19,CUST1144,Meera Verma,Female,45,Electronics,Webcam,2,2126.00,0.25,3189.00,Surat,Net Banking,Completed
+TXN10048,2025-03-22,CUST1032,Amit Verma,Male,37,Electronics,Wireless Mouse,4,700.00,0.05,2660.00,Pune,Debit Card,Pending
+TXN10049,2025-03-24,CUST1082,Kavita Desai,Female,61,Beauty & Personal Care,Face Wash,1,254.00,0.00,254.00,Surat,Cash on Delivery,Shipped
+TXN10050,2025-03-24,CUST1045,Rahul Desai,Male,64,Books & Stationery,Desk Organizer,6,383.00,0.15,1953.30,Delhi,Credit Card,Completed
+TXN10051,2025-03-29,CUST1147,Rohan Joshi,Male,65,Home & Kitchen,Dinner Set,4,1791.00,0.00,7164.00,Bengaluru,Cash on Delivery,Completed
+TXN10052,2025-04-03,CUST1106,Isha Chauhan,Female,58,Books & Stationery,Desk Organizer,6,372.00,0.10,2008.80,Pune,Debit Card,Completed
+TXN10053,2025-04-03,CUST1142,Isha Sharma,Female,23,Beauty & Personal Care,Moisturizer,1,475.00,0.10,427.50,Thane,Credit Card,Completed
+TXN10054,2025-04-03,CUST1042,Pooja Chauhan,Female,44,Clothing,Running Shoes,5,2401.00,0.10,10804.50,Pune,UPI,Completed
+TXN10055,2025-04-04,CUST1142,Isha Sharma,Female,23,Clothing,Running Shoes,2,2435.00,0.10,4383.00,Delhi,Wallet,Completed
+TXN10056,2025-04-04,CUST1169,Karan Khan,Male,56,Groceries,Peanut Butter,5,293.00,0.00,1465.00,Mumbai,Wallet,Shipped
+TXN10057,2025-04-06,CUST1068,Amit Shah,Male,35,Beauty & Personal Care,Sunscreen SPF50,2,397.00,0.05,754.30,Mumbai,UPI,Returned
+TXN10058,2025-04-06,CUST1124,Aditya Singh,Male,54,Clothing,Running Shoes,2,2482.00,0.10,4467.60,Lucknow,,Completed
+TXN10059,2025-04-08,CUST1088,Shweta Khan,Female,60,Groceries,Green Tea Box,1,268.00,0.25,201.00,Thane,Credit Card,Shipped
+TXN10060,2025-04-09,CUST1132,Aarti Kulkarni,Female,63,Groceries,Green Tea Box,1,240.00,0.05,228.00,Mumbai,UPI,Returned
+TXN10061,2025-04-10,CUST1158,Roshni Shah,Female,37,Home & Kitchen,Water Bottle,5,372.00,0.15,1581.00,Hyderabad,UPI,Returned
+TXN10062,2025-04-10,CUST1120,Sneha Shah,Female,34,Groceries,Green Tea Box,1,251.00,0.05,238.45,Thane,UPI,Completed
+TXN10063,2025-04-11,CUST1013,Karan Nair,Male,47,Electronics,Smartwatch,4,3595.00,0.10,12942.00,Chennai,UPI,Completed
+TXN10064,2025-04-12,CUST1035,Arjun Shah,Male,31,Sports & Fitness,Cricket Bat,1,2008.00,0.05,1907.60,Ulhasnagar,UPI,Completed
+TXN10065,2025-04-12,CUST1019,,Male,31,Home & Kitchen,Bedsheet Set,1,1268.00,0.25,951.00,Chennai,UPI,Returned
+TXN10066,2025-04-12,CUST1101,Vikram Kulkarni,Male,21,Home & Kitchen,Mixer Grinder,1,3366.00,0.00,3366.00,Hyderabad,Credit Card,Completed
+TXN10067,2025-04-13,CUST1010,Anjali Iyer,Female,58,Electronics,USB-C Charger,2,1064.00,0.00,2128.00,Mumbai,Wallet,Completed
+TXN10068,2025-04-13,CUST1101,Vikram Kulkarni,Male,21,Toys & Games,RC Car,2,1642.00,0.10,2955.60,Hyderabad,Debit Card,Completed
+TXN10069,2025-04-13,CUST1005,,Female,55,Home & Kitchen,Electric Kettle,2,1033.00,0.00,2066.00,Thane,Debit Card,Completed
+TXN10070,2025-04-17,CUST1068,Amit Shah,,35,Toys & Games,Puzzle Set,2,576.00,0.00,1152.00,Mumbai,Debit Card,Pending
+TXN10071,2025-04-20,CUST1038,Sanjay Sharma,,55,Books & Stationery,Fountain Pen,5,462.00,0.00,2310.00,Hyderabad,UPI,Completed
+TXN10072,2025-04-21,CUST1177,Roshni Sharma,Female,60,Clothing,Kurta,5,952.00,0.20,3808.00,Thane,UPI,Completed
+TXN10073,2025-04-21,CUST1054,Deepak Chauhan,Male,50,Groceries,Almonds 500g,1,557.00,0.00,557.00,Delhi,,Shipped
+TXN10074,2025-04-21,CUST1175,,Female,53,Beauty & Personal Care,Hair Dryer,1,1338.00,0.00,1338.00,Mumbai,UPI,Returned
+TXN10075,2025-04-22,CUST1077,Vikram Khan,Male,44,Books & Stationery,Fountain Pen,2,521.00,0.05,989.90,Jaipur,Wallet,Shipped
+TXN10076,2025-04-23,CUST1074,Sanjay Joshi,Male,61,Electronics,Power Bank,4,1322.00,0.05,5023.60,Pune,Cash on Delivery,Completed
+TXN10077,2025-04-27,CUST1011,Shweta Joshi,Female,63,Clothing,Running Shoes,5,2335.00,0.10,10507.50,Mumbai,UPI,Pending
+TXN10078,2025-04-27,CUST1070,Suresh Kulkarni,Male,53,Toys & Games,RC Car,2,1511.00,0.10,2719.80,Kolkata,Debit Card,Completed
+TXN10079,2025-04-28,CUST1164,Isha Joshi,Female,45,Clothing,Cotton T-Shirt,3,496.00,0.00,1488.00,Mumbai,UPI,Completed
+TXN10080,2025-04-28,CUST1041,Arjun Chauhan,Male,31,Home & Kitchen,Bedsheet Set,1,1206.00,0.25,904.50,Hyderabad,Debit Card,Cancelled
+TXN10081,2025-04-28,CUST1023,Varun Patil,Male,25,Beauty & Personal Care,Moisturizer,3,456.00,0.20,1094.40,Mumbai,Net Banking,Completed
+TXN10082,2025-04-29,CUST1010,Anjali Iyer,Female,58,Toys & Games,Building Blocks,1,1167.00,0.15,991.95,Delhi,UPI,Completed
+TXN10083,2025-04-30,CUST1155,Vikram Mehta,Male,54,Electronics,USB-C Charger,6,970.00,0.10,5238.00,Lucknow,Wallet,Pending
+TXN10084,2025-05-01,CUST1120,Sneha Shah,Female,34,Clothing,Cotton T-Shirt,3,489.00,0.10,1320.30,Thane,UPI,Completed
+TXN10085,2025-05-06,CUST1076,Harsh Gupta,Male,29,Groceries,Olive Oil 1L,4,760.00,0.20,2432.00,Nashik,Credit Card,Completed
+TXN10006,2025-01-15,CUST1031,,Male,56,Electronics,Power Bank,1,1296.00,0.10,1166.40,Delhi,Debit Card,Completed
+TXN10086,2025-05-06,CUST1172,Sneha Gupta,Female,55,Electronics,Bluetooth Speaker,5,1810.00,0.00,9050.00,Bengaluru,Credit Card,Completed
+TXN10087,2025-05-07,CUST1085,Riya Singh,Female,42,Clothing,Running Shoes,1,2557.00,0.05,2429.15,Nashik,Debit Card,Completed
+TXN10088,2025-05-09,CUST1041,Arjun Chauhan,Male,31,Home & Kitchen,Dinner Set,4,2063.00,0.15,7014.20,Hyderabad,Debit Card,Returned
+TXN10089,2025-05-10,CUST1095,Isha Gupta,Female,60,Groceries,Olive Oil 1L,2,873.00,0.05,1658.70,Delhi,Cash on Delivery,Cancelled
+TXN10090,2025-05-10,CUST1138,Aditya Joshi,Male,40,Books & Stationery,Fountain Pen,3,528.00,0.10,1425.60,Jaipur,Credit Card,Completed
+TXN10091,2025-05-10,CUST1093,Arjun Iyer,Male,31,Electronics,Earbuds,4,1409.00,0.20,4508.80,Bengaluru,Debit Card,Completed
+TXN10092,2025-05-14,CUST1134,Meera Shah,Female,64,Home & Kitchen,Electric Kettle,2,1052.00,0.00,2104.00,Hyderabad,Cash on Delivery,Completed
+TXN10093,2025-05-14,CUST1132,Aarti Kulkarni,Female,,Home & Kitchen,Dinner Set,2,1767.00,0.15,3003.90,Mumbai,Credit Card,Pending
+TXN10094,2025-05-15,CUST1056,Nikhil Reddy,Male,43,Groceries,Basmati Rice 5kg,3,647.00,0.10,1746.90,Mumbai,Net Banking,Returned
+TXN10095,2025-05-15,CUST1121,Priya Patil,Female,40,Electronics,Smartwatch,1,3332.00,0.10,2998.80,Pune,Wallet,Completed
+TXN10096,2025-05-16,CUST1098,Shweta Yadav,Female,,Home & Kitchen,Bedsheet Set,3,1184.00,0.10,3196.80,Bengaluru,Debit Card,Completed
+TXN10097,2025-05-19,CUST1046,Rohan Joshi,Male,30,Toys & Games,Building Blocks,3,1116.00,0.00,3348.00,Hyderabad,UPI,Completed
+TXN10098,2025-05-20,CUST1173,Anjali Chauhan,Female,40,Beauty & Personal Care,Perfume,4,1624.00,0.00,6496.00,Bengaluru,UPI,Cancelled
+TXN10099,2025-05-21,CUST1029,Divya Gupta,Female,50,Electronics,Power Bank,3,1293.00,0.20,3103.20,Ulhasnagar,UPI,Completed
+TXN10100,2025-05-24,CUST1009,Suresh Kulkarni,Male,52,Home & Kitchen,Electric Kettle,1,1150.00,0.15,977.50,Mumbai,UPI,Completed
+TXN10101,2025-05-25,CUST1015,Nisha Yadav,Female,56,Electronics,USB-C Charger,5,961.00,0.10,4324.50,Chennai,Cash on Delivery,Pending
+TXN10102,2025-05-27,CUST1061,Amit Joshi,Male,50,Clothing,Denim Jeans,2,1645.00,0.05,3125.50,Pune,Debit Card,Completed
+TXN10103,2025-05-28,CUST1045,Rahul Desai,Male,64,Groceries,Almonds 500g,1,560.00,0.00,560.00,Delhi,Credit Card,Completed
+TXN10104,2025-05-29,CUST1179,Aarti Kulkarni,Female,21,Home & Kitchen,Water Bottle,1,340.00,0.10,306.00,Pune,UPI,Pending
+TXN10105,2025-05-29,CUST1037,Meera Kulkarni,Female,25,Books & Stationery,Notebook Pack,6,203.00,0.10,1096.20,Pune,UPI,Completed
+TXN10106,2025-05-30,CUST1166,Rahul Gupta,Male,37,Electronics,Smartwatch,1,3753.00,0.15,3190.05,Hyderabad,UPI,Completed
+TXN10107,2025-06-01,CUST1155,Vikram Mehta,Male,54,Electronics,Wireless Mouse,3,667.00,0.15,1700.85,Lucknow,Credit Card,Cancelled
+TXN10108,2025-06-01,CUST1086,Arjun Patil,Male,63,Clothing,Cotton T-Shirt,1,478.00,0.15,406.30,Bengaluru,Cash on Delivery,Cancelled
+TXN10109,2025-06-02,CUST1179,Aarti Kulkarni,Female,21,Groceries,Olive Oil 1L,1,792.00,0.00,792.00,Pune,Credit Card,Completed
+TXN10110,2025-06-05,CUST1079,Harsh Chauhan,Male,32,Clothing,Kurta,2,970.00,0.15,1649.00,Pune,Cash on Delivery,Completed
+TXN10111,2025-06-06,CUST1053,Deepak Patil,Male,65,Home & Kitchen,Bedsheet Set,4,1113.00,0.15,3784.20,Delhi,Debit Card,Completed
+TXN10112,2025-06-07,CUST1107,Anjali Iyer,Female,33,Clothing,Denim Jeans,1,1468.00,0.15,1247.80,Pune,Debit Card,Shipped
+TXN10113,2025-06-08,CUST1066,Arjun Iyer,Male,56,Books & Stationery,Backpack,2,1312.00,0.05,2492.80,Pune,Cash on Delivery,Completed
+TXN10114,2025-06-08,CUST1140,Amit Reddy,Male,64,Home & Kitchen,Dinner Set,5,2086.00,0.10,9387.00,Bengaluru,UPI,Pending
+TXN10115,2025-06-08,CUST1013,Karan Nair,Male,47,Books & Stationery,Backpack,2,1133.00,0.00,2266.00,Chennai,UPI,Completed
+TXN10116,2025-06-11,CUST1016,Vikram Kulkarni,Male,,Groceries,Peanut Butter,3,324.00,0.00,972.00,Pune,Credit Card,Completed
+TXN10117,2025-06-12,CUST1071,Amit Yadav,Male,62,Groceries,Green Tea Box,4,230.00,0.10,828.00,Nashik,Net Banking,Completed
+TXN10118,2025-06-18,CUST1025,Shweta Kulkarni,Female,51,Groceries,Olive Oil 1L,2,763.00,0.15,1297.10,Pune,Credit Card,Completed
+TXN10119,2025-06-20,CUST1104,Roshni Kulkarni,Female,28,Home & Kitchen,Water Bottle,1,383.00,0.10,344.70,Ahmedabad,Debit Card,Pending
+TXN10120,2025-06-24,CUST1009,Suresh Kulkarni,Male,52,Electronics,Smartwatch,2,3457.00,0.10,6222.60,Mumbai,UPI,Pending
+TXN10121,2025-06-28,CUST1166,Rahul Gupta,Male,37,Books & Stationery,Desk Organizer,6,437.00,0.20,2097.60,Pune,Net Banking,Shipped
+TXN10122,2025-06-28,CUST1146,Amit Joshi,Male,38,Home & Kitchen,Non-Stick Pan,3,977.00,0.00,2931.00,,Debit Card,Completed
+TXN10123,2025-06-29,CUST1081,Karan Khan,Male,35,Electronics,Bluetooth Speaker,3,1845.00,0.15,4704.75,Thane,UPI,Completed
+TXN10124,2025-06-29,CUST1062,Anjali Reddy,Female,41,Groceries,Almonds 500g,2,572.00,0.05,1086.80,Delhi,Cash on Delivery,Shipped
+TXN10125,2025-07-04,CUST1021,Suresh Nair,Male,65,Groceries,Green Tea Box,2,231.00,0.15,392.70,Hyderabad,Cash on Delivery,Returned
+TXN10126,,CUST1102,Aditya Mehta,Male,47,Toys & Games,RC Car,1,1480.00,0.25,1110.00,Chennai,Credit Card,Returned
+TXN10127,2025-07-13,CUST1111,Rohan Shah,Male,42,Clothing,Kurta,1,934.00,0.10,840.60,Nashik,Cash on Delivery,Completed
+TXN10128,2025-07-14,CUST1040,Amit Patil,Male,39,Home & Kitchen,Electric Kettle,1,1042.00,0.05,989.90,Mumbai,Wallet,Completed
+TXN10129,2025-07-14,CUST1070,Suresh Kulkarni,Male,53,Electronics,Wireless Mouse,2,667.00,0.10,1200.60,Kolkata,UPI,Completed
+TXN10130,2025-07-15,CUST1024,Varun Shah,Male,56,Groceries,Green Tea Box,1,268.00,0.05,254.60,Mumbai,Cash on Delivery,Completed
+TXN10131,2025-07-23,CUST1063,Roshni Iyer,Female,57,Groceries,Olive Oil 1L,1,834.00,0.00,834.00,Surat,UPI,Completed
+TXN10132,2025-07-25,CUST1071,Amit Yadav,Male,62,Home & Kitchen,Bedsheet Set,1,1272.00,0.20,1017.60,Nashik,Credit Card,Completed
+TXN10133,2025-07-30,CUST1118,Harsh Kulkarni,Male,29,Electronics,USB-C Charger,1,920.00,0.15,782.00,Mumbai,Net Banking,Completed
+TXN10134,2025-08-01,CUST1111,Rohan Shah,Male,42,Books & Stationery,Desk Organizer,1,377.00,0.20,301.60,Nashik,UPI,Returned
+TXN10135,2025-08-06,CUST1082,Kavita Desai,Female,61,Clothing,Running Shoes,6,2584.00,0.15,13178.40,Surat,UPI,Pending
+TXN10136,2025-08-06,CUST1094,Meera Kulkarni,Female,46,Electronics,Earbuds,6,1433.00,0.00,8598.00,Kolkata,UPI,Shipped
+TXN10137,2025-08-09,CUST1054,Deepak Chauhan,Male,50,Home & Kitchen,Mixer Grinder,1,3529.00,0.15,2999.65,Ulhasnagar,Debit Card,Completed
+TXN10138,2025-08-10,CUST1078,Arjun Gupta,Male,62,Clothing,Running Shoes,2,2368.00,0.05,4499.20,,Debit Card,Completed
+TXN10139,2025-08-11,CUST1137,Kavita Sharma,Female,49,Groceries,Almonds 500g,3,559.00,0.05,1593.15,Hyderabad,Debit Card,Completed
+TXN10140,2025-08-13,CUST1064,Nikhil Iyer,Male,60,Beauty & Personal Care,Hair Dryer,2,1234.00,0.10,2221.20,Mumbai,Debit Card,Returned
+TXN10141,2025-08-15,CUST1085,Riya Singh,Female,42,Toys & Games,Building Blocks,1,1032.00,0.00,1032.00,Nashik,Debit Card,Shipped
+TXN10142,2025-08-15,CUST1057,Deepak Patil,Male,57,Home & Kitchen,Bedsheet Set,3,1203.00,0.10,3248.10,Mumbai,Wallet,Completed
+TXN10143,2025-08-18,CUST1076,Harsh Gupta,Male,29,Home & Kitchen,Non-Stick Pan,5,846.00,0.00,4230.00,Nashik,Credit Card,Completed
+TXN10144,2025-08-19,CUST1124,Aditya Singh,Male,54,Home & Kitchen,Non-Stick Pan,3,898.00,0.00,2694.00,Lucknow,Cash on Delivery,
+TXN10145,2025-08-20,CUST1088,Shweta Khan,Female,60,Beauty & Personal Care,Moisturizer,3,488.00,0.10,1317.60,Thane,UPI,Completed
+TXN10146,2025-08-20,CUST1119,Kavita Joshi,Female,47,Clothing,Hoodie,1,1446.00,0.10,1301.40,Delhi,Cash on Delivery,Cancelled
+TXN10147,2025-08-21,CUST1116,Nisha Gupta,Female,47,Groceries,Almonds 500g,1,506.00,0.00,506.00,Ulhasnagar,Cash on Delivery,Completed
+TXN10148,2025-08-22,CUST1138,Aditya Joshi,Male,40,Clothing,Formal Shirt,1,1146.00,0.10,1031.40,Jaipur,Wallet,Completed
+TXN10390,2026-08-02,CUST1096,Anjali Reddy,Female,61,Books & Stationery,Fountain Pen,1,473.00,0.10,425.70,Surat,Debit Card,Completed
+TXN10149,2025-08-24,CUST1100,Nikhil Sharma,Male,24,Groceries,Peanut Butter,1,281.00,0.05,266.95,Ahmedabad,Debit Card,Pending
+TXN10150,2025-08-26,CUST1158,Roshni Shah,Female,37,Groceries,Olive Oil 1L,1,780.00,0.00,780.00,Hyderabad,UPI,Completed
+TXN10268,2026-02-02,CUST1023,Varun Patil,Male,25,Sports & Fitness,Football,1,727.00,0.00,727.00,Mumbai,Cash on Delivery,
+TXN10151,2025-08-27,CUST1153,Arjun Chauhan,Male,25,Electronics,Smartwatch,2,3486.00,0.10,6274.80,Ulhasnagar,UPI,Completed
+TXN10152,2025-08-28,CUST1074,Sanjay Joshi,Male,61,Electronics,USB-C Charger,2,1070.00,0.20,1712.00,Bengaluru,UPI,Completed
+TXN10153,2025-08-28,CUST1144,Meera Verma,Female,45,Groceries,Almonds 500g,2,546.00,0.15,928.20,Surat,UPI,Completed
+TXN10154,2025-08-29,CUST1057,Deepak Patil,Male,57,Clothing,Formal Shirt,1,1152.00,0.15,979.20,Mumbai,Cash on Delivery,Completed
+TXN10155,2025-08-29,CUST1131,Priya Shah,Female,49,Electronics,Wireless Mouse,2,677.00,0.25,1015.50,Mumbai,Cash on Delivery,Shipped
+TXN10156,2025-08-30,CUST1113,Sneha Desai,Female,44,Groceries,Almonds 500g,4,515.00,0.15,1751.00,Hyderabad,Wallet,Completed
+TXN10157,2025-08-31,CUST1090,Nisha Iyer,Female,53,Sports & Fitness,Yoga Mat,6,798.00,0.15,4069.80,Mumbai,Cash on Delivery,Completed
+TXN10158,2025-09-01,CUST1090,Nisha Iyer,Female,53,Sports & Fitness,Football,1,723.00,0.00,723.00,Mumbai,UPI,Completed
+TXN10159,2025-09-02,CUST1090,Nisha Iyer,Female,53,Groceries,Peanut Butter,1,304.00,0.15,258.40,Mumbai,UPI,Pending
+TXN10160,2025-09-03,CUST1174,Aarti Singh,Female,28,Books & Stationery,Fountain Pen,3,546.00,0.20,1310.40,Thane,UPI,Cancelled
+TXN10161,2025-09-04,CUST1064,Nikhil Iyer,Male,60,Electronics,USB-C Charger,3,1068.00,0.10,2883.60,Mumbai,Debit Card,Completed
+TXN10162,2025-09-07,CUST1107,Anjali Iyer,Female,33,Home & Kitchen,Non-Stick Pan,4,930.00,0.00,3720.00,Pune,UPI,Cancelled
+TXN10163,2025-09-07,CUST1095,Isha Gupta,Female,60,Home & Kitchen,Bedsheet Set,1,1174.00,0.15,997.90,Mumbai,Cash on Delivery,Completed
+TXN10164,2025-09-08,CUST1171,Varun Gupta,Male,48,Beauty & Personal Care,Face Wash,1,265.00,0.25,198.75,Bengaluru,Credit Card,Completed
+TXN10165,2025-09-14,CUST1073,Neha Patil,Female,37,Clothing,Kurta,4,848.00,0.15,2883.20,Ahmedabad,UPI,Completed
+TXN10166,2025-09-14,CUST1118,Harsh Kulkarni,Male,29,Electronics,Webcam,2,2086.00,0.25,3129.00,Mumbai,Wallet,Cancelled
+TXN10167,2025-09-14,CUST1167,Meera Singh,Female,47,Clothing,Formal Shirt,1,1123.00,0.00,1123.00,Kolkata,Debit Card,Completed
+TXN10168,2025-09-18,CUST1161,Vikram Sharma,Male,44,Clothing,Running Shoes,2,2639.00,0.00,5278.00,Bengaluru,UPI,Completed
+TXN10169,2025-09-19,CUST1152,Meera Chauhan,Female,46,Clothing,Running Shoes,1,2499.00,0.00,2499.00,Delhi,Net Banking,Shipped
+TXN10160,2025-09-03,CUST1174,Aarti Singh,Female,28,Books & Stationery,Fountain Pen,3,546.00,0.20,1310.40,Thane,UPI,Cancelled
+TXN10170,2025-09-19,CUST1123,Harsh Sharma,Male,57,Electronics,Smartwatch,4,3275.00,0.00,13100.00,Mumbai,UPI,Completed
+TXN10171,2025-09-21,CUST1035,Arjun Shah,Male,31,Beauty & Personal Care,Moisturizer,2,419.00,0.10,754.20,Ulhasnagar,Credit Card,Completed
+TXN10172,2025-09-26,CUST1039,Rahul Yadav,Male,63,Sports & Fitness,Football,4,729.00,0.00,2916.00,Chennai,Cash on Delivery,Completed
+TXN10173,2025-09-28,CUST1099,Suresh Desai,Male,49,Home & Kitchen,Bedsheet Set,1,1171.00,0.00,1171.00,Delhi,Debit Card,Completed
+TXN10174,2025-09-29,CUST1156,Rohan Singh,Male,53,Clothing,Running Shoes,4,2311.00,0.20,7395.20,Ahmedabad,Debit Card,Completed
+TXN10175,2025-09-29,CUST1101,Vikram Kulkarni,Male,21,Clothing,Cotton T-Shirt,3,529.00,0.00,1587.00,Hyderabad,UPI,Completed
+TXN10176,2025-10-01,CUST1019,Deepak Khan,Male,31,Groceries,Basmati Rice 5kg,5,712.00,0.00,3560.00,Hyderabad,Credit Card,Shipped
+TXN10177,2025-10-01,CUST1121,Priya Patil,Female,40,Toys & Games,Board Game,1,830.00,0.00,830.00,Pune,UPI,Pending
+TXN10178,2025-10-07,CUST1130,Divya Shah,Female,60,Clothing,Running Shoes,2,2524.00,0.15,4290.80,Delhi,Debit Card,Completed
+TXN10179,2025-10-07,CUST1072,Harsh Verma,Male,55,Electronics,Wireless Mouse,1,707.00,0.15,600.95,Hyderabad,Credit Card,Completed
+TXN10028,2025-02-17,CUST1042,Pooja Chauhan,Female,44,Clothing,Kurta,2,851.00,0.20,1361.60,Pune,Credit Card,Completed
+TXN10180,2025-10-07,CUST1167,Meera Singh,Female,47,Beauty & Personal Care,Face Wash,2,243.00,0.25,364.50,Kolkata,UPI,Cancelled
+TXN10181,2025-10-09,CUST1030,Roshni Joshi,Female,27,Home & Kitchen,Dinner Set,3,1766.00,0.10,4768.20,Delhi,UPI,Completed
+TXN10182,2025-10-09,CUST1003,Amit Joshi,Male,,Electronics,USB-C Charger,3,1013.00,0.15,2583.15,Bengaluru,UPI,Pending
+TXN10183,2025-10-10,CUST1069,Isha Mehta,Female,58,Beauty & Personal Care,Face Wash,1,264.00,0.15,224.40,Surat,UPI,Shipped
+TXN10184,2025-10-10,CUST1148,Anjali Joshi,Female,36,Groceries,Almonds 500g,1,550.00,0.05,522.50,Pune,Credit Card,Completed
+TXN10185,2025-10-11,CUST1027,Isha Khan,Female,25,Sports & Fitness,Yoga Mat,2,768.00,0.00,1536.00,Pune,Credit Card,Completed
+TXN10186,2025-10-13,CUST1039,Rahul Yadav,Male,63,Electronics,Webcam,4,2037.00,0.15,6925.80,Chennai,UPI,Completed
+TXN10187,2025-10-14,CUST1082,Kavita Desai,Female,61,Clothing,Cotton T-Shirt,1,510.00,0.10,459.00,Surat,UPI,Completed
+TXN10188,2025-10-17,CUST1012,Varun Iyer,Male,23,Toys & Games,Board Game,4,969.00,0.15,3294.60,,UPI,Completed
+TXN10189,2025-10-21,CUST1095,Isha Gupta,Female,60,Clothing,Kurta,3,954.00,0.00,2862.00,Mumbai,,Returned
+TXN10190,2025-10-22,CUST1051,Karan Nair,Male,47,Beauty & Personal Care,Sunscreen SPF50,1,422.00,0.00,422.00,Delhi,UPI,Completed
+TXN10191,2025-10-22,CUST1178,Riya Patil,Female,30,Sports & Fitness,Cricket Bat,3,1748.00,0.15,4457.40,Bengaluru,UPI,Completed
+TXN10192,2025-10-22,CUST1061,Amit Joshi,Male,50,Home & Kitchen,Non-Stick Pan,1,984.00,0.00,984.00,Pune,UPI,Pending
+TXN10193,2025-10-26,CUST1106,Isha Chauhan,Female,58,Beauty & Personal Care,Hair Dryer,3,1302.00,0.10,3515.40,Pune,Debit Card,Completed
+TXN10194,2025-10-28,CUST1152,Meera Chauhan,Female,46,Groceries,Almonds 500g,1,571.00,0.00,571.00,Ulhasnagar,Credit Card,Pending
+TXN10195,2025-10-29,CUST1084,Priya Singh,Female,56,Clothing,Formal Shirt,5,1153.00,0.00,5765.00,Bengaluru,UPI,Completed
+TXN10196,2025-10-30,CUST1116,Nisha Gupta,Female,47,Home & Kitchen,Bedsheet Set,1,1129.00,0.15,959.65,Ulhasnagar,Credit Card,Pending
+TXN10197,2025-10-30,CUST1024,Varun Shah,Male,,Electronics,Power Bank,3,1266.00,0.10,3418.20,Mumbai,Net Banking,Completed
+TXN10198,2025-10-30,CUST1064,Nikhil Iyer,Male,60,Toys & Games,Building Blocks,3,1113.00,0.00,3339.00,Mumbai,Credit Card,Completed
+TXN10199,2025-10-30,CUST1141,Suresh Chauhan,Male,59,Clothing,Hoodie,3,1313.00,0.00,3939.00,Kolkata,Cash on Delivery,Completed
+TXN10200,2025-11-02,CUST1051,Karan Nair,Male,47,Books & Stationery,Python Programming Book,5,677.00,0.00,3385.00,Delhi,Net Banking,Completed
+TXN10201,2025-11-03,CUST1017,Nikhil Khan,Male,21,Clothing,Running Shoes,1,2499.00,0.20,1999.20,Pune,UPI,Completed
+TXN10202,2025-11-03,CUST1119,Kavita Joshi,Female,47,Electronics,Earbuds,3,1496.00,0.05,4263.60,Delhi,Credit Card,Completed
+TXN10203,2025-11-05,CUST1048,Aditya Singh,Male,21,Clothing,Hoodie,1,1510.00,0.10,1359.00,Chennai,UPI,Completed
+TXN10204,2025-11-06,CUST1141,Suresh Chauhan,Male,59,Home & Kitchen,Non-Stick Pan,1,872.00,0.00,872.00,Hyderabad,Debit Card,Pending
+TXN10205,2025-11-06,CUST1005,Pooja Kulkarni,Female,55,Toys & Games,RC Car,3,1609.00,0.00,4827.00,Pune,UPI,Completed
+TXN10206,2025-11-08,CUST1007,Neha Joshi,Female,39,Clothing,Denim Jeans,4,1387.00,0.00,5548.00,Mumbai,Credit Card,Completed
+TXN10207,2025-11-13,CUST1150,Priya Patil,Female,53,Toys & Games,Puzzle Set,3,515.00,0.00,1545.00,Delhi,Net Banking,Completed
+TXN10208,2025-11-13,CUST1057,Deepak Patil,Male,57,Groceries,Almonds 500g,4,540.00,0.15,1836.00,Mumbai,Debit Card,Pending
+TXN10209,2025-11-15,CUST1179,Aarti Kulkarni,Female,21,Home & Kitchen,Dinner Set,3,1757.00,0.20,4216.80,Pune,Debit Card,Completed
+TXN10210,2025-11-16,CUST1127,Arjun Desai,Male,43,Groceries,Olive Oil 1L,1,806.00,0.00,806.00,Lucknow,Credit Card,Completed
+TXN10211,2025-11-17,CUST1158,Roshni Shah,Female,37,Clothing,Denim Jeans,1,1471.00,0.15,1250.35,,UPI,Shipped
+TXN10212,2025-11-17,CUST1037,Meera Kulkarni,Female,25,Books & Stationery,Desk Organizer,6,429.00,0.05,2445.30,Delhi,UPI,Completed
+TXN10213,2025-11-21,CUST1035,Arjun Shah,,31,Toys & Games,Building Blocks,6,1168.00,0.10,6307.20,Ulhasnagar,Wallet,Shipped
+TXN10214,2025-11-22,CUST1158,Roshni Shah,Female,37,Books & Stationery,Fountain Pen,4,519.00,0.05,1972.20,Hyderabad,UPI,Completed
+TXN10309,2026-04-05,CUST1065,Arjun Singh,Male,24,Groceries,Peanut Butter,5,319.00,0.05,1515.25,Ahmedabad,Credit Card,Completed
+TXN10215,2025-11-26,CUST1001,Rahul Nair,Male,33,Toys & Games,Building Blocks,3,1179.00,0.10,3183.30,Pune,UPI,Pending
+TXN10216,2025-11-26,CUST1157,Varun Desai,Male,46,Clothing,Kurta,2,844.00,0.00,1688.00,Nashik,UPI,Completed
+TXN10217,2025-11-28,CUST1163,Nisha Kulkarni,Female,22,Sports & Fitness,Yoga Mat,3,853.00,0.15,2175.15,Kolkata,UPI,Completed
+TXN10218,2025-11-29,CUST1178,Riya Patil,Female,,Electronics,USB-C Charger,3,1061.00,0.00,3183.00,Bengaluru,Credit Card,Completed
+TXN10219,2025-11-29,CUST1106,Isha Chauhan,Female,58,Groceries,Almonds 500g,1,540.00,0.15,459.00,Pune,Debit Card,Shipped
+TXN10220,2025-12-01,CUST1058,Sneha Joshi,Female,60,Electronics,Wireless Mouse,1,744.00,0.00,744.00,Kolkata,UPI,Completed
+TXN10221,2025-12-02,CUST1097,Vikram Sharma,Male,20,Electronics,Wireless Mouse,4,712.00,0.00,2848.00,Pune,Debit Card,Completed
+TXN10222,2025-12-03,CUST1008,Anjali Verma,Female,40,Home & Kitchen,Electric Kettle,4,1044.00,0.00,4176.00,Chennai,UPI,Completed
+TXN10223,2025-12-03,CUST1179,Aarti Kulkarni,Female,21,Groceries,Peanut Butter,1,289.00,0.00,289.00,Pune,Debit Card,Pending
+TXN10224,2025-12-04,CUST1040,Amit Patil,,39,Electronics,Wireless Mouse,1,697.00,0.10,627.30,Mumbai,UPI,Completed
+TXN10225,2025-12-06,CUST1044,Roshni Patil,Female,61,Beauty & Personal Care,Face Wash,1,250.00,0.15,212.50,Chennai,Net Banking,Completed
+TXN10226,2025-12-07,CUST1165,Nikhil Mehta,Male,35,Groceries,Olive Oil 1L,1,788.00,0.00,788.00,Jaipur,Credit Card,Completed
+TXN10227,2025-12-08,CUST1069,Isha Mehta,Female,58,Groceries,Olive Oil 1L,3,843.00,0.00,2529.00,Surat,Debit Card,Returned
+TXN10228,2025-12-13,CUST1151,Nikhil Chauhan,Male,24,Clothing,Cotton T-Shirt,4,535.00,0.05,2033.00,Thane,Net Banking,Completed
+TXN10229,2025-12-13,CUST1061,Amit Joshi,Male,50,Home & Kitchen,Non-Stick Pan,4,891.00,0.00,3564.00,Pune,Credit Card,Completed
+TXN10230,2025-12-14,CUST1159,Deepak Singh,Male,31,Electronics,Webcam,5,2201.00,0.00,11005.00,Chennai,UPI,Completed
+TXN10231,2025-12-14,CUST1021,Suresh Nair,Male,,Toys & Games,Building Blocks,4,1051.00,0.00,4204.00,Hyderabad,UPI,Shipped
+TXN10232,2025-12-15,CUST1018,Varun Khan,Male,43,Electronics,Earbuds,1,1486.00,0.00,1486.00,Pune,Net Banking,Pending
+TXN10040,2025-03-10,CUST1103,Isha Kulkarni,Female,57,Beauty & Personal Care,Perfume,1,1569.00,0.10,1412.10,Jaipur,Cash on Delivery,Completed
+TXN10233,2025-12-20,CUST1160,Aarti Yadav,Female,,Groceries,Almonds 500g,1,516.00,0.10,464.40,Pune,Wallet,Completed
+TXN10234,2025-12-20,CUST1028,Aditya Sharma,,64,Groceries,Basmati Rice 5kg,4,689.00,0.20,2204.80,Pune,Debit Card,Completed
+TXN10235,2025-12-25,CUST1122,Varun Patil,Male,19,Electronics,USB-C Charger,2,992.00,0.10,1785.60,Lucknow,Credit Card,Cancelled
+TXN10236,2025-12-27,CUST1177,Roshni Sharma,Female,60,Clothing,Running Shoes,1,2513.00,0.05,2387.35,Thane,Cash on Delivery,Completed
+TXN10237,2025-12-27,CUST1126,Varun Gupta,Male,37,Sports & Fitness,Yoga Mat,1,875.00,0.00,875.00,Mumbai,Cash on Delivery,Completed
+TXN10238,2025-12-29,CUST1107,Anjali Iyer,Female,33,Groceries,Basmati Rice 5kg,1,619.00,0.15,526.15,Pune,Cash on Delivery,Cancelled
+TXN10239,2026-01-02,CUST1015,Nisha Yadav,Female,56,Groceries,Olive Oil 1L,3,745.00,0.05,2123.25,Chennai,Credit Card,
+TXN10275,2026-02-16,CUST1034,Varun Mehta,Male,26,Home & Kitchen,Bedsheet Set,2,1127.00,0.00,2254.00,Chennai,UPI,Shipped
+TXN10240,2026-01-03,CUST1045,Rahul Desai,Male,64,Clothing,Denim Jeans,1,1605.00,0.05,1524.75,Kolkata,UPI,Pending
+TXN10241,2026-01-03,CUST1130,Divya Shah,Female,60,Home & Kitchen,Non-Stick Pan,1,937.00,0.05,890.15,Delhi,Wallet,Completed
+TXN10242,,CUST1142,Isha Sharma,Female,23,Home & Kitchen,Water Bottle,1,374.00,0.15,317.90,Delhi,UPI,Completed
+TXN10243,2026-01-06,CUST1147,Rohan Joshi,Male,65,Books & Stationery,Fountain Pen,2,536.00,0.10,964.80,Bengaluru,Credit Card,Completed
+TXN10244,2026-01-07,CUST1175,Sneha Desai,Female,53,Electronics,Bluetooth Speaker,2,1865.00,0.00,3730.00,Mumbai,Cash on Delivery,Completed
+TXN10245,2026-01-09,CUST1165,Nikhil Mehta,Male,35,Clothing,Hoodie,2,1502.00,0.00,3004.00,Jaipur,Credit Card,Completed
+TXN10246,2026-01-10,CUST1150,Priya Patil,Female,53,Electronics,Earbuds,6,1649.00,0.15,8409.90,Delhi,Debit Card,Completed
+TXN10247,2026-01-10,CUST1176,Sanjay Nair,Male,38,Electronics,Wireless Mouse,1,685.00,0.00,685.00,Mumbai,,Returned
+TXN10248,2026-01-12,CUST1167,Meera Singh,Female,47,Clothing,Denim Jeans,1,1519.00,0.00,1519.00,,Credit Card,Completed
+TXN10249,2026-01-12,CUST1036,Suresh Iyer,Male,43,Beauty & Personal Care,Perfume,1,1758.00,0.05,1670.10,Surat,UPI,Shipped
+TXN10250,2026-01-13,CUST1147,,Male,65,Books & Stationery,Python Programming Book,1,682.00,0.10,613.80,Bengaluru,Net Banking,Completed
+TXN10251,2026-01-15,CUST1130,Divya Shah,Female,60,Clothing,Denim Jeans,4,1606.00,0.00,6424.00,Delhi,UPI,Completed
+TXN10252,2026-01-15,CUST1144,Meera Verma,Female,45,Books & Stationery,Fountain Pen,4,544.00,0.10,1958.40,Surat,UPI,Cancelled
+TXN10253,2026-01-16,CUST1108,Divya Yadav,Female,26,Books & Stationery,Python Programming Book,2,640.00,0.05,1216.00,Mumbai,UPI,Completed
+TXN10254,2026-01-17,CUST1149,Arjun Sharma,Male,63,Toys & Games,Board Game,1,903.00,0.00,903.00,Hyderabad,Credit Card,Completed
+TXN10255,2026-01-19,CUST1039,Rahul Yadav,Male,63,Electronics,Bluetooth Speaker,6,1766.00,0.20,8476.80,Mumbai,Net Banking,Completed
+TXN10256,2026-01-19,CUST1021,Suresh Nair,Male,,Home & Kitchen,Electric Kettle,1,1206.00,0.00,1206.00,Hyderabad,UPI,Shipped
+TXN10257,2026-01-22,CUST1148,Anjali Joshi,Female,36,Books & Stationery,Backpack,3,1273.00,0.00,3819.00,,Credit Card,Completed
+TXN10258,2026-01-25,CUST1123,Harsh Sharma,Male,57,Home & Kitchen,Non-Stick Pan,3,913.00,0.25,2054.25,Ahmedabad,Debit Card,Completed
+TXN10259,2026-01-26,CUST1002,Nikhil Yadav,Male,55,Groceries,Olive Oil 1L,4,768.00,0.00,3072.00,Bengaluru,Credit Card,Completed
+TXN10260,2026-01-26,CUST1017,Nikhil Khan,Male,21,Books & Stationery,Python Programming Book,2,708.00,0.10,1274.40,Pune,Credit Card,Shipped
+TXN10261,2026-01-26,CUST1035,Arjun Shah,Male,,Home & Kitchen,Bedsheet Set,1,1181.00,0.20,944.80,Bengaluru,UPI,Shipped
+TXN10350,2026-05-30,CUST1141,Suresh Chauhan,Male,59,Clothing,Kurta,1,975.00,0.25,731.25,Kolkata,Debit Card,Completed
+TXN10262,2026-01-26,CUST1034,Varun Mehta,Male,26,Clothing,Cotton T-Shirt,1,512.00,0.05,486.40,Chennai,UPI,Cancelled
+TXN10263,2026-01-27,CUST1066,Arjun Iyer,Male,56,Books & Stationery,Desk Organizer,6,371.00,0.10,2003.40,Pune,UPI,Shipped
+TXN10264,2026-01-28,CUST1107,Anjali Iyer,Female,33,Home & Kitchen,Non-Stick Pan,2,916.00,0.00,1832.00,Pune,Debit Card,Completed
+TXN10265,2026-01-28,CUST1170,Rohan Sharma,Male,61,Electronics,Earbuds,2,1452.00,0.00,2904.00,Jaipur,UPI,
+TXN10266,2026-01-29,CUST1031,Manish Sharma,Male,56,Clothing,Cotton T-Shirt,2,504.00,0.15,856.80,Delhi,Wallet,Completed
+TXN10267,2026-01-31,CUST1105,Meera Nair,Female,33,Clothing,Cotton T-Shirt,5,508.00,0.10,2286.00,Thane,UPI,Completed
+TXN10268,2026-02-02,CUST1023,Varun Patil,Male,25,Sports & Fitness,Football,1,727.00,0.00,727.00,Mumbai,Cash on Delivery,
+TXN10269,2026-02-09,CUST1066,Arjun Iyer,Male,56,Beauty & Personal Care,Perfume,1,1756.00,0.05,1668.20,Pune,UPI,Completed
+TXN10270,2026-02-10,CUST1075,Sanjay Shah,Male,57,Home & Kitchen,Electric Kettle,3,1073.00,0.00,3219.00,Ahmedabad,,Pending
+TXN10271,2026-02-11,CUST1170,Rohan Sharma,Male,61,Beauty & Personal Care,Hair Dryer,2,1279.00,0.10,2302.20,Mumbai,Cash on Delivery,Completed
+TXN10272,2026-02-12,CUST1103,Isha Kulkarni,Female,57,Home & Kitchen,Bedsheet Set,1,1162.00,0.20,929.60,Jaipur,Debit Card,Pending
+TXN10273,2026-02-12,CUST1029,Divya Gupta,Female,50,Electronics,Power Bank,5,1209.00,0.00,6045.00,Ulhasnagar,Debit Card,Pending
+TXN10274,2026-02-13,CUST1174,Aarti Singh,Female,28,Home & Kitchen,Dinner Set,1,1877.00,0.00,1877.00,Delhi,Cash on Delivery,Returned
+TXN10275,2026-02-16,CUST1034,Varun Mehta,Male,26,Home & Kitchen,Bedsheet Set,2,1127.00,0.00,2254.00,Chennai,UPI,Shipped
+TXN10276,2026-02-22,CUST1174,Aarti Singh,Female,28,Groceries,Peanut Butter,1,314.00,0.25,235.50,Bengaluru,Debit Card,Completed
+TXN10277,2026-02-22,CUST1111,Rohan Shah,Male,42,Beauty & Personal Care,Moisturizer,3,452.00,0.10,1220.40,Nashik,Cash on Delivery,Cancelled
+TXN10278,2026-02-23,CUST1157,Varun Desai,Male,46,Electronics,Power Bank,2,1414.00,0.05,2686.60,Nashik,UPI,Shipped
+TXN10279,2026-02-24,CUST1083,Priya Singh,Female,34,Clothing,Formal Shirt,1,1114.00,0.10,1002.60,Mumbai,UPI,Completed
+TXN10280,2026-02-25,CUST1147,Rohan Joshi,Male,65,Home & Kitchen,Bedsheet Set,1,1200.00,0.05,1140.00,,UPI,Completed
+TXN10281,2026-02-25,CUST1143,Nisha Reddy,Female,37,Groceries,Basmati Rice 5kg,6,690.00,0.10,3726.00,Hyderabad,Debit Card,Completed
+TXN10282,2026-02-26,CUST1088,Shweta Khan,Female,60,Home & Kitchen,Non-Stick Pan,4,959.00,0.00,3836.00,Thane,Debit Card,Shipped
+TXN10283,2026-02-28,CUST1094,Meera Kulkarni,Female,,Beauty & Personal Care,Face Wash,3,233.00,0.00,699.00,Kolkata,Debit Card,Pending
+TXN10284,2026-03-01,CUST1141,Suresh Chauhan,Male,59,Groceries,Basmati Rice 5kg,1,602.00,0.00,602.00,Kolkata,Cash on Delivery,Completed
+TXN10285,2026-03-01,CUST1157,Varun Desai,Male,46,Clothing,Cotton T-Shirt,1,543.00,0.05,515.85,Nashik,Cash on Delivery,Completed
+TXN10286,2026-03-02,CUST1107,Anjali Iyer,Female,33,Electronics,Power Bank,2,1391.00,0.15,2364.70,Pune,Debit Card,Returned
+TXN10287,2026-03-02,CUST1035,Arjun Shah,Male,31,Toys & Games,Board Game,1,913.00,0.20,730.40,Ulhasnagar,Credit Card,Completed
+TXN10288,2026-03-02,CUST1046,Rohan Joshi,Male,30,Beauty & Personal Care,Moisturizer,1,472.00,0.05,448.40,Hyderabad,Net Banking,Completed
+TXN10289,2026-03-06,CUST1099,Suresh Desai,Male,49,Home & Kitchen,Dinner Set,3,2060.00,0.00,6180.00,Surat,Credit Card,Completed
+TXN10290,2026-03-08,CUST1106,Isha Chauhan,Female,58,Groceries,Peanut Butter,3,291.00,0.20,698.40,Pune,Wallet,Completed
+TXN10406,2026-08-25,CUST1073,Neha Patil,Female,37,Groceries,Peanut Butter,4,282.00,0.00,1128.00,Pune,UPI,Shipped
+TXN10291,2026-03-10,CUST1052,Neha Joshi,Female,36,Clothing,Running Shoes,1,2430.00,0.10,2187.00,,Wallet,Completed
+TXN10292,2026-03-11,CUST1178,Riya Patil,Female,30,Beauty & Personal Care,Face Wash,2,263.00,0.10,473.40,Kolkata,Debit Card,Cancelled
+TXN10293,2026-03-13,CUST1137,Kavita Sharma,Female,49,Clothing,Hoodie,2,1491.00,0.00,2982.00,Thane,Debit Card,Completed
+TXN10294,2026-03-14,CUST1042,Pooja Chauhan,Female,44,Toys & Games,RC Car,1,1513.00,0.15,1286.05,Pune,Debit Card,Completed
+TXN10295,2026-03-16,CUST1116,Nisha Gupta,Female,47,Electronics,Webcam,2,2290.00,0.00,4580.00,Ulhasnagar,Credit Card,Completed
+TXN10296,2026-03-17,CUST1179,Aarti Kulkarni,Female,,Clothing,Running Shoes,1,2320.00,0.05,2204.00,,Debit Card,Returned
+TXN10297,2026-03-17,CUST1014,Neha Verma,Female,40,Electronics,USB-C Charger,4,956.00,0.20,3059.20,Pune,UPI,Completed
+TXN10298,2026-03-18,CUST1166,Rahul Gupta,Male,37,Home & Kitchen,Dinner Set,2,1934.00,0.15,3287.80,Delhi,,Shipped
+TXN10299,2026-03-19,CUST1048,Aditya Singh,Male,21,Toys & Games,Board Game,2,888.00,0.10,1598.40,Chennai,Debit Card,Completed
+TXN10300,2026-03-21,CUST1085,Riya Singh,Female,42,Home & Kitchen,Water Bottle,5,324.00,0.10,1458.00,Nashik,Debit Card,Pending
+TXN10301,2026-03-27,CUST1078,Arjun Gupta,Male,62,Groceries,Peanut Butter,1,305.00,0.15,259.25,Mumbai,Wallet,Completed
+TXN10302,2026-03-28,CUST1130,Divya Shah,Female,60,Electronics,Earbuds,1,1524.00,0.00,1524.00,Delhi,UPI,Completed
+TXN10303,2026-03-29,CUST1056,Nikhil Reddy,Male,43,Toys & Games,Building Blocks,4,1208.00,0.25,3624.00,Mumbai,Debit Card,Completed
+TXN10304,2026-03-31,CUST1165,Nikhil Mehta,Male,35,Groceries,Peanut Butter,1,288.00,0.20,230.40,Jaipur,Cash on Delivery,Completed
+TXN10305,2026-03-31,CUST1066,Arjun Iyer,Male,56,Groceries,Green Tea Box,2,230.00,0.15,391.00,Pune,Credit Card,Completed
+TXN10306,2026-03-31,CUST1076,Harsh Gupta,Male,29,Sports & Fitness,Dumbbell Set,1,1954.00,0.00,1954.00,Ahmedabad,Debit Card,Completed
+TXN10307,2026-04-01,CUST1054,Deepak Chauhan,Male,50,Beauty & Personal Care,Moisturizer,2,483.00,0.00,966.00,Ulhasnagar,Cash on Delivery,Returned
+TXN10308,2026-04-03,CUST1112,Harsh Desai,Male,48,Beauty & Personal Care,Face Wash,1,263.00,0.05,249.85,Mumbai,UPI,Completed
+TXN10309,2026-04-05,CUST1065,Arjun Singh,Male,24,Groceries,Peanut Butter,5,319.00,0.05,1515.25,Ahmedabad,Credit Card,Completed
+TXN10310,2026-04-08,CUST1100,Nikhil Sharma,Male,,Beauty & Personal Care,Sunscreen SPF50,3,368.00,0.00,1104.00,Ahmedabad,UPI,Pending
+TXN10311,2026-04-08,CUST1092,Deepak Iyer,Male,43,Sports & Fitness,Yoga Mat,3,777.00,0.10,2097.90,Hyderabad,Wallet,Completed
+TXN10312,2026-04-10,CUST1170,Rohan Sharma,Male,61,Electronics,Bluetooth Speaker,1,1828.00,0.05,1736.60,Jaipur,Debit Card,Returned
+TXN10313,2026-04-10,CUST1037,Meera Kulkarni,Female,25,Clothing,Running Shoes,5,2591.00,0.00,12955.00,Mumbai,UPI,
+TXN10314,2026-04-10,CUST1101,Vikram Kulkarni,Male,21,Groceries,Basmati Rice 5kg,3,633.00,0.20,1519.20,Hyderabad,Credit Card,Completed
+TXN10315,2026-04-11,CUST1132,Aarti Kulkarni,Female,63,Electronics,Bluetooth Speaker,4,1727.00,0.00,6908.00,Mumbai,Cash on Delivery,Pending
+TXN10316,2026-04-11,CUST1141,Suresh Chauhan,Male,59,Home & Kitchen,Dinner Set,3,1772.00,0.00,5316.00,Kolkata,Debit Card,Returned
+TXN10317,2026-04-12,CUST1092,Deepak Iyer,Male,43,Electronics,Power Bank,1,1250.00,0.00,1250.00,Hyderabad,Credit Card,Completed
+TXN10318,2026-04-13,CUST1169,Karan Khan,Male,56,Clothing,Kurta,2,852.00,0.15,1448.40,Mumbai,UPI,Pending
+TXN10319,2026-04-13,CUST1165,Nikhil Mehta,Male,35,Home & Kitchen,Mixer Grinder,3,3115.00,0.20,7476.00,Jaipur,Credit Card,Completed
+TXN10320,2026-04-13,CUST1142,Isha Sharma,Female,,Electronics,Power Bank,4,1337.00,0.20,4278.40,Delhi,Debit Card,Completed
+TXN10321,2026-04-15,CUST1161,Vikram Sharma,Male,44,Electronics,Wireless Mouse,4,755.00,0.10,2718.00,Bengaluru,Debit Card,Shipped
+TXN10322,2026-04-16,CUST1055,Rahul Yadav,Male,29,Sports & Fitness,Football,4,676.00,0.10,2433.60,Mumbai,UPI,Completed
+TXN10323,,CUST1151,Nikhil Chauhan,Male,24,Beauty & Personal Care,Hair Dryer,2,1226.00,0.00,2452.00,Thane,UPI,Completed
+TXN10324,2026-04-18,CUST1158,Roshni Shah,Female,37,Beauty & Personal Care,Sunscreen SPF50,1,377.00,0.10,339.30,Hyderabad,Net Banking,Completed
+TXN10325,2026-04-21,CUST1124,Aditya Singh,Male,54,Toys & Games,Board Game,2,862.00,0.00,1724.00,Lucknow,UPI,Completed
+TXN10326,2026-04-22,CUST1093,Arjun Iyer,Male,31,Home & Kitchen,Bedsheet Set,1,1293.00,0.10,1163.70,Bengaluru,Wallet,Completed
+TXN10327,2026-04-25,CUST1071,Amit Yadav,Male,62,Books & Stationery,Python Programming Book,2,665.00,0.05,1263.50,Nashik,Debit Card,Cancelled
+TXN10328,2026-04-26,CUST1020,Aarti Kulkarni,Female,27,Groceries,Almonds 500g,1,601.00,0.05,570.95,Pune,UPI,Pending
+TXN10329,2026-04-28,CUST1155,Vikram Mehta,,54,Electronics,Bluetooth Speaker,1,1798.00,0.10,1618.20,Lucknow,UPI,Completed
+TXN10330,2026-04-29,CUST1155,Vikram Mehta,Male,54,Beauty & Personal Care,Face Wash,2,259.00,0.00,518.00,Lucknow,Debit Card,Completed
+TXN10331,2026-04-30,CUST1152,Meera Chauhan,Female,46,Electronics,Webcam,1,2186.00,0.00,2186.00,Delhi,UPI,Completed
+TXN10332,2026-05-01,CUST1147,,Male,65,Electronics,Bluetooth Speaker,1,1739.00,0.25,1304.25,Bengaluru,Debit Card,Completed
+TXN10333,2026-05-03,CUST1170,Rohan Sharma,Male,61,Books & Stationery,Notebook Pack,2,191.00,0.05,362.90,Jaipur,UPI,Completed
+TXN10334,2026-05-06,CUST1037,Meera Kulkarni,Female,25,Books & Stationery,Fountain Pen,2,515.00,0.00,1030.00,Pune,Wallet,Completed
+TXN10335,2026-05-09,CUST1018,Varun Khan,Male,43,Clothing,Hoodie,1,1320.00,0.10,1188.00,Kolkata,Cash on Delivery,Completed
+TXN10336,2026-05-09,CUST1046,Rohan Joshi,Male,30,Home & Kitchen,Dinner Set,4,1952.00,0.10,7027.20,Hyderabad,UPI,Completed
+TXN10337,2026-05-10,CUST1155,Vikram Mehta,,54,Groceries,Basmati Rice 5kg,3,702.00,0.10,1895.40,Lucknow,Credit Card,Completed
+TXN10338,2026-05-10,CUST1136,Pooja Kulkarni,Female,54,Home & Kitchen,Bedsheet Set,1,1273.00,0.10,1145.70,Chennai,Cash on Delivery,Shipped
+TXN10339,2026-05-11,CUST1026,Nikhil Singh,Male,61,Home & Kitchen,Mixer Grinder,1,3318.00,0.20,2654.40,Nashik,Net Banking,Completed
+TXN10340,2026-05-15,,Amit Reddy,Male,28,Electronics,Power Bank,2,1380.00,0.00,2760.00,Bengaluru,Debit Card,Shipped
+TXN10341,2026-05-17,CUST1081,Karan Khan,Male,35,Home & Kitchen,Non-Stick Pan,3,852.00,0.00,2556.00,Bengaluru,Credit Card,Completed
+TXN10342,2026-05-17,CUST1175,Sneha Desai,Female,53,Home & Kitchen,Water Bottle,3,347.00,0.05,988.95,Mumbai,Debit Card,Completed
+TXN10343,2026-05-18,,Harsh Chauhan,Male,32,Groceries,Almonds 500g,4,578.00,0.10,2080.80,Pune,Credit Card,Shipped
+TXN10344,2026-05-20,CUST1042,,Female,44,Electronics,Earbuds,1,1487.00,0.10,1338.30,Pune,Cash on Delivery,Completed
+TXN10345,2026-05-23,CUST1163,Nisha Kulkarni,Female,22,Electronics,Wireless Mouse,2,747.00,0.10,1344.60,Kolkata,UPI,Completed
+TXN10346,2026-05-24,CUST1156,Rohan Singh,Male,53,Electronics,Smartwatch,2,3805.00,0.10,6849.00,Ahmedabad,Wallet,Completed
+TXN10347,2026-05-25,CUST1045,Rahul Desai,Male,64,Beauty & Personal Care,Perfume,4,1474.00,0.20,4716.80,Delhi,UPI,Pending
+TXN10348,2026-05-26,CUST1131,Priya Shah,Female,49,Groceries,Olive Oil 1L,3,824.00,0.05,2348.40,Mumbai,Wallet,Completed
+TXN10349,2026-05-29,CUST1071,Amit Yadav,Male,62,Books & Stationery,Python Programming Book,2,675.00,0.00,1350.00,Nashik,Cash on Delivery,Cancelled
+TXN10350,2026-05-30,CUST1141,Suresh Chauhan,Male,59,Clothing,Kurta,1,975.00,0.25,731.25,Kolkata,Debit Card,Completed
+TXN10351,2026-05-31,CUST1104,Roshni Kulkarni,Female,28,Groceries,Green Tea Box,2,237.00,0.10,426.60,Ahmedabad,UPI,Completed
+TXN10352,2026-06-02,CUST1132,Aarti Kulkarni,Female,63,Toys & Games,RC Car,6,1671.00,0.10,9023.40,Mumbai,Cash on Delivery,Returned
+TXN10353,2026-06-04,CUST1118,Harsh Kulkarni,Male,29,Beauty & Personal Care,Sunscreen SPF50,2,429.00,0.00,858.00,Mumbai,Cash on Delivery,Completed
+TXN10354,2026-06-04,CUST1180,Arjun Kulkarni,Male,62,Clothing,Formal Shirt,1,1192.00,0.10,1072.80,Bengaluru,,Completed
+TXN10355,2026-06-05,CUST1103,Isha Kulkarni,Female,57,Beauty & Personal Care,Hair Dryer,5,1213.00,0.05,5761.75,Jaipur,Net Banking,Completed
+TXN10356,2026-06-06,CUST1175,Sneha Desai,Female,53,Toys & Games,Puzzle Set,1,554.00,0.15,470.90,Pune,UPI,Completed
+TXN10357,2026-06-10,CUST1159,Deepak Singh,Male,,Home & Kitchen,Non-Stick Pan,1,846.00,0.25,634.50,Chennai,UPI,Pending
+TXN10358,2026-06-18,CUST1011,Shweta Joshi,Female,63,Sports & Fitness,Cricket Bat,2,1959.00,0.25,2938.50,Thane,Credit Card,Returned
+TXN10359,2026-06-23,CUST1131,Priya Shah,Female,49,Clothing,Denim Jeans,1,1581.00,0.10,1422.90,Mumbai,Wallet,Completed
+TXN10360,2026-06-23,CUST1089,Divya Iyer,Female,60,Home & Kitchen,Electric Kettle,2,1165.00,0.00,2330.00,Bengaluru,UPI,Completed
+TXN10361,2026-06-28,CUST1173,Anjali Chauhan,Female,40,Clothing,Kurta,1,843.00,0.20,674.40,,UPI,Completed
+TXN10362,2026-06-28,CUST1157,Varun Desai,Male,46,Home & Kitchen,Water Bottle,1,352.00,0.15,299.20,Nashik,Net Banking,Completed
+TXN10363,2026-06-28,CUST1047,Karan Gupta,Male,35,Groceries,Peanut Butter,4,312.00,0.15,1060.80,Bengaluru,Debit Card,Pending
+TXN10364,2026-07-01,CUST1051,Karan Nair,Male,47,Electronics,Power Bank,4,1230.00,0.00,4920.00,Delhi,Wallet,Pending
+TXN10365,2026-07-04,CUST1133,Suresh Nair,Male,57,Groceries,Green Tea Box,1,264.00,0.10,237.60,,Credit Card,Shipped
+TXN10366,2026-07-05,CUST1016,Vikram Kulkarni,Male,42,Clothing,Formal Shirt,2,1206.00,0.05,2291.40,Pune,Credit Card,Completed
+TXN10367,2026-07-06,CUST1066,Arjun Iyer,Male,56,Home & Kitchen,Bedsheet Set,4,1129.00,0.25,3387.00,Pune,Debit Card,Completed
+TXN10368,2026-07-07,CUST1045,Rahul Desai,Male,64,Toys & Games,RC Car,3,1573.00,0.05,4483.05,Delhi,Net Banking,Completed
+TXN10369,2026-07-08,CUST1074,Sanjay Joshi,Male,61,Home & Kitchen,Water Bottle,2,376.00,0.20,601.60,Pune,Debit Card,Completed
+TXN10370,2026-07-08,CUST1019,,Male,31,Electronics,USB-C Charger,1,960.00,0.00,960.00,Chennai,Debit Card,Completed
+TXN10371,2026-07-09,CUST1114,Aditya Reddy,Male,35,Books & Stationery,Python Programming Book,2,684.00,0.05,1299.60,Bengaluru,Net Banking,Completed
+TXN10293,2026-03-13,CUST1137,Kavita Sharma,Female,49,Clothing,Hoodie,2,1491.00,0.00,2982.00,Thane,Debit Card,Completed
+TXN10372,2026-07-11,CUST1061,Amit Joshi,Male,50,Beauty & Personal Care,Face Wash,1,239.00,0.00,239.00,Bengaluru,UPI,Shipped
+TXN10373,2026-07-12,CUST1135,Roshni Reddy,Female,23,Books & Stationery,Notebook Pack,2,187.00,0.00,374.00,Delhi,UPI,Shipped
+TXN10374,2026-07-14,CUST1114,Aditya Reddy,Male,35,Groceries,Olive Oil 1L,1,811.00,0.00,811.00,Bengaluru,,Cancelled
+TXN10375,2026-07-16,CUST1120,Sneha Shah,Female,,Toys & Games,RC Car,1,1629.00,0.20,1303.20,Thane,,Completed
+TXN10376,2026-07-19,CUST1163,Nisha Kulkarni,Female,22,Sports & Fitness,Skipping Rope,2,202.00,0.00,404.00,Kolkata,Debit Card,Pending
+TXN10377,2026-07-19,CUST1114,Aditya Reddy,Male,35,Clothing,Hoodie,1,1353.00,0.00,1353.00,Bengaluru,Net Banking,Completed
+TXN10378,2026-07-19,CUST1121,Priya Patil,Female,40,Groceries,Almonds 500g,2,599.00,0.00,1198.00,Pune,UPI,Completed
+TXN10379,2026-07-20,CUST1002,Nikhil Yadav,Male,55,Groceries,Olive Oil 1L,2,794.00,0.05,1508.60,Bengaluru,Cash on Delivery,Completed
+TXN10380,2026-07-20,,Vikram Sharma,Male,20,Clothing,Cotton T-Shirt,1,497.00,0.15,422.45,Jaipur,Debit Card,Completed
+TXN10381,2026-07-22,CUST1137,Kavita Sharma,Female,49,Books & Stationery,Backpack,1,1144.00,0.00,1144.00,Thane,Credit Card,Completed
+TXN10382,2026-07-24,CUST1180,Arjun Kulkarni,Male,62,Groceries,Olive Oil 1L,1,781.00,0.25,585.75,Bengaluru,Wallet,Completed
+TXN10383,2026-07-24,CUST1033,Deepak Yadav,Male,23,Beauty & Personal Care,Face Wash,1,240.00,0.05,228.00,Ahmedabad,UPI,Pending
+TXN10384,2026-07-25,CUST1096,Anjali Reddy,Female,61,Home & Kitchen,Non-Stick Pan,4,881.00,0.25,2643.00,Delhi,Cash on Delivery,Completed
+TXN10385,2026-07-25,CUST1121,Priya Patil,Female,40,Clothing,Formal Shirt,4,1279.00,0.00,5116.00,Pune,,Shipped
+TXN10386,2026-07-29,CUST1114,Aditya Reddy,Male,35,Clothing,Cotton T-Shirt,3,477.00,0.00,1431.00,Bengaluru,UPI,Completed
+TXN10387,2026-07-29,CUST1080,Kavita Iyer,Female,32,Toys & Games,Puzzle Set,1,567.00,0.20,453.60,Pune,UPI,Completed
+TXN10388,2026-07-30,CUST1051,Karan Nair,Male,47,Home & Kitchen,Non-Stick Pan,1,967.00,0.00,967.00,Delhi,UPI,Completed
+TXN10389,2026-07-30,CUST1071,Amit Yadav,Male,62,Groceries,Almonds 500g,1,583.00,0.00,583.00,Nashik,Credit Card,Completed
+TXN10390,2026-08-02,CUST1096,Anjali Reddy,Female,61,Books & Stationery,Fountain Pen,1,473.00,0.10,425.70,Surat,Debit Card,Completed
+TXN10391,2026-08-03,CUST1166,Rahul Gupta,Male,37,Electronics,Earbuds,1,1593.00,0.00,1593.00,Ahmedabad,Cash on Delivery,Pending
+TXN10392,2026-08-03,CUST1113,Sneha Desai,Female,44,Beauty & Personal Care,Face Wash,1,260.00,0.00,260.00,Bengaluru,Credit Card,Completed
+TXN10393,2026-08-09,CUST1179,Aarti Kulkarni,Female,21,Groceries,Peanut Butter,1,285.00,0.15,242.25,Pune,Cash on Delivery,Cancelled
+TXN10394,2026-08-09,CUST1142,Isha Sharma,Female,23,Electronics,Earbuds,1,1421.00,0.00,1421.00,Delhi,UPI,Completed
+TXN10395,2026-08-11,CUST1098,Shweta Yadav,Female,47,Beauty & Personal Care,Face Wash,1,257.00,0.10,231.30,Bengaluru,UPI,Returned
+TXN10396,2026-08-12,CUST1100,Nikhil Sharma,Male,24,Clothing,Running Shoes,2,2523.00,0.10,4541.40,Ahmedabad,Debit Card,Completed
+TXN10397,2026-08-15,CUST1134,Meera Shah,Female,64,Beauty & Personal Care,Face Wash,1,267.00,0.20,213.60,Hyderabad,Credit Card,Completed
+TXN10398,2026-08-17,CUST1147,Rohan Joshi,Male,65,Beauty & Personal Care,Perfume,2,1660.00,0.15,2822.00,Bengaluru,Credit Card,Completed
+TXN10399,2026-08-17,CUST1019,Deepak Khan,Male,31,Electronics,Bluetooth Speaker,5,1867.00,0.15,7934.75,Chennai,Debit Card,
+TXN10400,2026-08-21,CUST1107,Anjali Iyer,Female,33,Books & Stationery,Notebook Pack,1,213.00,0.00,213.00,Pune,UPI,Returned
+TXN10175,2025-09-29,CUST1101,Vikram Kulkarni,Male,21,Clothing,Cotton T-Shirt,3,529.00,0.00,1587.00,Hyderabad,UPI,Completed
+TXN10401,2026-08-22,CUST1133,Suresh Nair,Male,57,Electronics,Power Bank,1,1249.00,0.00,1249.00,Jaipur,Debit Card,Returned
+TXN10402,2026-08-23,CUST1143,Nisha Reddy,Female,37,Beauty & Personal Care,Perfume,3,1686.00,0.10,4552.20,Chennai,Cash on Delivery,Completed
+TXN10403,2026-08-24,CUST1027,Isha Khan,Female,25,Electronics,Bluetooth Speaker,2,1833.00,0.10,3299.40,Delhi,Debit Card,Cancelled
+TXN10404,2026-08-24,CUST1081,Karan Khan,,35,Groceries,Green Tea Box,2,267.00,0.10,480.60,Thane,UPI,Completed
+TXN10405,2026-08-25,CUST1140,Amit Reddy,Male,64,Clothing,Kurta,1,977.00,0.25,732.75,Bengaluru,Credit Card,Shipped
+TXN10406,2026-08-25,CUST1073,Neha Patil,Female,37,Groceries,Peanut Butter,4,282.00,0.00,1128.00,Pune,UPI,Shipped
+TXN10407,2026-08-25,CUST1177,Roshni Sharma,Female,60,Books & Stationery,Desk Organizer,2,404.00,0.10,727.20,Thane,Credit Card,Completed
+TXN10408,2026-08-26,CUST1068,Amit Shah,Male,35,Home & Kitchen,Dinner Set,1,1832.00,0.00,1832.00,Mumbai,Debit Card,Completed
+TXN10409,2026-08-28,CUST1020,Aarti Kulkarni,Female,27,Beauty & Personal Care,Perfume,4,1521.00,0.10,5475.60,Pune,Net Banking,Completed
+TXN10410,2026-08-31,CUST1077,Vikram Khan,Male,44,Electronics,Webcam,1,2251.00,0.00,2251.00,Jaipur,UPI,Pending
+TXN10411,2026-09-03,CUST1107,Anjali Iyer,Female,33,Toys & Games,Board Game,1,968.00,0.10,871.20,Pune,UPI,Shipped
+TXN10412,2026-09-04,CUST1098,Shweta Yadav,Female,47,Electronics,Earbuds,2,1390.00,0.00,2780.00,Bengaluru,UPI,Completed
+TXN10413,2026-09-04,CUST1101,Vikram Kulkarni,,21,Toys & Games,Board Game,1,863.00,0.05,819.85,Hyderabad,UPI,Completed
+TXN10414,2026-09-06,CUST1013,Karan Nair,Male,47,Groceries,Green Tea Box,2,233.00,0.15,396.10,Chennai,UPI,Completed
+TXN10415,2026-09-07,CUST1125,Nisha Nair,Female,41,Home & Kitchen,Dinner Set,2,1814.00,0.15,3083.80,Mumbai,UPI,Shipped
+TXN10416,2026-09-12,CUST1083,Priya Singh,Female,34,Beauty & Personal Care,Sunscreen SPF50,3,374.00,0.05,1065.90,Mumbai,UPI,Completed
+TXN10417,2026-09-13,CUST1007,Neha Joshi,Female,39,Books & Stationery,Fountain Pen,2,548.00,0.25,822.00,Mumbai,UPI,Completed
+TXN10418,2026-09-14,CUST1060,Meera Khan,Female,22,Clothing,Formal Shirt,3,1137.00,0.00,3411.00,Mumbai,UPI,Completed
+TXN10419,2026-09-15,CUST1038,Sanjay Sharma,Male,55,Sports & Fitness,Cricket Bat,3,1752.00,0.00,5256.00,Hyderabad,UPI,Completed
+TXN10420,2026-09-16,CUST1138,Aditya Joshi,Male,,Clothing,Kurta,1,912.00,0.05,866.40,Jaipur,UPI,Shipped
+TXN10421,2026-09-16,CUST1005,Pooja Kulkarni,Female,55,Home & Kitchen,Electric Kettle,1,1115.00,0.00,1115.00,Pune,Cash on Delivery,Completed
+TXN10422,2026-09-17,CUST1120,Sneha Shah,Female,34,Beauty & Personal Care,Face Wash,3,232.00,0.10,626.40,Delhi,UPI,Completed
+TXN10423,2026-09-17,CUST1167,Meera Singh,Female,47,Home & Kitchen,Bedsheet Set,3,1213.00,0.20,2911.20,Kolkata,Debit Card,Completed
+TXN10424,2026-09-21,CUST1051,Karan Nair,Male,47,Groceries,Almonds 500g,3,560.00,0.00,1680.00,Delhi,Credit Card,Shipped
+TXN10425,2026-09-22,CUST1005,Pooja Kulkarni,Female,55,Home & Kitchen,Mixer Grinder,1,3246.00,0.25,2434.50,Pune,UPI,Completed
+TXN10426,2026-09-23,CUST1100,Nikhil Sharma,Male,24,Sports & Fitness,Yoga Mat,5,871.00,0.00,4355.00,Ahmedabad,Credit Card,Completed
+TXN10427,2026-09-25,CUST1098,Shweta Yadav,Female,47,Groceries,Peanut Butter,3,322.00,0.05,917.70,Bengaluru,Credit Card,Completed
+TXN10428,2026-09-27,CUST1155,Vikram Mehta,Male,54,Clothing,Kurta,3,848.00,0.10,2289.60,Lucknow,UPI,Completed
+TXN10429,2026-09-27,CUST1177,Roshni Sharma,Female,60,Beauty & Personal Care,Sunscreen SPF50,2,432.00,0.20,691.20,Thane,Debit Card,Completed
+TXN10430,2026-09-28,CUST1041,Arjun Chauhan,Male,31,Clothing,Kurta,3,913.00,0.00,2739.00,Hyderabad,UPI,Completed
+TXN10431,2026-09-29,CUST1082,Kavita Desai,Female,61,Sports & Fitness,Skipping Rope,1,218.00,0.15,185.30,Surat,Debit Card,Shipped
+TXN10432,2026-10-01,CUST1039,Rahul Yadav,Male,63,Books & Stationery,Notebook Pack,1,188.00,0.25,141.00,Chennai,Debit Card,Completed
+TXN10433,2026-10-02,CUST1153,Arjun Chauhan,Male,25,Clothing,Running Shoes,1,2311.00,0.15,1964.35,Jaipur,Net Banking,Completed
+TXN10434,2026-10-04,CUST1167,Meera Singh,Female,,Home & Kitchen,Bedsheet Set,1,1209.00,0.00,1209.00,Kolkata,Cash on Delivery,Completed
+TXN10435,2026-10-05,CUST1070,Suresh Kulkarni,Male,53,Toys & Games,Puzzle Set,6,578.00,0.15,2947.80,Kolkata,Wallet,Returned
+TXN10436,2026-10-06,CUST1158,Roshni Shah,Female,37,Home & Kitchen,Mixer Grinder,4,3550.00,0.05,13490.00,Hyderabad,Debit Card,Pending
+TXN10437,2026-10-08,CUST1081,Karan Khan,Male,35,Home & Kitchen,Electric Kettle,2,1124.00,0.10,2023.20,Thane,UPI,Completed
+TXN10438,2026-10-09,CUST1117,Karan Sharma,Male,23,Books & Stationery,Notebook Pack,1,215.00,0.10,193.50,Mumbai,Credit Card,Shipped
+TXN10439,2026-10-11,CUST1013,Karan Nair,Male,47,Clothing,Hoodie,1,1387.00,0.15,1178.95,Chennai,Credit Card,Completed
+TXN10440,2026-10-11,CUST1014,Neha Verma,Female,40,Beauty & Personal Care,Moisturizer,2,451.00,0.00,902.00,Pune,,Completed
+TXN10441,2026-10-13,CUST1179,Aarti Kulkarni,,21,Groceries,Almonds 500g,2,546.00,0.00,1092.00,Pune,Cash on Delivery,Completed
+TXN10442,2026-10-14,CUST1117,Karan Sharma,Male,23,Electronics,USB-C Charger,5,1043.00,0.15,4432.75,Chennai,UPI,Completed
+TXN10443,2026-10-16,CUST1116,Nisha Gupta,Female,47,Beauty & Personal Care,Face Wash,1,253.00,0.15,215.05,Ulhasnagar,Wallet,Completed
+TXN10444,2026-10-16,CUST1098,Shweta Yadav,Female,47,Electronics,Bluetooth Speaker,2,1950.00,0.10,3510.00,Bengaluru,Net Banking,Completed
+TXN10445,2026-10-17,CUST1014,Neha Verma,Female,40,Home & Kitchen,Mixer Grinder,6,3469.00,0.00,20814.00,Pune,Net Banking,Returned
+TXN10446,2026-10-17,CUST1001,Rahul Nair,Male,33,Groceries,Green Tea Box,2,230.00,0.05,437.00,Pune,Debit Card,Completed
+TXN10447,2026-10-20,CUST1056,,Male,43,Groceries,Almonds 500g,2,550.00,0.10,990.00,Mumbai,Net Banking,Completed
+TXN10448,2026-10-21,CUST1161,Vikram Sharma,Male,44,Groceries,Olive Oil 1L,1,742.00,0.10,667.80,Bengaluru,Net Banking,Completed
+TXN10449,2026-10-21,CUST1155,Vikram Mehta,Male,54,Clothing,Cotton T-Shirt,2,463.00,0.00,926.00,Lucknow,Debit Card,Shipped
+TXN10450,2026-10-23,CUST1153,Arjun Chauhan,Male,25,Groceries,Peanut Butter,2,285.00,0.10,513.00,Mumbai,UPI,Completed
+TXN10451,2026-10-24,CUST1098,Shweta Yadav,Female,47,Books & Stationery,Backpack,1,1285.00,0.05,1220.75,Bengaluru,Net Banking,Completed
+TXN10452,2026-10-26,CUST1106,Isha Chauhan,Female,58,Groceries,Olive Oil 1L,1,823.00,0.15,699.55,Pune,Wallet,Completed
+TXN10453,2026-10-26,CUST1177,Roshni Sharma,Female,60,Groceries,Green Tea Box,4,248.00,0.00,992.00,Thane,Debit Card,Cancelled
+TXN10454,2026-10-27,CUST1158,,Female,37,Groceries,Peanut Butter,2,314.00,0.15,533.80,Pune,UPI,Completed
+TXN10455,2026-10-28,CUST1031,Manish Sharma,Male,56,Electronics,Power Bank,3,1381.00,0.00,4143.00,Delhi,Credit Card,Completed
+TXN10456,2026-10-29,CUST1090,Nisha Iyer,Female,53,Groceries,Olive Oil 1L,1,737.00,0.00,737.00,Mumbai,UPI,
+TXN10457,2026-10-30,CUST1083,Priya Singh,Female,34,Books & Stationery,Notebook Pack,1,208.00,0.15,176.80,Mumbai,UPI,Completed
+TXN10458,2026-11-02,CUST1085,Riya Singh,,42,Books & Stationery,Backpack,3,1301.00,0.10,3512.70,Nashik,Debit Card,Cancelled
+TXN10459,2026-11-02,CUST1138,Aditya Joshi,Male,40,Sports & Fitness,Skipping Rope,2,211.00,0.15,358.70,Jaipur,UPI,Shipped
+TXN10460,2026-11-02,CUST1081,Karan Khan,Male,35,Groceries,Basmati Rice 5kg,3,621.00,0.15,1583.55,Delhi,Wallet,Completed
+TXN10461,2026-11-04,CUST1008,Anjali Verma,Female,40,Clothing,Hoodie,4,1445.00,0.10,5202.00,Chennai,Debit Card,Cancelled
+TXN10323,,CUST1151,Nikhil Chauhan,Male,24,Beauty & Personal Care,Hair Dryer,2,1226.00,0.00,2452.00,Thane,UPI,Completed
+TXN10462,2026-11-05,CUST1079,Harsh Chauhan,Male,32,Beauty & Personal Care,Hair Dryer,1,1361.00,0.00,1361.00,Delhi,Cash on Delivery,Completed
+TXN10463,2026-11-06,CUST1135,Roshni Reddy,Female,23,Clothing,Cotton T-Shirt,1,493.00,0.00,493.00,Pune,Credit Card,Pending
+TXN10464,2026-11-06,CUST1129,Roshni Singh,Female,54,Electronics,USB-C Charger,3,1085.00,0.10,2929.50,Ahmedabad,UPI,Cancelled
+TXN10465,2026-11-07,CUST1133,Suresh Nair,Male,57,Beauty & Personal Care,Moisturizer,1,430.00,0.05,408.50,Mumbai,UPI,Completed
+TXN10466,2026-11-07,CUST1153,Arjun Chauhan,Male,25,Sports & Fitness,Cricket Bat,1,1907.00,0.10,1716.30,Jaipur,UPI,Completed
+TXN10467,2026-11-08,CUST1080,Kavita Iyer,Female,32,Beauty & Personal Care,Moisturizer,1,439.00,0.00,439.00,Pune,Credit Card,Completed
+TXN10468,2026-11-10,CUST1039,Rahul Yadav,Male,63,Electronics,Wireless Mouse,2,645.00,0.10,1161.00,Chennai,Credit Card,Completed
+TXN10469,2026-11-11,CUST1037,Meera Kulkarni,Female,25,Toys & Games,RC Car,1,1636.00,0.00,1636.00,Hyderabad,UPI,Completed
+TXN10470,2026-11-13,CUST1173,Anjali Chauhan,Female,40,Electronics,Smartwatch,2,3253.00,0.00,6506.00,Bengaluru,Debit Card,Pending
+TXN10471,2026-11-13,CUST1180,Arjun Kulkarni,Male,62,Home & Kitchen,Mixer Grinder,4,3221.00,0.15,10951.40,Bengaluru,Debit Card,Returned
+TXN10472,2026-11-14,CUST1120,Sneha Shah,Female,34,Groceries,Basmati Rice 5kg,5,692.00,0.05,3287.00,Thane,Debit Card,Shipped
+TXN10473,2026-11-18,CUST1120,Sneha Shah,Female,34,Home & Kitchen,Water Bottle,4,330.00,0.00,1320.00,Thane,UPI,Cancelled
+TXN10474,2026-11-18,CUST1085,Riya Singh,Female,42,Books & Stationery,Python Programming Book,1,650.00,0.05,617.50,Nashik,Credit Card,Completed
+TXN10475,2026-11-20,CUST1090,Nisha Iyer,Female,53,Groceries,Olive Oil 1L,2,808.00,0.15,1373.60,,Debit Card,Completed
+TXN10476,2026-11-20,CUST1078,Arjun Gupta,Male,62,Groceries,Almonds 500g,1,563.00,0.00,563.00,Mumbai,Credit Card,Completed
+TXN10477,2026-11-22,CUST1054,Deepak Chauhan,Male,,Books & Stationery,Desk Organizer,6,398.00,0.10,2149.20,Ulhasnagar,Cash on Delivery,Completed
+TXN10478,2026-11-22,CUST1172,Sneha Gupta,Female,55,Electronics,Power Bank,2,1329.00,0.10,2392.20,Bengaluru,Debit Card,Pending
+TXN10479,2026-11-23,CUST1046,Rohan Joshi,Male,30,Clothing,Hoodie,1,1305.00,0.15,1109.25,Hyderabad,Credit Card,Completed
+TXN10480,2026-11-23,CUST1170,Rohan Sharma,Male,61,Electronics,Bluetooth Speaker,4,1920.00,0.20,6144.00,Jaipur,UPI,Completed
+TXN10481,2026-11-24,CUST1039,Rahul Yadav,Male,63,Home & Kitchen,Mixer Grinder,2,3267.00,0.00,6534.00,Chennai,UPI,Completed
+TXN10482,2026-11-25,CUST1174,Aarti Singh,Female,28,Clothing,Hoodie,5,1468.00,0.25,5505.00,Delhi,Debit Card,Completed
+TXN10455,2026-10-28,CUST1031,Manish Sharma,Male,56,Electronics,Power Bank,3,1381.00,0.00,4143.00,Delhi,Credit Card,Completed
+TXN10483,2026-11-26,CUST1033,Deepak Yadav,Male,23,Sports & Fitness,Yoga Mat,2,788.00,0.00,1576.00,Ahmedabad,Cash on Delivery,Completed
+TXN10484,2026-11-29,CUST1073,Neha Patil,Female,37,Sports & Fitness,Dumbbell Set,2,1994.00,0.10,3589.20,Delhi,Credit Card,Completed
+TXN10485,2026-11-30,CUST1055,Rahul Yadav,Male,29,Beauty & Personal Care,Perfume,2,1511.00,0.15,2568.70,Mumbai,Credit Card,Completed

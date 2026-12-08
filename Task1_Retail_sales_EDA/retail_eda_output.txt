@@ -1,0 +1,117 @@
+
+===== RETAIL SALES DATA ANALYSIS =====
+
+1. First 5 Records:
+  Transaction_ID  Order_Date  ...    Payment_Method Order_Status
+0       TXN10001  2025-01-03  ...            Wallet    Completed
+1       TXN10002  2025-01-03  ...            Wallet    Completed
+2       TXN10003  2025-01-09  ...       Credit Card    Completed
+3       TXN10004  2025-01-10  ...       Credit Card    Completed
+4       TXN10005  2025-01-15  ...  Cash on Delivery    Completed
+
+[5 rows x 15 columns]
+
+2. Dataset Shape:
+(500, 15)
+
+3. Column Information:
+<class 'pandas.DataFrame'>
+RangeIndex: 500 entries, 0 to 499
+Data columns (total 15 columns):
+ #   Column            Non-Null Count  Dtype  
+---  ------            --------------  -----  
+ 0   Transaction_ID    500 non-null    str    
+ 1   Order_Date        495 non-null    str    
+ 2   Customer_ID       497 non-null    str    
+ 3   Customer_Name     487 non-null    str    
+ 4   Gender            487 non-null    str    
+ 5   Age               480 non-null    float64
+ 6   Product_Category  500 non-null    str    
+ 7   Product_Name      500 non-null    str    
+ 8   Quantity          500 non-null    int64  
+ 9   Unit_Price        500 non-null    float64
+ 10  Discount          500 non-null    float64
+ 11  Total_Sales       500 non-null    float64
+ 12  City              486 non-null    str    
+ 13  Payment_Method    488 non-null    str    
+ 14  Order_Status      491 non-null    str    
+dtypes: float64(4), int64(1), str(10)
+memory usage: 58.7 KB
+None
+
+4. Missing Values:
+Transaction_ID       0
+Order_Date           5
+Customer_ID          3
+Customer_Name       13
+Gender              13
+Age                 20
+Product_Category     0
+Product_Name         0
+Quantity             0
+Unit_Price           0
+Discount             0
+Total_Sales          0
+City                14
+Payment_Method      12
+Order_Status         9
+dtype: int64
+
+5. Duplicate Rows:
+15
+
+6. Statistical Summary:
+              Age    Quantity  Unit_Price    Discount   Total_Sales
+count  480.000000  500.000000   500.00000  500.000000    500.000000
+mean    43.950000    2.316000  1097.68200    0.083100   2350.034300
+std     13.492966    1.418509   750.48459    0.077662   2395.353793
+min     19.000000    1.000000   187.00000    0.000000    141.000000
+25%     33.000000    1.000000   535.75000    0.000000    838.950000
+50%     44.000000    2.000000   925.00000    0.100000   1530.375000
+75%     56.000000    3.000000  1447.50000    0.150000   3017.800000
+max     65.000000    6.000000  3805.00000    0.250000  20814.000000
+
+7. Total Revenue:
+1175017.15
+
+8. Sales by Product Category:
+Product_Category
+Beauty & Personal Care     77882.15
+Books & Stationery         60259.75
+Clothing                  238659.85
+Electronics               324659.80
+Groceries                  95147.85
+Home & Kitchen            247158.70
+Sports & Fitness           53569.75
+Toys & Games               77679.30
+Name: Total_Sales, dtype: float64
+
+9. Sales by City:
+City
+Ahmedabad      59023.60
+Bengaluru     130060.50
+Chennai        95486.55
+Delhi         127819.35
+Hyderabad     101531.35
+Jaipur         49038.55
+Kolkata        51069.40
+Lucknow        32443.25
+Mumbai        172944.65
+Nashik         31855.95
+Pune          168907.90
+Surat          32843.20
+Thane          57792.55
+Ulhasnagar     38068.95
+Name: Total_Sales, dtype: float64
+
+10. Sales by Payment Method:
+Payment_Method
+UPI                 165
+Debit Card          105
+Credit Card          89
+Cash on Delivery     63
+Wallet               34
+Net Banking          32
+Name: count, dtype: int64
+
+Analysis completed. Graphs saved successfully.
