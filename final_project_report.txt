@@ -1,0 +1,42 @@
+HOUSE PRICE PREDICTION USING LINEAR REGRESSION
+
+1. INTRODUCTION
+This project predicts house prices using Machine Learning.
+Linear Regression is used to estimate property prices.
+
+2. OBJECTIVE
+To predict house prices based on area, bedrooms,
+bathrooms, location, age and other property features.
+
+3. DATASET
+Total Records: 1000
+Total Columns: 11
+Dataset Type: AI-generated simulated data.
+
+4. DATA CLEANING
+Missing numerical values were replaced using median.
+Missing categorical values were replaced using mode.
+Duplicate records were removed.
+
+5. TECHNOLOGIES USED
+Python
+Pandas
+Matplotlib
+Scikit-learn
+Linear Regression
+
+6. MODEL PERFORMANCE
+Mean Absolute Error: 18.80
+Mean Squared Error: 822.22
+R2 Score: 0.8923
+
+7. PREDICTION RESULT
+Sample House Area: 1000 sqft
+Bedrooms: 2
+Bathrooms: 2
+Predicted Price: 247.62 Lakhs
+
+8. CONCLUSION
+The Linear Regression model was trained successfully.
+It predicts estimated house prices using property features.
+The dataset used in this project is simulated.

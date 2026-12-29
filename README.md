@@ -1,70 +1,82 @@
-\# Customer Sentiment Analysis
+\# House Price Prediction Using Linear Regression
 
 
 
 \## Project Overview
 
-This project analyzes customer reviews and classifies them into Positive, Negative and Neutral categories.
+This project predicts house prices using Machine Learning and Linear Regression.
 
 
 
 \## Dataset
 
-\- Total customer reviews: 100
+\- 1000 house records
 
-\- Columns: Review\_ID, Customer\_Review, Rating
+\- 11 columns
+
+\- AI-generated simulated Indian housing data
+
+\- Target variable: Price\_in\_Lakhs
 
 
 
-\## Tools and Technologies
+\## Technologies Used
 
-\- Python 3.12
+\- Python
 
 \- Pandas
 
 \- Matplotlib
 
-\- WordCloud
+\- Scikit-learn
+
+\- Linear Regression
 
 
 
-\## Sentiment Classification
+\## Data Preprocessing
 
-\- Rating 4 and 5: Positive
+\- Handled missing numerical values using median.
 
-\- Rating 1 and 2: Negative
+\- Handled missing categorical values using mode.
 
-\- Rating 3: Neutral
-
-
-
-\## Visualizations
-
-1\. Sentiment Bar Chart
-
-2\. Sentiment Distribution Pie Chart
-
-3\. Customer Review Word Cloud
+\- Removed duplicate rows.
 
 
 
-\## Key Findings
+\## Model Performance
 
-\- Positive reviews: 40
+\- Mean Absolute Error: 18.80
 
-\- Negative reviews: 30
+\- Mean Squared Error: 822.22
 
-\- Neutral reviews: 30
+\- R2 Score: 0.8923
+
+
+
+\## Prediction Example
+
+For a 1000 sqft house with 2 bedrooms and 2 bathrooms:
+
+
+
+Predicted Price: 247.62 Lakhs
+
+
+
+\## Project Output
+
+\- Cleaned dataset
+
+\- Trained ML model
+
+\- Actual vs Predicted graph
+
+\- House price prediction script
 
 
 
 \## Conclusion
 
-This project helps understand customer feedback and identify customer satisfaction levels.
-
-
-
-\## Author
-
-Roshni Yadav
+The Linear Regression model was trained to estimate house prices based on property features.
 

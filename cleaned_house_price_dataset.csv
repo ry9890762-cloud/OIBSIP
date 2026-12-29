@@ -1,0 +1,1001 @@
+House_ID,Area_sqft,Bedrooms,Bathrooms,Age_of_House,Location,Floor,Parking,Furnishing_Status,Distance_from_City_Center_km,Price_in_Lakhs
+H0001,491.0,1,1.0,14.0,Bangalore,17.0,Yes,Unfurnished,26.1,43.68
+H0002,1020.0,2,2.0,17.0,Thane,14.0,No,Furnished,11.2,134.17
+H0003,479.0,1,1.0,9.0,Pune,6.0,Yes,Furnished,30.7,43.09
+H0004,540.0,1,1.0,11.0,Bangalore,21.0,Yes,Furnished,11.4,57.58
+H0005,1301.0,3,4.0,22.0,Mumbai,2.0,Yes,Unfurnished,9.3,269.32
+H0006,938.0,2,2.0,6.0,Pune,23.0,Yes,Unfurnished,30.5,73.88
+H0007,1938.0,4,4.0,9.0,Bangalore,19.0,No,Semi-Furnished,9.4,200.82
+H0008,890.0,2,2.0,19.0,Bangalore,16.0,Yes,Unfurnished,15.1,82.22
+H0009,1360.0,3,2.0,8.0,Mumbai,22.0,Yes,Furnished,13.5,279.29
+H0010,838.0,2,2.0,7.0,Thane,10.0,Yes,Unfurnished,31.5,109.0
+H0011,1481.0,3,3.0,4.0,Thane,7.0,Yes,Semi-Furnished,16.5,207.26
+H0012,946.0,2,3.0,7.0,Pune,4.0,No,Furnished,24.6,81.86
+H0013,910.0,2,2.0,8.0,Navi Mumbai,24.0,No,Furnished,28.0,106.34
+H0014,1991.0,4,4.0,4.0,Bangalore,10.0,Yes,Semi-Furnished,22.3,181.29
+H0015,1007.0,2,1.0,4.0,Thane,21.0,Yes,Furnished,33.1,123.62
+H0016,544.0,1,1.0,19.0,Delhi,8.0,No,Unfurnished,28.3,56.01
+H0017,1348.0,3,3.0,12.0,Navi Mumbai,24.0,Yes,Semi-Furnished,14.6,149.98
+H0018,1417.0,3,3.0,6.0,Mumbai,22.0,Yes,Unfurnished,33.3,279.4
+H0019,674.0,1,2.0,3.0,Bangalore,8.0,No,Furnished,18.8,67.49
+H0020,772.0,2,2.0,4.0,Navi Mumbai,12.0,Yes,Furnished,1.8,110.97
+H0021,2294.0,4,4.0,1.0,Bangalore,20.0,Yes,Unfurnished,9.8,235.86
+H0022,1081.0,3,3.0,9.0,Thane,5.0,No,Unfurnished,22.1,158.91
+H0023,2975.0,5,5.0,4.0,Pune,0.0,No,Semi-Furnished,6.3,269.86
+H0024,1093.0,2,2.0,10.0,Pune,7.0,No,Unfurnished,17.95,72.66
+H0025,1482.0,3,3.0,14.0,Bangalore,15.0,Yes,Furnished,13.3,137.17
+H0026,938.0,2,3.0,10.0,Delhi,3.0,No,Unfurnished,19.2,128.53
+H0027,1958.0,4,4.0,6.0,Thane,8.0,Yes,Semi-Furnished,1.1,321.14
+H0028,923.0,2,3.0,4.0,Mumbai,23.0,Yes,Semi-Furnished,29.8,182.33
+H0029,1357.0,3,2.0,2.0,Mumbai,1.0,Yes,Semi-Furnished,13.3,339.08
+H0030,833.0,2,2.0,18.0,Bangalore,1.0,Yes,Unfurnished,5.8,85.24
+H0031,887.0,2,2.0,10.0,Bangalore,11.0,No,Furnished,15.9,90.18
+H0032,1433.0,3,3.0,6.0,Pune,0.0,No,Semi-Furnished,17.5,121.81
+H0033,835.0,2,2.0,12.0,Delhi,0.0,Yes,Semi-Furnished,22.7,112.2
+H0034,1896.0,4,4.0,16.0,Thane,4.0,Yes,Semi-Furnished,18.8,250.54
+H0035,769.0,2,1.0,4.0,Thane,12.0,No,Furnished,2.5,119.05
+H0036,1465.0,3,3.0,10.0,Delhi,21.0,Yes,Furnished,30.6,184.79
+H0037,980.0,2,2.0,10.0,Mumbai,3.0,No,Furnished,16.5,208.41
+H0038,945.0,2,2.0,21.0,Thane,13.0,No,Semi-Furnished,3.6,141.67
+H0039,1026.0,2,2.0,6.0,Delhi,18.0,Yes,Furnished,27.3,146.88
+H0040,565.0,1,1.0,4.0,Bangalore,16.0,Yes,Unfurnished,23.4,56.08
+H0041,586.0,1,2.0,10.0,Thane,17.0,Yes,Semi-Furnished,23.1,80.14
+H0042,1451.0,3,3.0,13.0,Pune,9.0,Yes,Semi-Furnished,15.5,131.99
+H0043,1384.0,3,3.0,9.0,Bangalore,23.0,Yes,Semi-Furnished,15.0,145.23
+H0044,1310.0,3,3.0,22.0,Delhi,1.0,Yes,Semi-Furnished,19.2,185.03
+H0045,708.0,1,1.0,6.0,Pune,2.0,Yes,Furnished,2.7,77.96
+H0046,870.0,2,2.0,9.0,Bangalore,22.0,Yes,Semi-Furnished,11.2,96.82
+H0047,515.0,1,1.0,2.0,Thane,1.0,Yes,Semi-Furnished,34.6,57.11
+H0048,1472.0,3,2.0,3.0,Delhi,4.0,Yes,Furnished,23.5,213.21
+H0049,1442.0,3,4.0,4.0,Bangalore,4.0,Yes,Furnished,15.2,155.75
+H0050,764.0,2,2.0,7.0,Mumbai,0.0,No,Semi-Furnished,8.6,169.53
+H0051,1588.0,3,3.0,2.0,Delhi,3.0,Yes,Unfurnished,26.3,250.03
+H0052,553.0,1,2.0,12.0,Mumbai,14.0,Yes,Unfurnished,9.8,109.84
+H0053,797.0,2,3.0,4.0,Bangalore,17.0,Yes,Furnished,6.5,106.89
+H0054,639.0,1,1.0,32.0,Bangalore,2.0,No,Semi-Furnished,6.3,48.83
+H0055,989.0,2,2.0,4.0,Bangalore,24.0,Yes,Semi-Furnished,17.95,99.68
+H0056,1187.0,3,3.0,8.0,Bangalore,2.0,Yes,Semi-Furnished,22.9,135.76
+H0057,2547.0,4,4.0,8.0,Thane,17.0,Yes,Semi-Furnished,3.4,342.95
+H0058,992.0,2,2.0,3.0,Navi Mumbai,20.0,No,Semi-Furnished,4.9,123.49
+H0059,918.0,2,1.0,7.0,Mumbai,13.0,Yes,Furnished,22.6,197.72
+H0060,1667.0,3,3.0,7.0,Mumbai,12.0,Yes,Unfurnished,20.4,328.45
+H0061,2140.0,4,4.0,15.0,Bangalore,2.0,Yes,Semi-Furnished,17.95,202.54
+H0062,1395.0,3,3.0,11.0,Thane,6.0,Yes,Semi-Furnished,7.1,188.27
+H0063,995.0,2,2.0,12.0,Navi Mumbai,22.0,Yes,Furnished,25.7,107.88
+H0064,1497.0,3,2.0,15.0,Bangalore,9.0,No,Unfurnished,32.8,107.24
+H0065,972.0,2,2.0,12.0,Navi Mumbai,0.0,Yes,Semi-Furnished,21.4,93.83
+H0066,995.0,5,5.0,10.0,Navi Mumbai,18.0,Yes,Unfurnished,7.7,351.15
+H0067,832.0,2,3.0,4.0,Navi Mumbai,17.0,Yes,Unfurnished,24.1,87.09
+H0068,1421.0,3,4.0,9.0,Delhi,1.0,Yes,Semi-Furnished,12.7,230.01
+H0069,555.0,1,2.0,4.0,Mumbai,12.0,No,Unfurnished,2.7,114.42
+H0070,772.0,2,3.0,7.0,Thane,3.0,No,Furnished,11.3,103.62
+H0071,995.0,3,4.0,6.0,Delhi,1.0,Yes,Furnished,31.8,161.37
+H0072,1494.0,3,3.0,7.0,Thane,16.0,Yes,Unfurnished,15.0,191.85
+H0073,632.0,2,1.0,2.0,Pune,3.0,No,Furnished,30.4,49.41
+H0074,995.0,4,3.0,0.0,Delhi,15.0,Yes,Semi-Furnished,18.3,358.77
+H0075,1319.0,3,3.0,6.0,Mumbai,4.0,Yes,Semi-Furnished,18.6,266.58
+H0076,1064.0,2,2.0,17.0,Delhi,25.0,No,Furnished,1.2,162.52
+H0077,865.0,2,1.0,8.0,Delhi,18.0,Yes,Semi-Furnished,22.7,117.93
+H0078,992.0,2,3.0,16.0,Bangalore,9.0,No,Unfurnished,4.7,101.26
+H0079,1333.0,3,2.0,4.0,Navi Mumbai,11.0,Yes,Unfurnished,17.3,162.71
+H0080,932.0,2,3.0,5.0,Bangalore,1.0,Yes,Semi-Furnished,9.9,94.81
+H0081,1001.0,2,2.0,33.0,Bangalore,1.0,No,Furnished,14.3,84.96
+H0082,1983.0,4,4.0,4.0,Thane,12.0,Yes,Semi-Furnished,17.95,260.99
+H0083,2351.0,4,4.0,12.0,Bangalore,0.0,Yes,Semi-Furnished,1.5,261.68
+H0084,1233.0,3,3.0,12.0,Mumbai,16.0,Yes,Unfurnished,10.7,251.95
+H0085,3002.0,5,5.0,11.0,Mumbai,9.0,Yes,Furnished,34.6,630.41
+H0086,1555.0,3,2.0,12.0,Mumbai,3.0,Yes,Unfurnished,3.0,337.74
+H0087,1510.0,3,4.0,4.0,Bangalore,13.0,Yes,Semi-Furnished,11.9,162.63
+H0088,1721.0,3,3.0,6.0,Thane,14.0,Yes,Semi-Furnished,11.9,219.16
+H0089,835.0,2,2.0,0.0,Mumbai,19.0,Yes,Unfurnished,13.9,177.34
+H0090,767.0,2,2.0,21.0,Navi Mumbai,5.0,Yes,Unfurnished,24.3,72.86
+H0091,810.0,2,2.0,12.0,Mumbai,14.0,Yes,Semi-Furnished,9.4,172.69
+H0092,1510.0,3,3.0,4.0,Bangalore,21.0,No,Unfurnished,16.6,144.16
+H0093,974.0,2,2.0,4.0,Thane,7.0,Yes,Semi-Furnished,22.9,117.85
+H0094,931.0,2,1.0,17.0,Thane,21.0,No,Furnished,12.0,130.61
+H0095,796.0,2,2.0,4.0,Delhi,18.0,No,Unfurnished,33.3,92.01
+H0096,1004.0,2,2.0,4.0,Navi Mumbai,11.0,No,Semi-Furnished,34.3,95.66
+H0097,784.0,2,2.0,3.0,Thane,22.0,Yes,Unfurnished,5.1,115.25
+H0098,1594.0,3,2.0,14.0,Mumbai,25.0,Yes,Unfurnished,12.7,365.11
+H0099,1880.0,3,3.0,16.0,Mumbai,6.0,Yes,Semi-Furnished,8.1,416.2
+H0100,584.0,1,1.0,7.0,Pune,25.0,No,Semi-Furnished,17.95,55.31
+H0101,599.0,1,1.0,16.0,Pune,0.0,No,Semi-Furnished,17.7,39.62
+H0102,865.0,2,1.0,10.0,Bangalore,3.0,No,Unfurnished,20.2,66.96
+H0103,1095.0,3,2.0,3.0,Delhi,1.0,Yes,Semi-Furnished,15.5,147.67
+H0104,1298.0,3,3.0,20.0,Pune,9.0,Yes,Semi-Furnished,10.3,127.69
+H0105,486.0,1,1.0,3.0,Bangalore,24.0,No,Furnished,10.5,60.12
+H0106,1156.0,3,3.0,7.0,Bangalore,15.0,Yes,Semi-Furnished,34.7,99.96
+H0107,675.0,1,2.0,7.0,Thane,16.0,No,Furnished,32.4,80.07
+H0108,950.0,2,2.0,6.0,Delhi,2.0,Yes,Unfurnished,3.6,137.0
+H0109,3032.0,5,5.0,1.0,Mumbai,13.0,Yes,Semi-Furnished,23.3,606.19
+H0110,539.0,1,1.0,28.0,Pune,9.0,No,Semi-Furnished,16.5,40.16
+H0111,548.0,1,1.0,1.0,Thane,12.0,No,Semi-Furnished,24.4,66.13
+H0112,1026.0,2,2.0,21.0,Delhi,12.0,Yes,Semi-Furnished,21.3,148.61
+H0113,1394.0,3,3.0,4.0,Delhi,5.0,No,Semi-Furnished,31.2,191.45
+H0114,2233.0,4,4.0,5.0,Navi Mumbai,24.0,Yes,Furnished,3.3,331.22
+H0115,2831.0,5,4.0,20.0,Mumbai,14.0,Yes,Unfurnished,12.9,605.99
+H0116,537.0,1,1.0,11.0,Pune,10.0,No,Furnished,34.5,42.2
+H0117,465.0,1,1.0,2.0,Bangalore,1.0,Yes,Semi-Furnished,7.2,52.74
+H0118,1067.0,3,3.0,2.0,Bangalore,19.0,Yes,Semi-Furnished,5.3,123.58
+H0119,891.0,2,1.0,10.0,Thane,12.0,Yes,Semi-Furnished,25.8,121.97
+H0120,2114.0,4,5.0,3.0,Navi Mumbai,10.0,Yes,Unfurnished,27.4,241.19
+H0121,1183.0,3,2.0,12.0,Navi Mumbai,17.0,No,Furnished,23.9,136.98
+H0122,557.0,1,1.0,12.0,Navi Mumbai,3.0,Yes,Furnished,27.4,64.87
+H0123,1409.0,3,3.0,4.0,Mumbai,13.0,Yes,Furnished,24.6,339.41
+H0124,415.0,1,1.0,5.0,Thane,22.0,Yes,Furnished,5.6,60.07
+H0125,818.0,2,2.0,10.0,Mumbai,12.0,No,Semi-Furnished,21.7,188.6
+H0126,964.0,2,3.0,4.0,Thane,0.0,Yes,Semi-Furnished,27.4,119.6
+H0127,995.0,2,1.0,8.0,Delhi,5.0,No,Furnished,30.4,109.69
+H0128,1206.0,3,2.0,34.0,Mumbai,1.0,Yes,Unfurnished,9.4,216.85
+H0129,1426.0,3,3.0,11.0,Mumbai,13.0,Yes,Furnished,5.3,299.83
+H0130,3255.0,5,5.0,6.0,Navi Mumbai,9.0,Yes,Semi-Furnished,27.6,366.77
+H0131,3170.0,5,4.0,30.0,Mumbai,3.0,Yes,Semi-Furnished,9.7,573.89
+H0132,909.0,2,1.0,14.0,Pune,17.0,Yes,Semi-Furnished,2.1,90.38
+H0133,528.0,1,1.0,3.0,Navi Mumbai,4.0,No,Semi-Furnished,29.1,57.1
+H0134,1294.0,3,2.0,3.0,Thane,8.0,Yes,Unfurnished,18.2,162.92
+H0135,3062.0,5,4.0,8.0,Navi Mumbai,25.0,Yes,Semi-Furnished,12.1,379.14
+H0136,995.0,2,3.0,10.0,Mumbai,1.0,No,Semi-Furnished,1.4,201.76
+H0137,989.0,2,2.0,0.0,Pune,6.0,No,Unfurnished,2.2,91.61
+H0138,934.0,2,3.0,30.0,Thane,8.0,Yes,Unfurnished,27.9,116.0
+H0139,995.0,1,2.0,6.0,Bangalore,13.0,Yes,Semi-Furnished,17.7,67.86
+H0140,1415.0,3,2.0,15.0,Mumbai,6.0,Yes,Unfurnished,6.1,307.15
+H0141,1006.0,2,2.0,6.0,Thane,25.0,Yes,Furnished,13.2,142.75
+H0142,1546.0,3,3.0,8.0,Thane,0.0,Yes,Unfurnished,6.6,210.99
+H0143,1264.0,3,3.0,7.0,Pune,24.0,Yes,Semi-Furnished,4.8,132.52
+H0144,1096.0,3,2.0,8.0,Navi Mumbai,13.0,Yes,Unfurnished,10.4,131.68
+H0145,1090.0,2,1.0,18.0,Thane,0.0,No,Semi-Furnished,17.95,128.23
+H0146,948.0,2,1.0,25.0,Delhi,3.0,No,Semi-Furnished,8.1,113.66
+H0147,1111.0,3,3.0,23.0,Delhi,2.0,Yes,Semi-Furnished,12.7,140.91
+H0148,1280.0,3,4.0,35.0,Navi Mumbai,7.0,Yes,Semi-Furnished,17.2,135.41
+H0149,1005.0,2,2.0,4.0,Thane,8.0,Yes,Semi-Furnished,15.3,126.9
+H0150,2029.0,4,4.0,11.0,Mumbai,16.0,Yes,Semi-Furnished,5.4,491.82
+H0151,525.0,1,2.0,4.0,Bangalore,8.0,No,Semi-Furnished,2.3,56.57
+H0152,1635.0,3,3.0,18.0,Pune,18.0,Yes,Semi-Furnished,2.2,135.31
+H0153,489.0,1,1.0,3.0,Mumbai,7.0,Yes,Semi-Furnished,12.9,114.04
+H0154,506.0,1,2.0,19.0,Navi Mumbai,6.0,Yes,Semi-Furnished,25.4,48.31
+H0155,943.0,2,2.0,9.0,Mumbai,7.0,No,Semi-Furnished,5.5,227.45
+H0156,586.0,1,1.0,7.0,Bangalore,8.0,Yes,Semi-Furnished,27.8,52.93
+H0157,593.0,1,1.0,8.0,Delhi,21.0,No,Unfurnished,25.3,82.2
+H0158,621.0,1,2.0,2.0,Bangalore,6.0,No,Unfurnished,1.1,68.01
+H0159,941.0,2,2.0,3.0,Bangalore,7.0,No,Unfurnished,1.9,91.4
+H0160,1482.0,3,3.0,9.0,Bangalore,24.0,Yes,Semi-Furnished,7.6,138.29
+H0161,542.0,1,1.0,8.0,Mumbai,16.0,No,Furnished,2.9,125.7
+H0162,1410.0,3,2.0,4.0,Pune,4.0,Yes,Semi-Furnished,19.1,115.35
+H0163,1418.0,3,2.0,6.0,Delhi,22.0,Yes,Semi-Furnished,2.3,257.5
+H0164,574.0,1,1.0,11.0,Mumbai,4.0,Yes,Unfurnished,28.3,106.32
+H0165,611.0,1,2.0,4.0,Navi Mumbai,4.0,Yes,Furnished,17.8,85.27
+H0166,1493.0,3,2.0,1.0,Thane,11.0,Yes,Unfurnished,25.8,183.28
+H0167,1407.0,3,3.0,22.0,Bangalore,17.0,Yes,Semi-Furnished,26.5,122.04
+H0168,830.0,2,1.0,10.0,Bangalore,4.0,Yes,Furnished,18.2,86.02
+H0169,1411.0,3,2.0,5.0,Delhi,19.0,Yes,Semi-Furnished,32.5,195.6
+H0170,558.0,1,1.0,4.0,Pune,4.0,Yes,Unfurnished,34.7,40.87
+H0171,941.0,2,2.0,4.0,Delhi,20.0,Yes,Unfurnished,13.2,130.04
+H0172,1770.0,3,3.0,18.0,Navi Mumbai,2.0,No,Semi-Furnished,5.3,228.46
+H0173,862.0,2,2.0,2.0,Delhi,12.0,Yes,Unfurnished,13.4,126.12
+H0174,1470.0,3,3.0,11.0,Pune,16.0,No,Semi-Furnished,8.6,131.35
+H0175,1037.0,2,1.0,11.0,Mumbai,6.0,Yes,Semi-Furnished,19.1,172.09
+H0176,1416.0,3,2.0,14.0,Mumbai,15.0,No,Unfurnished,13.9,307.7
+H0177,1178.0,2,3.0,6.0,Thane,17.0,No,Unfurnished,17.3,152.23
+H0178,878.0,2,2.0,21.0,Pune,16.0,Yes,Furnished,17.95,78.56
+H0179,955.0,2,3.0,14.0,Pune,10.0,No,Semi-Furnished,10.3,83.24
+H0180,831.0,2,3.0,5.0,Bangalore,20.0,Yes,Semi-Furnished,19.3,86.32
+H0181,1340.0,3,3.0,4.0,Pune,19.0,Yes,Semi-Furnished,12.4,128.81
+H0182,576.0,1,2.0,7.0,Pune,8.0,No,Unfurnished,27.7,42.47
+H0183,616.0,1,1.0,5.0,Navi Mumbai,19.0,Yes,Semi-Furnished,22.7,76.51
+H0184,581.0,1,1.0,8.0,Delhi,23.0,No,Semi-Furnished,1.3,91.87
+H0185,995.0,1,1.0,8.0,Bangalore,21.0,Yes,Semi-Furnished,23.4,67.8
+H0186,1384.0,3,2.0,6.0,Bangalore,19.0,Yes,Furnished,6.8,156.94
+H0187,883.0,2,1.0,24.0,Thane,19.0,Yes,Furnished,25.6,103.88
+H0188,3800.0,5,5.0,5.0,Mumbai,20.0,Yes,Semi-Furnished,17.95,816.73
+H0189,586.0,1,1.0,4.0,Bangalore,7.0,Yes,Semi-Furnished,14.7,54.48
+H0190,1279.0,3,3.0,8.0,Delhi,18.0,Yes,Semi-Furnished,24.6,178.74
+H0191,843.0,2,2.0,10.0,Pune,5.0,Yes,Semi-Furnished,30.1,61.97
+H0192,815.0,2,1.0,10.0,Delhi,9.0,Yes,Unfurnished,27.5,94.46
+H0193,1557.0,3,3.0,10.0,Mumbai,24.0,Yes,Furnished,19.5,288.86
+H0194,2773.0,5,5.0,8.0,Pune,7.0,Yes,Furnished,25.6,234.21
+H0195,1421.0,3,2.0,8.0,Mumbai,21.0,Yes,Unfurnished,15.1,345.63
+H0196,555.0,1,1.0,12.0,Mumbai,10.0,No,Furnished,27.8,108.31
+H0197,1000.0,2,2.0,3.0,Navi Mumbai,5.0,No,Furnished,29.2,116.37
+H0198,1257.0,3,3.0,4.0,Pune,2.0,Yes,Semi-Furnished,5.7,147.38
+H0199,801.0,2,2.0,1.0,Delhi,14.0,Yes,Furnished,9.1,139.05
+H0200,1437.0,3,3.0,3.0,Delhi,11.0,No,Unfurnished,10.2,201.49
+H0201,986.0,2,2.0,17.0,Bangalore,12.0,No,Unfurnished,6.6,88.93
+H0202,956.0,2,1.0,12.0,Pune,1.0,Yes,Unfurnished,14.3,79.09
+H0203,1264.0,3,3.0,26.0,Navi Mumbai,6.0,Yes,Semi-Furnished,7.6,139.0
+H0204,1513.0,3,3.0,22.0,Mumbai,0.0,Yes,Semi-Furnished,21.2,277.32
+H0205,510.0,1,1.0,12.0,Mumbai,7.0,No,Furnished,4.5,127.87
+H0206,524.0,1,1.0,9.0,Delhi,24.0,No,Unfurnished,10.2,78.31
+H0207,1241.0,3,3.0,8.0,Mumbai,3.0,Yes,Unfurnished,23.6,223.64
+H0208,1063.0,2,2.0,0.0,Bangalore,17.0,Yes,Semi-Furnished,14.6,108.0
+H0209,989.0,2,1.0,7.0,Mumbai,0.0,No,Unfurnished,15.3,199.25
+H0210,986.0,2,2.0,5.0,Navi Mumbai,14.0,No,Semi-Furnished,28.1,110.41
+H0211,1609.0,3,2.0,3.0,Bangalore,23.0,Yes,Semi-Furnished,34.5,155.99
+H0212,1872.0,3,2.0,11.0,Navi Mumbai,8.0,No,Furnished,20.2,246.99
+H0213,731.0,2,1.0,7.0,Delhi,5.0,Yes,Semi-Furnished,3.7,111.4
+H0214,838.0,2,3.0,8.0,Bangalore,14.0,Yes,Unfurnished,4.5,89.96
+H0215,851.0,2,2.0,3.0,Bangalore,7.0,Yes,Unfurnished,33.9,77.19
+H0216,826.0,2,2.0,15.0,Bangalore,23.0,Yes,Unfurnished,24.1,73.28
+H0217,801.0,2,2.0,5.0,Mumbai,22.0,No,Furnished,26.6,168.89
+H0218,886.0,2,3.0,10.0,Mumbai,16.0,Yes,Semi-Furnished,24.0,179.66
+H0219,1195.0,3,3.0,8.0,Pune,16.0,Yes,Semi-Furnished,7.1,99.7
+H0220,582.0,1,2.0,0.0,Thane,15.0,Yes,Unfurnished,16.2,81.38
+H0221,563.0,1,2.0,11.0,Delhi,19.0,No,Semi-Furnished,28.1,74.69
+H0222,995.0,2,1.0,7.0,Thane,11.0,Yes,Unfurnished,30.5,121.86
+H0223,2227.0,4,4.0,1.0,Bangalore,25.0,Yes,Semi-Furnished,9.1,245.57
+H0224,1501.0,3,3.0,2.0,Pune,12.0,Yes,Semi-Furnished,21.3,123.78
+H0225,534.0,1,1.0,15.0,Delhi,0.0,Yes,Unfurnished,6.3,71.45
+H0226,2634.0,4,5.0,1.0,Pune,18.0,Yes,Semi-Furnished,33.6,183.47
+H0227,995.0,2,2.0,8.0,Mumbai,17.0,Yes,Unfurnished,9.6,201.01
+H0228,714.0,2,3.0,28.0,Navi Mumbai,25.0,No,Semi-Furnished,17.95,78.04
+H0229,1847.0,4,4.0,11.0,Navi Mumbai,10.0,Yes,Furnished,8.9,231.49
+H0230,443.0,1,1.0,13.0,Mumbai,11.0,No,Semi-Furnished,21.9,92.24
+H0231,921.0,2,2.0,6.0,Mumbai,14.0,No,Furnished,23.4,168.76
+H0232,906.0,2,1.0,1.0,Thane,10.0,No,Semi-Furnished,12.2,122.09
+H0233,528.0,1,1.0,9.0,Pune,20.0,No,Unfurnished,28.8,36.51
+H0234,1737.0,3,2.0,3.0,Navi Mumbai,11.0,Yes,Semi-Furnished,31.1,198.07
+H0235,980.0,2,2.0,2.0,Pune,20.0,Yes,Semi-Furnished,30.1,90.43
+H0236,608.0,1,1.0,8.0,Bangalore,11.0,No,Unfurnished,12.2,56.4
+H0237,817.0,2,2.0,3.0,Thane,5.0,Yes,Semi-Furnished,26.3,114.25
+H0238,809.0,2,1.0,8.0,Bangalore,25.0,No,Semi-Furnished,20.0,76.47
+H0239,562.0,1,1.0,4.0,Mumbai,13.0,No,Semi-Furnished,21.1,127.97
+H0240,571.0,1,1.0,7.0,Mumbai,18.0,No,Unfurnished,17.2,109.12
+H0241,1088.0,3,3.0,5.0,Bangalore,15.0,Yes,Furnished,21.4,109.88
+H0242,900.0,2,2.0,7.0,Bangalore,9.0,Yes,Semi-Furnished,5.6,104.55
+H0243,921.0,2,2.0,21.0,Delhi,25.0,Yes,Unfurnished,14.9,110.97
+H0244,545.0,1,1.0,14.0,Navi Mumbai,9.0,Yes,Unfurnished,7.0,65.87
+H0245,830.0,2,2.0,7.0,Navi Mumbai,25.0,No,Furnished,17.95,111.77
+H0246,860.0,2,3.0,19.0,Pune,11.0,Yes,Semi-Furnished,5.3,89.81
+H0247,1370.0,3,2.0,10.0,Navi Mumbai,0.0,Yes,Semi-Furnished,8.2,167.45
+H0248,930.0,2,3.0,18.0,Thane,0.0,No,Unfurnished,27.6,99.36
+H0249,2252.0,4,4.0,2.0,Thane,25.0,Yes,Semi-Furnished,19.7,314.44
+H0250,2372.0,4,4.0,3.0,Thane,13.0,Yes,Semi-Furnished,1.8,340.47
+H0251,995.0,1,1.0,9.0,Bangalore,10.0,No,Unfurnished,27.8,39.03
+H0252,529.0,1,1.0,7.0,Pune,21.0,Yes,Furnished,31.9,54.25
+H0253,589.0,1,1.0,7.0,Thane,16.0,No,Unfurnished,30.9,62.89
+H0254,1502.0,3,3.0,12.0,Delhi,17.0,Yes,Unfurnished,29.0,182.19
+H0255,530.0,1,1.0,9.0,Delhi,17.0,Yes,Semi-Furnished,34.7,66.99
+H0256,1532.0,3,3.0,15.0,Bangalore,5.0,Yes,Semi-Furnished,20.9,157.23
+H0257,1564.0,3,2.0,14.0,Bangalore,2.0,Yes,Unfurnished,33.7,120.39
+H0258,1617.0,3,3.0,3.0,Mumbai,18.0,Yes,Semi-Furnished,33.3,306.23
+H0259,1116.0,2,1.0,0.0,Mumbai,0.0,Yes,Unfurnished,11.7,224.52
+H0260,2598.0,5,5.0,8.0,Navi Mumbai,18.0,Yes,Semi-Furnished,30.4,284.9
+H0261,560.0,1,1.0,3.0,Mumbai,3.0,Yes,Semi-Furnished,27.9,118.45
+H0262,921.0,2,1.0,8.0,Bangalore,6.0,Yes,Furnished,27.4,94.77
+H0263,909.0,2,2.0,8.0,Delhi,18.0,No,Semi-Furnished,31.5,114.52
+H0264,1936.0,4,4.0,6.0,Mumbai,16.0,Yes,Semi-Furnished,14.1,465.75
+H0265,755.0,2,2.0,11.0,Pune,20.0,No,Semi-Furnished,17.95,72.67
+H0266,1415.0,3,2.0,8.0,Mumbai,15.0,Yes,Unfurnished,22.8,261.21
+H0267,508.0,1,1.0,6.0,Delhi,1.0,Yes,Unfurnished,26.1,67.04
+H0268,2929.0,5,5.0,9.0,Mumbai,21.0,Yes,Furnished,30.9,629.64
+H0269,832.0,2,2.0,7.0,Mumbai,5.0,Yes,Unfurnished,30.8,157.54
+H0270,798.0,2,2.0,4.0,Mumbai,3.0,Yes,Semi-Furnished,25.5,151.22
+H0271,2981.0,5,5.0,12.0,Mumbai,22.0,Yes,Unfurnished,33.5,569.3
+H0272,936.0,2,2.0,6.0,Mumbai,5.0,No,Furnished,7.1,234.45
+H0273,983.0,2,3.0,4.0,Mumbai,13.0,Yes,Unfurnished,33.3,205.8
+H0274,1161.0,2,2.0,4.0,Navi Mumbai,12.0,Yes,Furnished,3.2,175.02
+H0275,578.0,1,1.0,15.0,Bangalore,20.0,No,Semi-Furnished,19.9,59.09
+H0276,973.0,2,2.0,12.0,Thane,1.0,Yes,Unfurnished,4.1,138.63
+H0277,487.0,1,1.0,5.0,Delhi,2.0,No,Semi-Furnished,20.3,63.84
+H0278,473.0,1,2.0,11.0,Navi Mumbai,10.0,Yes,Semi-Furnished,14.3,53.81
+H0279,1665.0,3,3.0,8.0,Pune,12.0,Yes,Unfurnished,3.8,163.25
+H0280,818.0,2,2.0,9.0,Pune,20.0,Yes,Unfurnished,23.0,68.8
+H0281,804.0,2,3.0,4.0,Mumbai,15.0,No,Semi-Furnished,25.9,169.81
+H0282,915.0,2,2.0,3.0,Delhi,3.0,No,Semi-Furnished,6.9,139.22
+H0283,910.0,2,1.0,6.0,Delhi,25.0,No,Unfurnished,24.6,121.52
+H0284,1248.0,3,2.0,3.0,Delhi,11.0,Yes,Furnished,7.1,201.78
+H0285,2023.0,4,3.0,3.0,Navi Mumbai,25.0,No,Unfurnished,5.7,276.7
+H0286,2409.0,4,4.0,2.0,Thane,25.0,Yes,Unfurnished,6.0,285.66
+H0287,831.0,2,1.0,0.0,Mumbai,1.0,Yes,Semi-Furnished,21.4,183.11
+H0288,766.0,2,3.0,5.0,Thane,13.0,No,Unfurnished,27.5,99.94
+H0289,1024.0,2,3.0,17.0,Navi Mumbai,10.0,Yes,Semi-Furnished,17.95,124.31
+H0290,974.0,2,2.0,14.0,Mumbai,12.0,Yes,Semi-Furnished,28.5,196.67
+H0291,851.0,2,2.0,23.0,Pune,8.0,Yes,Unfurnished,21.1,74.13
+H0292,1134.0,3,3.0,3.0,Mumbai,12.0,Yes,Unfurnished,17.95,235.57
+H0293,837.0,2,1.0,12.0,Pune,12.0,No,Semi-Furnished,34.2,60.89
+H0294,913.0,2,2.0,7.0,Mumbai,4.0,No,Semi-Furnished,14.3,205.86
+H0295,1048.0,2,1.0,4.0,Pune,7.0,Yes,Furnished,6.1,107.86
+H0296,805.0,2,2.0,16.0,Pune,3.0,No,Semi-Furnished,5.6,65.46
+H0297,554.0,1,1.0,7.0,Pune,21.0,Yes,Semi-Furnished,21.3,50.21
+H0298,605.0,1,1.0,1.0,Bangalore,17.0,Yes,Unfurnished,19.6,54.66
+H0299,999.0,3,3.0,14.0,Bangalore,10.0,Yes,Semi-Furnished,17.95,112.81
+H0300,1034.0,2,2.0,10.0,Navi Mumbai,10.0,Yes,Unfurnished,31.0,105.05
+H0301,789.0,2,2.0,8.0,Bangalore,2.0,Yes,Semi-Furnished,33.5,64.62
+H0302,956.0,2,2.0,2.0,Mumbai,7.0,Yes,Furnished,9.6,224.26
+H0303,995.0,3,3.0,9.0,Navi Mumbai,24.0,Yes,Semi-Furnished,8.0,192.11
+H0304,1039.0,2,2.0,21.0,Navi Mumbai,0.0,Yes,Semi-Furnished,8.3,125.53
+H0305,1492.0,3,3.0,10.0,Pune,3.0,No,Unfurnished,14.2,115.77
+H0306,1500.0,4,4.0,1.0,Thane,21.0,Yes,Unfurnished,30.0,173.62
+H0307,833.0,2,2.0,10.0,Thane,13.0,Yes,Semi-Furnished,21.3,116.19
+H0308,1423.0,3,4.0,10.0,Navi Mumbai,0.0,Yes,Semi-Furnished,3.3,166.49
+H0309,546.0,1,1.0,13.0,Delhi,12.0,Yes,Semi-Furnished,17.1,79.22
+H0310,2220.0,4,3.0,10.0,Mumbai,19.0,Yes,Unfurnished,4.1,575.38
+H0311,1007.0,2,2.0,3.0,Thane,8.0,Yes,Unfurnished,14.8,151.15
+H0312,2253.0,4,4.0,8.0,Thane,9.0,Yes,Semi-Furnished,14.7,316.28
+H0313,896.0,2,2.0,8.0,Delhi,16.0,Yes,Semi-Furnished,23.0,132.45
+H0314,435.0,1,1.0,9.0,Thane,15.0,No,Unfurnished,19.7,58.15
+H0315,529.0,1,2.0,16.0,Thane,23.0,No,Unfurnished,30.7,47.78
+H0316,1469.0,3,3.0,4.0,Delhi,6.0,Yes,Unfurnished,1.6,226.14
+H0317,799.0,2,2.0,25.0,Thane,7.0,Yes,Semi-Furnished,27.3,91.48
+H0318,602.0,1,1.0,10.0,Bangalore,4.0,Yes,Semi-Furnished,1.8,62.91
+H0319,1552.0,3,3.0,8.0,Delhi,17.0,Yes,Unfurnished,11.3,238.19
+H0320,1421.0,3,2.0,13.0,Pune,13.0,Yes,Semi-Furnished,30.9,112.14
+H0321,581.0,2,1.0,10.0,Pune,9.0,Yes,Semi-Furnished,24.5,52.62
+H0322,778.0,2,2.0,12.0,Thane,18.0,No,Furnished,6.8,112.31
+H0323,686.0,1,1.0,0.0,Delhi,9.0,Yes,Furnished,17.7,102.33
+H0324,1308.0,3,3.0,8.0,Navi Mumbai,5.0,Yes,Unfurnished,25.5,132.99
+H0325,700.0,2,2.0,3.0,Pune,14.0,No,Unfurnished,32.9,54.58
+H0326,1607.0,3,3.0,7.0,Bangalore,11.0,Yes,Unfurnished,22.6,141.97
+H0327,921.0,2,2.0,10.0,Bangalore,10.0,No,Semi-Furnished,1.8,103.93
+H0328,1041.0,2,1.0,17.0,Navi Mumbai,11.0,No,Unfurnished,18.0,110.51
+H0329,950.0,2,1.0,3.0,Navi Mumbai,23.0,Yes,Semi-Furnished,6.2,132.02
+H0330,590.0,1,1.0,5.0,Delhi,5.0,Yes,Unfurnished,2.6,82.26
+H0331,1460.0,3,3.0,6.0,Bangalore,7.0,Yes,Unfurnished,21.3,122.22
+H0332,997.0,2,2.0,9.0,Delhi,14.0,No,Semi-Furnished,27.4,126.41
+H0333,1171.0,2,2.0,8.0,Bangalore,1.0,No,Semi-Furnished,2.2,147.32
+H0334,2344.0,4,4.0,12.0,Pune,3.0,Yes,Semi-Furnished,27.6,202.49
+H0335,1701.0,4,4.0,1.0,Mumbai,14.0,Yes,Furnished,25.0,356.33
+H0336,1475.0,3,3.0,7.0,Navi Mumbai,13.0,Yes,Unfurnished,26.6,165.45
+H0337,636.0,1,1.0,22.0,Mumbai,16.0,Yes,Unfurnished,9.3,137.66
+H0338,1052.0,2,2.0,6.0,Bangalore,2.0,Yes,Semi-Furnished,14.4,96.12
+H0339,1328.0,3,3.0,10.0,Mumbai,22.0,Yes,Semi-Furnished,5.1,346.17
+H0340,1048.0,2,2.0,15.0,Pune,12.0,No,Semi-Furnished,9.1,90.81
+H0341,622.0,1,1.0,10.0,Mumbai,4.0,Yes,Unfurnished,17.95,132.59
+H0342,1832.0,3,3.0,27.0,Pune,8.0,Yes,Furnished,11.9,155.99
+H0343,837.0,2,2.0,8.0,Bangalore,5.0,No,Unfurnished,7.0,88.35
+H0344,863.0,2,2.0,12.0,Navi Mumbai,11.0,Yes,Semi-Furnished,7.4,103.66
+H0345,2793.0,5,5.0,9.0,Bangalore,12.0,Yes,Semi-Furnished,31.6,215.44
+H0346,1317.0,3,2.0,19.0,Bangalore,11.0,Yes,Furnished,27.7,123.06
+H0347,821.0,2,2.0,5.0,Pune,11.0,Yes,Semi-Furnished,12.7,69.14
+H0348,615.0,2,3.0,28.0,Delhi,23.0,Yes,Furnished,33.2,82.19
+H0349,872.0,2,1.0,4.0,Navi Mumbai,24.0,No,Unfurnished,9.1,115.34
+H0350,584.0,1,2.0,24.0,Mumbai,12.0,No,Semi-Furnished,14.8,118.78
+H0351,1317.0,3,2.0,3.0,Navi Mumbai,25.0,No,Furnished,28.7,162.75
+H0352,1725.0,3,3.0,12.0,Mumbai,21.0,No,Semi-Furnished,16.1,379.1
+H0353,921.0,2,2.0,8.0,Navi Mumbai,21.0,Yes,Semi-Furnished,9.0,140.15
+H0354,1062.0,2,1.0,15.0,Navi Mumbai,5.0,No,Furnished,13.5,116.71
+H0355,1443.0,3,4.0,11.0,Thane,11.0,Yes,Unfurnished,18.0,190.93
+H0356,615.0,1,1.0,14.0,Navi Mumbai,9.0,No,Semi-Furnished,22.1,60.44
+H0357,950.0,2,3.0,3.0,Bangalore,2.0,No,Furnished,14.8,108.05
+H0358,1071.0,2,2.0,1.0,Bangalore,1.0,No,Furnished,15.7,110.34
+H0359,1409.0,3,4.0,2.0,Thane,16.0,No,Furnished,10.0,234.38
+H0360,593.0,1,2.0,2.0,Navi Mumbai,10.0,Yes,Furnished,19.2,76.65
+H0361,1461.0,3,3.0,3.0,Pune,21.0,Yes,Unfurnished,8.5,157.68
+H0362,888.0,2,2.0,5.0,Mumbai,17.0,Yes,Furnished,30.5,192.94
+H0363,1468.0,3,3.0,4.0,Mumbai,2.0,Yes,Semi-Furnished,26.4,300.28
+H0364,710.0,1,1.0,8.0,Mumbai,21.0,No,Semi-Furnished,14.9,158.88
+H0365,890.0,2,3.0,4.0,Bangalore,12.0,No,Semi-Furnished,26.4,85.53
+H0366,966.0,2,2.0,4.0,Thane,14.0,Yes,Furnished,1.2,158.45
+H0367,1058.0,2,2.0,6.0,Bangalore,25.0,Yes,Semi-Furnished,12.7,112.27
+H0368,636.0,1,1.0,16.0,Bangalore,16.0,Yes,Furnished,16.0,64.83
+H0369,560.0,1,1.0,5.0,Delhi,0.0,Yes,Unfurnished,17.0,73.08
+H0370,656.0,2,2.0,7.0,Pune,4.0,Yes,Unfurnished,26.5,49.85
+H0371,594.0,1,1.0,8.0,Bangalore,11.0,No,Semi-Furnished,33.7,50.23
+H0372,1540.0,4,4.0,3.0,Delhi,0.0,Yes,Unfurnished,13.9,208.82
+H0373,1082.0,2,3.0,6.0,Thane,4.0,No,Semi-Furnished,12.9,142.67
+H0374,1428.0,3,2.0,4.0,Delhi,20.0,Yes,Unfurnished,21.8,206.47
+H0375,3247.0,5,4.0,15.0,Mumbai,3.0,Yes,Semi-Furnished,10.6,736.56
+H0376,499.0,1,1.0,14.0,Mumbai,4.0,Yes,Unfurnished,5.8,91.05
+H0377,995.0,3,3.0,4.0,Pune,13.0,Yes,Semi-Furnished,33.7,93.0
+H0378,1443.0,3,2.0,7.0,Thane,2.0,Yes,Semi-Furnished,28.5,178.36
+H0379,1394.0,3,3.0,12.0,Thane,6.0,Yes,Unfurnished,33.6,155.21
+H0380,865.0,2,2.0,10.0,Bangalore,24.0,No,Unfurnished,8.4,95.54
+H0381,929.0,2,3.0,11.0,Navi Mumbai,16.0,Yes,Unfurnished,1.6,114.49
+H0382,745.0,1,2.0,3.0,Pune,25.0,Yes,Unfurnished,15.9,59.95
+H0383,1012.0,2,2.0,23.0,Bangalore,9.0,Yes,Semi-Furnished,32.7,87.06
+H0384,3265.0,5,5.0,4.0,Thane,16.0,Yes,Unfurnished,5.7,451.45
+H0385,2312.0,4,4.0,4.0,Thane,6.0,Yes,Semi-Furnished,5.0,295.79
+H0386,659.0,1,1.0,2.0,Pune,9.0,No,Semi-Furnished,3.3,61.09
+H0387,1368.0,3,2.0,7.0,Bangalore,4.0,Yes,Semi-Furnished,17.95,136.36
+H0388,693.0,2,2.0,17.0,Pune,21.0,Yes,Semi-Furnished,27.7,56.31
+H0389,2052.0,4,3.0,10.0,Mumbai,4.0,Yes,Unfurnished,17.95,472.11
+H0390,614.0,1,1.0,7.0,Pune,5.0,No,Furnished,2.8,57.54
+H0391,1855.0,4,3.0,13.0,Navi Mumbai,12.0,Yes,Semi-Furnished,25.6,201.22
+H0392,1370.0,3,3.0,17.0,Mumbai,11.0,Yes,Unfurnished,16.3,256.65
+H0393,513.0,1,1.0,14.0,Navi Mumbai,8.0,No,Furnished,6.4,64.95
+H0394,660.0,1,1.0,1.0,Bangalore,9.0,No,Semi-Furnished,11.0,64.95
+H0395,1525.0,3,3.0,13.0,Mumbai,7.0,No,Semi-Furnished,18.0,280.06
+H0396,603.0,1,1.0,11.0,Thane,23.0,Yes,Furnished,12.2,108.53
+H0397,988.0,2,3.0,4.0,Bangalore,15.0,No,Unfurnished,34.0,80.54
+H0398,2090.0,4,5.0,11.0,Delhi,23.0,Yes,Furnished,17.1,291.01
+H0399,941.0,2,2.0,17.0,Thane,25.0,Yes,Semi-Furnished,13.7,134.81
+H0400,789.0,2,2.0,5.0,Thane,16.0,Yes,Semi-Furnished,23.9,118.8
+H0401,678.0,2,2.0,15.0,Delhi,21.0,Yes,Unfurnished,17.95,98.21
+H0402,570.0,1,1.0,10.0,Pune,2.0,Yes,Unfurnished,1.1,46.81
+H0403,2181.0,4,4.0,0.0,Bangalore,24.0,No,Furnished,22.0,224.91
+H0404,1053.0,2,1.0,8.0,Mumbai,12.0,Yes,Unfurnished,9.3,205.44
+H0405,665.0,1,2.0,10.0,Pune,18.0,Yes,Unfurnished,13.8,63.94
+H0406,1093.0,2,3.0,6.0,Pune,6.0,Yes,Semi-Furnished,25.0,84.03
+H0407,1848.0,4,4.0,10.0,Delhi,2.0,Yes,Semi-Furnished,20.0,238.75
+H0408,536.0,1,1.0,7.0,Pune,23.0,Yes,Unfurnished,13.5,49.91
+H0409,1480.0,3,3.0,32.0,Mumbai,11.0,Yes,Furnished,6.7,312.75
+H0410,1825.0,3,4.0,6.0,Pune,3.0,Yes,Semi-Furnished,18.2,159.49
+H0411,1648.0,3,3.0,4.0,Bangalore,17.0,Yes,Furnished,11.9,200.07
+H0412,3289.0,5,4.0,14.0,Bangalore,1.0,Yes,Unfurnished,32.0,278.98
+H0413,1334.0,3,3.0,6.0,Mumbai,11.0,Yes,Unfurnished,19.2,299.07
+H0414,1877.0,4,4.0,7.0,Pune,18.0,Yes,Semi-Furnished,30.4,143.96
+H0415,613.0,1,1.0,7.0,Mumbai,12.0,Yes,Unfurnished,14.3,150.41
+H0416,1215.0,3,2.0,14.0,Delhi,11.0,Yes,Semi-Furnished,29.1,144.39
+H0417,893.0,2,2.0,3.0,Mumbai,9.0,No,Unfurnished,2.9,239.86
+H0418,907.0,2,2.0,15.0,Bangalore,21.0,Yes,Semi-Furnished,11.1,108.57
+H0419,2501.0,4,3.0,12.0,Delhi,4.0,Yes,Furnished,3.7,391.88
+H0420,2776.0,5,4.0,25.0,Pune,1.0,Yes,Furnished,2.1,267.54
+H0421,990.0,3,3.0,9.0,Bangalore,4.0,Yes,Furnished,32.2,76.64
+H0422,975.0,2,3.0,3.0,Mumbai,20.0,No,Semi-Furnished,25.4,207.25
+H0423,995.0,2,2.0,9.0,Mumbai,12.0,No,Semi-Furnished,22.3,185.27
+H0424,924.0,2,2.0,10.0,Mumbai,0.0,No,Semi-Furnished,19.1,201.04
+H0425,910.0,2,2.0,18.0,Navi Mumbai,4.0,No,Furnished,20.4,91.75
+H0426,889.0,2,2.0,3.0,Bangalore,0.0,Yes,Furnished,22.7,90.92
+H0427,613.0,1,1.0,1.0,Delhi,21.0,No,Furnished,29.1,70.68
+H0428,456.0,1,1.0,9.0,Pune,11.0,Yes,Semi-Furnished,21.3,42.77
+H0429,1313.0,3,3.0,26.0,Mumbai,1.0,Yes,Unfurnished,26.5,201.08
+H0430,995.0,2,1.0,13.0,Bangalore,5.0,Yes,Furnished,10.6,112.74
+H0431,1945.0,4,3.0,13.0,Pune,16.0,Yes,Furnished,34.2,168.93
+H0432,1129.0,3,4.0,2.0,Bangalore,15.0,Yes,Semi-Furnished,2.1,132.12
+H0433,604.0,1,1.0,8.0,Bangalore,21.0,Yes,Furnished,14.1,72.83
+H0434,635.0,1,2.0,19.0,Pune,0.0,Yes,Semi-Furnished,31.0,46.98
+H0435,915.0,2,3.0,10.0,Mumbai,1.0,Yes,Furnished,17.95,222.13
+H0436,2217.0,5,2.0,1.0,Delhi,0.0,Yes,Unfurnished,5.8,321.18
+H0437,997.0,2,2.0,8.0,Mumbai,10.0,Yes,Furnished,13.4,238.96
+H0438,736.0,2,2.0,8.0,Navi Mumbai,18.0,No,Unfurnished,15.6,73.17
+H0439,2177.0,4,4.0,7.0,Bangalore,17.0,Yes,Unfurnished,32.7,165.07
+H0440,2591.0,5,4.0,3.0,Navi Mumbai,5.0,Yes,Unfurnished,29.4,275.77
+H0441,791.0,2,2.0,15.0,Pune,17.0,Yes,Semi-Furnished,16.8,72.47
+H0442,530.0,1,1.0,5.0,Mumbai,17.0,No,Unfurnished,34.1,96.88
+H0443,547.0,1,1.0,11.0,Bangalore,4.0,No,Furnished,22.8,49.16
+H0444,516.0,1,1.0,8.0,Delhi,19.0,No,Semi-Furnished,30.7,72.32
+H0445,599.0,1,1.0,5.0,Delhi,10.0,No,Furnished,9.4,93.53
+H0446,870.0,2,2.0,28.0,Bangalore,12.0,Yes,Unfurnished,17.6,73.77
+H0447,2347.0,4,5.0,5.0,Pune,10.0,Yes,Unfurnished,2.0,236.35
+H0448,951.0,2,2.0,8.0,Navi Mumbai,20.0,No,Semi-Furnished,1.3,133.27
+H0449,1282.0,3,3.0,8.0,Mumbai,18.0,Yes,Semi-Furnished,25.0,276.23
+H0450,824.0,2,2.0,9.0,Navi Mumbai,6.0,No,Semi-Furnished,5.0,105.48
+H0451,995.0,3,3.0,27.0,Mumbai,19.0,Yes,Furnished,19.6,235.72
+H0452,1448.0,3,3.0,12.0,Pune,10.0,Yes,Furnished,24.7,111.52
+H0453,1340.0,3,3.0,5.0,Bangalore,11.0,Yes,Semi-Furnished,2.1,133.84
+H0454,1502.0,4,4.0,21.0,Mumbai,2.0,Yes,Furnished,16.3,309.64
+H0455,860.0,2,3.0,14.0,Mumbai,25.0,No,Semi-Furnished,24.3,170.27
+H0456,499.0,1,2.0,8.0,Delhi,21.0,Yes,Semi-Furnished,31.3,73.03
+H0457,1093.0,2,2.0,19.0,Pune,5.0,No,Semi-Furnished,11.2,90.19
+H0458,732.0,2,2.0,2.0,Thane,14.0,Yes,Unfurnished,34.1,91.74
+H0459,1736.0,4,4.0,3.0,Bangalore,20.0,No,Unfurnished,29.7,144.14
+H0460,1042.0,2,2.0,1.0,Navi Mumbai,13.0,Yes,Semi-Furnished,23.1,123.55
+H0461,995.0,3,3.0,0.0,Navi Mumbai,5.0,Yes,Semi-Furnished,14.3,184.31
+H0462,837.0,2,2.0,18.0,Mumbai,25.0,Yes,Unfurnished,25.2,166.49
+H0463,517.0,1,1.0,9.0,Pune,6.0,No,Semi-Furnished,28.8,32.55
+H0464,988.0,2,2.0,1.0,Delhi,8.0,No,Unfurnished,11.3,147.06
+H0465,1009.0,3,2.0,8.0,Navi Mumbai,9.0,No,Unfurnished,34.8,89.91
+H0466,1087.0,3,3.0,15.0,Bangalore,23.0,Yes,Furnished,31.9,104.14
+H0467,889.0,2,2.0,4.0,Navi Mumbai,13.0,Yes,Semi-Furnished,17.5,116.93
+H0468,1091.0,2,2.0,6.0,Pune,18.0,Yes,Unfurnished,25.6,92.77
+H0469,1326.0,3,2.0,29.0,Mumbai,23.0,Yes,Semi-Furnished,18.8,222.43
+H0470,566.0,1,2.0,6.0,Navi Mumbai,24.0,No,Semi-Furnished,26.9,60.77
+H0471,995.0,4,4.0,2.0,Thane,22.0,Yes,Semi-Furnished,29.1,265.14
+H0472,701.0,1,1.0,5.0,Thane,23.0,No,Furnished,1.8,95.61
+H0473,521.0,1,1.0,1.0,Mumbai,24.0,No,Semi-Furnished,3.7,130.3
+H0474,918.0,2,2.0,13.0,Mumbai,12.0,Yes,Semi-Furnished,12.4,213.38
+H0475,1121.0,2,2.0,3.0,Delhi,16.0,Yes,Semi-Furnished,32.2,150.41
+H0476,751.0,2,2.0,3.0,Delhi,3.0,Yes,Semi-Furnished,14.5,118.19
+H0477,1033.0,2,3.0,31.0,Thane,2.0,Yes,Unfurnished,31.2,102.56
+H0478,2545.0,5,5.0,2.0,Navi Mumbai,20.0,Yes,Unfurnished,16.7,304.29
+H0479,931.0,2,2.0,8.0,Navi Mumbai,8.0,No,Furnished,10.8,112.22
+H0480,893.0,2,2.0,3.0,Thane,20.0,Yes,Semi-Furnished,31.6,107.45
+H0481,814.0,2,2.0,15.0,Thane,24.0,No,Semi-Furnished,20.1,92.9
+H0482,493.0,1,1.0,12.0,Delhi,16.0,No,Unfurnished,13.3,60.14
+H0483,950.0,2,2.0,5.0,Navi Mumbai,19.0,No,Furnished,2.5,132.14
+H0484,1029.0,2,2.0,4.0,Delhi,12.0,No,Unfurnished,4.8,152.56
+H0485,1378.0,3,3.0,8.0,Mumbai,11.0,Yes,Semi-Furnished,5.7,389.83
+H0486,564.0,1,1.0,9.0,Thane,25.0,Yes,Furnished,13.4,78.35
+H0487,3098.0,5,5.0,7.0,Thane,21.0,Yes,Semi-Furnished,21.6,391.25
+H0488,812.0,2,3.0,12.0,Delhi,5.0,No,Furnished,11.5,109.57
+H0489,2286.0,4,4.0,3.0,Navi Mumbai,24.0,No,Unfurnished,3.2,290.42
+H0490,1010.0,2,3.0,3.0,Navi Mumbai,12.0,Yes,Semi-Furnished,10.0,129.4
+H0491,734.0,1,2.0,12.0,Bangalore,21.0,Yes,Furnished,14.9,86.86
+H0492,1336.0,3,4.0,10.0,Navi Mumbai,13.0,Yes,Semi-Furnished,34.7,136.48
+H0493,1323.0,3,3.0,8.0,Bangalore,15.0,Yes,Semi-Furnished,14.4,136.13
+H0494,1529.0,3,2.0,30.0,Delhi,4.0,No,Semi-Furnished,4.0,194.92
+H0495,1010.0,2,1.0,14.0,Bangalore,8.0,Yes,Semi-Furnished,20.8,83.71
+H0496,1310.0,3,3.0,5.0,Navi Mumbai,18.0,Yes,Furnished,32.3,143.54
+H0497,1332.0,3,3.0,4.0,Thane,21.0,Yes,Semi-Furnished,27.7,166.51
+H0498,1490.0,3,3.0,10.0,Navi Mumbai,2.0,Yes,Furnished,29.4,163.86
+H0499,828.0,2,3.0,8.0,Thane,1.0,Yes,Semi-Furnished,32.6,97.41
+H0500,1331.0,3,2.0,1.0,Navi Mumbai,12.0,No,Semi-Furnished,22.6,151.86
+H0501,1415.0,3,3.0,10.0,Bangalore,11.0,Yes,Unfurnished,34.8,116.99
+H0502,2350.0,4,4.0,6.0,Pune,22.0,Yes,Semi-Furnished,2.1,208.39
+H0503,853.0,2,2.0,8.0,Pune,1.0,Yes,Furnished,29.4,78.81
+H0504,716.0,2,1.0,2.0,Navi Mumbai,9.0,Yes,Semi-Furnished,30.1,76.84
+H0505,1078.0,3,2.0,18.0,Navi Mumbai,12.0,Yes,Semi-Furnished,32.2,108.77
+H0506,780.0,2,2.0,22.0,Bangalore,12.0,Yes,Semi-Furnished,17.3,83.7
+H0507,1179.0,3,3.0,13.0,Delhi,22.0,Yes,Semi-Furnished,27.8,154.05
+H0508,902.0,2,1.0,25.0,Pune,4.0,Yes,Furnished,7.6,77.08
+H0509,788.0,2,1.0,6.0,Thane,8.0,No,Unfurnished,21.5,93.51
+H0510,1281.0,3,3.0,10.0,Mumbai,21.0,Yes,Unfurnished,13.2,290.91
+H0511,507.0,1,1.0,13.0,Mumbai,1.0,No,Semi-Furnished,21.3,94.77
+H0512,530.0,1,1.0,10.0,Pune,24.0,Yes,Unfurnished,24.0,43.51
+H0513,1622.0,3,3.0,6.0,Mumbai,23.0,Yes,Furnished,12.8,390.62
+H0514,1511.0,3,3.0,7.0,Delhi,3.0,Yes,Semi-Furnished,8.4,236.05
+H0515,2104.0,4,4.0,20.0,Delhi,3.0,Yes,Semi-Furnished,11.9,278.47
+H0516,869.0,2,1.0,8.0,Mumbai,17.0,Yes,Unfurnished,23.6,156.27
+H0517,530.0,1,1.0,17.0,Delhi,0.0,Yes,Semi-Furnished,24.0,62.78
+H0518,2182.0,4,5.0,7.0,Bangalore,13.0,Yes,Furnished,26.2,199.71
+H0519,599.0,1,1.0,8.0,Mumbai,1.0,No,Semi-Furnished,5.3,128.67
+H0520,499.0,1,2.0,8.0,Bangalore,12.0,Yes,Unfurnished,28.8,45.88
+H0521,924.0,2,2.0,12.0,Pune,9.0,No,Unfurnished,24.4,60.44
+H0522,695.0,2,2.0,4.0,Thane,18.0,Yes,Furnished,17.95,117.52
+H0523,2153.0,4,4.0,10.0,Mumbai,22.0,No,Furnished,12.4,497.29
+H0524,1528.0,3,3.0,4.0,Navi Mumbai,12.0,No,Unfurnished,16.9,184.79
+H0525,1352.0,3,4.0,5.0,Mumbai,16.0,No,Semi-Furnished,13.3,309.97
+H0526,682.0,1,2.0,6.0,Thane,15.0,No,Unfurnished,5.0,78.45
+H0527,822.0,2,3.0,7.0,Pune,25.0,Yes,Semi-Furnished,8.0,95.79
+H0528,944.0,2,3.0,16.0,Pune,6.0,No,Unfurnished,1.8,86.1
+H0529,557.0,1,1.0,5.0,Bangalore,6.0,No,Furnished,4.2,57.02
+H0530,908.0,2,2.0,9.0,Delhi,9.0,No,Furnished,10.1,129.65
+H0531,907.0,2,2.0,17.0,Bangalore,19.0,Yes,Unfurnished,28.9,79.79
+H0532,567.0,1,1.0,12.0,Bangalore,22.0,Yes,Semi-Furnished,18.9,60.68
+H0533,1013.0,2,2.0,1.0,Thane,7.0,Yes,Semi-Furnished,15.4,132.54
+H0534,1631.0,3,3.0,2.0,Navi Mumbai,2.0,Yes,Unfurnished,23.5,193.8
+H0535,559.0,1,2.0,11.0,Mumbai,15.0,No,Unfurnished,19.4,97.57
+H0536,1010.0,2,2.0,5.0,Delhi,15.0,No,Unfurnished,5.5,140.29
+H0537,1282.0,3,3.0,1.0,Navi Mumbai,9.0,No,Furnished,8.6,146.54
+H0538,1528.0,3,3.0,5.0,Mumbai,4.0,Yes,Unfurnished,8.6,331.55
+H0539,1271.0,3,3.0,8.0,Mumbai,22.0,Yes,Furnished,21.4,302.14
+H0540,1040.0,2,3.0,6.0,Pune,22.0,Yes,Unfurnished,16.7,110.47
+H0541,1771.0,3,2.0,8.0,Pune,19.0,Yes,Semi-Furnished,14.2,163.62
+H0542,906.0,2,3.0,6.0,Navi Mumbai,15.0,Yes,Semi-Furnished,17.95,106.28
+H0543,677.0,2,2.0,4.0,Pune,6.0,Yes,Furnished,17.95,63.13
+H0544,523.0,1,2.0,9.0,Pune,10.0,Yes,Unfurnished,11.7,49.24
+H0545,1055.0,2,2.0,1.0,Mumbai,1.0,Yes,Unfurnished,18.7,204.06
+H0546,981.0,2,2.0,4.0,Thane,6.0,Yes,Semi-Furnished,17.3,127.36
+H0547,947.0,2,2.0,14.0,Thane,11.0,Yes,Semi-Furnished,25.4,126.7
+H0548,1569.0,3,3.0,2.0,Mumbai,11.0,Yes,Semi-Furnished,25.8,304.29
+H0549,973.0,2,1.0,8.0,Bangalore,2.0,Yes,Unfurnished,25.8,79.5
+H0550,1054.0,2,2.0,5.0,Thane,12.0,No,Unfurnished,7.9,146.59
+H0551,621.0,1,1.0,5.0,Thane,6.0,No,Furnished,16.3,85.66
+H0552,1087.0,2,2.0,15.0,Mumbai,13.0,Yes,Semi-Furnished,28.6,197.17
+H0553,959.0,2,2.0,17.0,Delhi,12.0,Yes,Semi-Furnished,14.0,134.25
+H0554,1019.0,2,2.0,3.0,Pune,12.0,No,Unfurnished,34.5,77.97
+H0555,886.0,2,2.0,7.0,Mumbai,21.0,Yes,Unfurnished,13.4,226.75
+H0556,1298.0,3,3.0,1.0,Delhi,19.0,Yes,Furnished,17.95,199.41
+H0557,2530.0,4,3.0,14.0,Delhi,22.0,Yes,Semi-Furnished,17.1,340.51
+H0558,943.0,2,2.0,7.0,Thane,9.0,No,Unfurnished,15.7,131.76
+H0559,1535.0,3,3.0,1.0,Navi Mumbai,6.0,No,Semi-Furnished,29.8,164.61
+H0560,1420.0,3,3.0,8.0,Thane,11.0,Yes,Semi-Furnished,6.3,190.04
+H0561,2695.0,5,5.0,2.0,Mumbai,14.0,Yes,Unfurnished,20.3,594.69
+H0562,995.0,3,4.0,4.0,Delhi,8.0,Yes,Semi-Furnished,22.0,213.68
+H0563,2461.0,4,4.0,1.0,Pune,11.0,Yes,Semi-Furnished,29.9,210.07
+H0564,2239.0,4,4.0,20.0,Navi Mumbai,3.0,Yes,Semi-Furnished,21.7,232.6
+H0565,1112.0,3,3.0,3.0,Navi Mumbai,15.0,Yes,Semi-Furnished,33.6,112.0
+H0566,896.0,2,2.0,8.0,Bangalore,18.0,No,Semi-Furnished,30.7,79.03
+H0567,679.0,1,1.0,11.0,Bangalore,13.0,No,Unfurnished,12.9,64.65
+H0568,545.0,1,1.0,17.0,Mumbai,22.0,Yes,Furnished,30.2,100.57
+H0569,721.0,2,2.0,8.0,Thane,25.0,Yes,Semi-Furnished,33.6,84.73
+H0570,1128.0,2,2.0,6.0,Navi Mumbai,23.0,Yes,Semi-Furnished,9.7,141.17
+H0571,995.0,2,1.0,8.0,Delhi,2.0,Yes,Semi-Furnished,21.7,126.51
+H0572,912.0,2,1.0,3.0,Pune,22.0,No,Semi-Furnished,10.6,87.8
+H0573,878.0,2,3.0,3.0,Thane,8.0,Yes,Semi-Furnished,23.1,121.48
+H0574,1581.0,3,2.0,6.0,Bangalore,11.0,Yes,Semi-Furnished,4.2,181.38
+H0575,523.0,1,2.0,0.0,Pune,10.0,No,Furnished,26.0,46.62
+H0576,1046.0,2,3.0,4.0,Navi Mumbai,7.0,Yes,Furnished,15.3,120.22
+H0577,1491.0,3,3.0,5.0,Pune,22.0,Yes,Furnished,21.0,145.15
+H0578,1441.0,3,3.0,27.0,Navi Mumbai,16.0,Yes,Unfurnished,1.9,161.49
+H0579,2950.0,5,4.0,19.0,Pune,25.0,Yes,Semi-Furnished,17.95,263.38
+H0580,1370.0,3,3.0,11.0,Thane,12.0,Yes,Semi-Furnished,17.9,206.56
+H0581,2363.0,4,4.0,15.0,Thane,10.0,Yes,Unfurnished,22.3,319.84
+H0582,824.0,2,3.0,3.0,Navi Mumbai,18.0,No,Semi-Furnished,11.7,99.03
+H0583,740.0,2,1.0,8.0,Mumbai,13.0,Yes,Unfurnished,6.0,179.27
+H0584,987.0,2,1.0,13.0,Thane,12.0,Yes,Unfurnished,15.8,131.08
+H0585,1506.0,3,3.0,3.0,Pune,19.0,Yes,Semi-Furnished,17.95,128.74
+H0586,2221.0,4,3.0,2.0,Navi Mumbai,17.0,Yes,Unfurnished,8.7,275.31
+H0587,965.0,2,2.0,10.0,Mumbai,23.0,Yes,Unfurnished,24.0,213.49
+H0588,884.0,2,2.0,2.0,Delhi,20.0,No,Semi-Furnished,2.7,143.31
+H0589,1006.0,2,2.0,12.0,Delhi,16.0,No,Semi-Furnished,25.4,128.97
+H0590,556.0,1,1.0,17.0,Mumbai,23.0,Yes,Semi-Furnished,9.1,107.78
+H0591,527.0,1,2.0,3.0,Pune,2.0,No,Unfurnished,16.4,42.85
+H0592,539.0,1,1.0,3.0,Thane,19.0,Yes,Furnished,13.5,77.94
+H0593,995.0,4,4.0,17.0,Delhi,10.0,Yes,Unfurnished,4.8,384.38
+H0594,728.0,2,2.0,8.0,Navi Mumbai,11.0,Yes,Semi-Furnished,12.7,94.45
+H0595,995.0,3,2.0,15.0,Mumbai,20.0,Yes,Semi-Furnished,12.9,322.92
+H0596,1117.0,3,3.0,6.0,Delhi,7.0,No,Semi-Furnished,18.8,156.42
+H0597,552.0,1,2.0,7.0,Bangalore,22.0,No,Furnished,34.1,58.09
+H0598,530.0,1,1.0,8.0,Navi Mumbai,12.0,No,Semi-Furnished,17.0,58.27
+H0599,1049.0,3,3.0,24.0,Pune,9.0,Yes,Furnished,32.1,79.16
+H0600,962.0,2,2.0,14.0,Navi Mumbai,8.0,No,Furnished,16.7,116.42
+H0601,2004.0,4,4.0,4.0,Thane,10.0,No,Unfurnished,4.7,271.43
+H0602,418.0,1,1.0,9.0,Bangalore,24.0,Yes,Unfurnished,8.8,41.22
+H0603,1541.0,3,3.0,8.0,Pune,2.0,Yes,Unfurnished,14.9,127.08
+H0604,1641.0,3,4.0,5.0,Bangalore,13.0,Yes,Semi-Furnished,12.1,177.43
+H0605,1084.0,2,2.0,11.0,Pune,21.0,Yes,Semi-Furnished,30.4,89.1
+H0606,959.0,2,2.0,10.0,Bangalore,12.0,Yes,Unfurnished,24.1,74.36
+H0607,2111.0,4,3.0,3.0,Pune,14.0,Yes,Unfurnished,20.7,179.71
+H0608,995.0,2,1.0,8.0,Mumbai,9.0,No,Semi-Furnished,17.7,240.92
+H0609,1105.0,2,3.0,5.0,Bangalore,3.0,Yes,Semi-Furnished,14.5,110.38
+H0610,1045.0,2,2.0,11.0,Thane,16.0,No,Semi-Furnished,21.8,126.5
+H0611,816.0,2,2.0,5.0,Navi Mumbai,23.0,Yes,Furnished,5.2,127.59
+H0612,1433.0,3,3.0,7.0,Bangalore,13.0,Yes,Unfurnished,6.5,161.03
+H0613,1473.0,3,2.0,5.0,Pune,11.0,Yes,Semi-Furnished,11.3,149.79
+H0614,720.0,2,2.0,1.0,Pune,3.0,Yes,Furnished,6.8,64.94
+H0615,1478.0,3,3.0,23.0,Delhi,24.0,Yes,Semi-Furnished,24.0,208.04
+H0616,1170.0,2,2.0,8.0,Bangalore,22.0,No,Semi-Furnished,1.8,132.12
+H0617,603.0,1,1.0,23.0,Bangalore,23.0,No,Semi-Furnished,6.4,67.44
+H0618,1082.0,2,2.0,8.0,Thane,9.0,Yes,Unfurnished,31.7,116.52
+H0619,2963.0,5,4.0,13.0,Mumbai,16.0,Yes,Semi-Furnished,34.9,471.0
+H0620,555.0,1,1.0,4.0,Mumbai,12.0,Yes,Semi-Furnished,17.6,123.5
+H0621,962.0,2,1.0,4.0,Bangalore,6.0,No,Semi-Furnished,17.8,88.95
+H0622,829.0,2,1.0,7.0,Thane,5.0,No,Semi-Furnished,27.3,100.74
+H0623,1238.0,3,3.0,23.0,Pune,9.0,Yes,Semi-Furnished,2.2,124.99
+H0624,645.0,1,1.0,3.0,Thane,14.0,Yes,Semi-Furnished,15.5,84.99
+H0625,995.0,2,2.0,1.0,Pune,3.0,Yes,Semi-Furnished,4.4,106.09
+H0626,1233.0,3,3.0,16.0,Thane,18.0,Yes,Semi-Furnished,14.6,169.86
+H0627,1026.0,2,3.0,13.0,Bangalore,11.0,Yes,Unfurnished,34.4,84.13
+H0628,554.0,1,1.0,5.0,Mumbai,22.0,Yes,Semi-Furnished,26.6,113.97
+H0629,582.0,1,1.0,29.0,Navi Mumbai,7.0,Yes,Furnished,34.5,62.65
+H0630,970.0,2,2.0,30.0,Bangalore,1.0,Yes,Semi-Furnished,17.95,84.79
+H0631,1029.0,2,2.0,1.0,Pune,8.0,Yes,Semi-Furnished,21.7,100.36
+H0632,1413.0,3,3.0,4.0,Bangalore,25.0,Yes,Semi-Furnished,26.6,137.47
+H0633,1636.0,3,2.0,7.0,Mumbai,8.0,Yes,Furnished,23.4,290.46
+H0634,1451.0,3,2.0,11.0,Thane,18.0,Yes,Semi-Furnished,16.8,188.17
+H0635,3117.0,5,5.0,9.0,Mumbai,21.0,Yes,Furnished,10.9,667.82
+H0636,828.0,2,3.0,8.0,Mumbai,7.0,Yes,Unfurnished,18.7,175.43
+H0637,1158.0,2,1.0,3.0,Bangalore,16.0,Yes,Furnished,9.8,123.44
+H0638,2218.0,4,4.0,12.0,Bangalore,5.0,Yes,Furnished,17.5,217.56
+H0639,998.0,2,3.0,12.0,Bangalore,9.0,No,Semi-Furnished,6.0,95.11
+H0640,1129.0,3,4.0,15.0,Pune,7.0,Yes,Semi-Furnished,20.2,92.35
+H0641,1261.0,3,3.0,2.0,Bangalore,17.0,No,Unfurnished,9.3,144.39
+H0642,643.0,1,1.0,6.0,Bangalore,22.0,No,Semi-Furnished,11.0,60.84
+H0643,951.0,2,2.0,5.0,Mumbai,6.0,No,Unfurnished,18.0,199.58
+H0644,708.0,2,2.0,2.0,Delhi,7.0,Yes,Unfurnished,6.5,118.78
+H0645,629.0,1,1.0,6.0,Navi Mumbai,21.0,Yes,Furnished,33.7,79.32
+H0646,859.0,2,2.0,3.0,Pune,12.0,Yes,Semi-Furnished,16.2,83.41
+H0647,1075.0,2,2.0,2.0,Mumbai,13.0,No,Semi-Furnished,13.0,249.84
+H0648,1385.0,3,3.0,14.0,Navi Mumbai,18.0,Yes,Unfurnished,2.0,184.47
+H0649,2151.0,4,4.0,5.0,Bangalore,3.0,Yes,Semi-Furnished,29.7,213.36
+H0650,1598.0,3,3.0,4.0,Mumbai,22.0,Yes,Semi-Furnished,22.3,352.78
+H0651,820.0,2,2.0,18.0,Thane,9.0,Yes,Unfurnished,15.2,89.04
+H0652,810.0,2,2.0,12.0,Pune,17.0,Yes,Semi-Furnished,9.3,77.09
+H0653,898.0,2,3.0,0.0,Bangalore,12.0,No,Furnished,26.3,96.85
+H0654,615.0,1,1.0,11.0,Delhi,19.0,No,Semi-Furnished,33.1,69.34
+H0655,1764.0,4,4.0,11.0,Pune,15.0,Yes,Furnished,13.9,189.31
+H0656,735.0,2,2.0,6.0,Thane,4.0,No,Semi-Furnished,5.6,103.58
+H0657,1010.0,2,1.0,6.0,Pune,4.0,No,Semi-Furnished,4.7,93.13
+H0658,1298.0,3,3.0,1.0,Delhi,22.0,No,Unfurnished,1.2,227.69
+H0659,876.0,2,1.0,29.0,Navi Mumbai,13.0,Yes,Unfurnished,26.3,80.89
+H0660,435.0,1,1.0,6.0,Thane,7.0,No,Furnished,17.95,53.46
+H0661,514.0,1,1.0,10.0,Delhi,3.0,No,Semi-Furnished,34.8,60.25
+H0662,1398.0,3,2.0,7.0,Pune,3.0,Yes,Semi-Furnished,27.7,103.17
+H0663,1556.0,3,2.0,4.0,Delhi,23.0,Yes,Furnished,6.5,245.81
+H0664,834.0,2,2.0,14.0,Mumbai,25.0,Yes,Unfurnished,34.2,162.41
+H0665,995.0,4,5.0,9.0,Thane,10.0,Yes,Semi-Furnished,12.1,341.78
+H0666,1284.0,3,3.0,6.0,Bangalore,5.0,Yes,Unfurnished,12.3,144.87
+H0667,1285.0,3,3.0,10.0,Bangalore,10.0,Yes,Furnished,24.4,114.43
+H0668,1089.0,2,1.0,7.0,Pune,3.0,Yes,Unfurnished,2.7,84.78
+H0669,574.0,1,1.0,24.0,Delhi,14.0,Yes,Semi-Furnished,29.1,68.01
+H0670,1307.0,3,2.0,14.0,Thane,16.0,Yes,Semi-Furnished,34.9,155.76
+H0671,902.0,2,2.0,11.0,Mumbai,25.0,Yes,Unfurnished,27.4,175.8
+H0672,1627.0,3,3.0,8.0,Navi Mumbai,8.0,Yes,Furnished,27.6,194.54
+H0673,1646.0,3,3.0,12.0,Pune,5.0,No,Semi-Furnished,14.3,148.16
+H0674,505.0,1,1.0,11.0,Bangalore,3.0,Yes,Unfurnished,3.2,46.95
+H0675,1392.0,3,2.0,3.0,Navi Mumbai,9.0,Yes,Unfurnished,28.0,143.62
+H0676,2122.0,4,3.0,1.0,Thane,15.0,Yes,Furnished,21.3,290.95
+H0677,1234.0,3,3.0,14.0,Pune,1.0,Yes,Semi-Furnished,31.9,103.5
+H0678,913.0,2,3.0,15.0,Thane,19.0,No,Furnished,4.9,122.59
+H0679,1400.0,3,3.0,4.0,Mumbai,11.0,No,Unfurnished,11.4,312.62
+H0680,1045.0,2,2.0,4.0,Thane,20.0,Yes,Furnished,13.3,151.75
+H0681,1602.0,3,2.0,9.0,Mumbai,12.0,Yes,Semi-Furnished,24.2,335.4
+H0682,1344.0,3,2.0,5.0,Delhi,12.0,Yes,Semi-Furnished,27.8,176.72
+H0683,1364.0,3,2.0,1.0,Mumbai,0.0,No,Semi-Furnished,33.7,250.7
+H0684,993.0,2,2.0,3.0,Thane,14.0,Yes,Unfurnished,11.0,151.5
+H0685,520.0,1,1.0,10.0,Navi Mumbai,14.0,Yes,Furnished,17.8,65.87
+H0686,984.0,2,2.0,3.0,Thane,21.0,No,Furnished,2.0,150.78
+H0687,910.0,2,2.0,15.0,Thane,22.0,No,Semi-Furnished,9.6,108.23
+H0688,812.0,2,3.0,11.0,Pune,4.0,Yes,Furnished,13.7,78.98
+H0689,814.0,2,2.0,10.0,Bangalore,8.0,No,Unfurnished,21.2,73.65
+H0690,1079.0,2,3.0,9.0,Navi Mumbai,5.0,No,Unfurnished,17.0,121.42
+H0691,1373.0,3,2.0,4.0,Delhi,12.0,Yes,Unfurnished,13.4,208.92
+H0692,2513.0,4,5.0,13.0,Pune,0.0,Yes,Semi-Furnished,22.2,214.57
+H0693,863.0,2,2.0,4.0,Delhi,2.0,No,Unfurnished,29.2,120.37
+H0694,1448.0,3,3.0,8.0,Delhi,13.0,Yes,Semi-Furnished,9.2,198.07
+H0695,1801.0,3,3.0,22.0,Pune,3.0,Yes,Semi-Furnished,12.7,129.51
+H0696,803.0,2,3.0,9.0,Navi Mumbai,5.0,No,Semi-Furnished,25.0,81.18
+H0697,432.0,1,1.0,20.0,Bangalore,3.0,No,Furnished,27.4,36.4
+H0698,1616.0,3,3.0,3.0,Navi Mumbai,18.0,Yes,Semi-Furnished,29.1,168.11
+H0699,1891.0,4,4.0,11.0,Bangalore,16.0,Yes,Unfurnished,8.1,197.34
+H0700,1396.0,3,4.0,8.0,Delhi,25.0,Yes,Semi-Furnished,19.3,219.61
+H0701,1952.0,4,4.0,14.0,Delhi,2.0,No,Unfurnished,31.6,252.11
+H0702,2993.0,5,5.0,1.0,Delhi,5.0,Yes,Semi-Furnished,14.3,459.77
+H0703,815.0,2,2.0,13.0,Mumbai,12.0,Yes,Semi-Furnished,15.6,202.69
+H0704,1369.0,3,4.0,4.0,Pune,16.0,No,Semi-Furnished,34.5,108.09
+H0705,969.0,2,2.0,8.0,Delhi,3.0,No,Unfurnished,4.8,124.39
+H0706,2549.0,5,5.0,29.0,Navi Mumbai,5.0,Yes,Furnished,25.0,272.74
+H0707,512.0,1,1.0,12.0,Bangalore,10.0,Yes,Furnished,29.9,45.53
+H0708,881.0,2,3.0,11.0,Bangalore,0.0,Yes,Semi-Furnished,6.1,89.73
+H0709,1159.0,3,4.0,10.0,Thane,10.0,Yes,Furnished,25.3,160.08
+H0710,873.0,2,2.0,17.0,Thane,19.0,Yes,Furnished,17.0,119.17
+H0711,1419.0,3,3.0,14.0,Pune,13.0,Yes,Unfurnished,30.0,109.0
+H0712,875.0,2,1.0,8.0,Bangalore,11.0,No,Semi-Furnished,31.9,66.35
+H0713,2805.0,5,5.0,9.0,Bangalore,12.0,Yes,Unfurnished,30.7,243.24
+H0714,2094.0,4,4.0,9.0,Pune,24.0,Yes,Semi-Furnished,3.2,223.98
+H0715,847.0,2,2.0,7.0,Bangalore,13.0,No,Unfurnished,26.7,73.22
+H0716,1516.0,3,3.0,2.0,Delhi,13.0,Yes,Furnished,32.3,192.07
+H0717,1078.0,2,2.0,12.0,Navi Mumbai,24.0,Yes,Semi-Furnished,22.1,112.72
+H0718,1321.0,3,3.0,5.0,Mumbai,4.0,Yes,Unfurnished,21.4,262.69
+H0719,1481.0,3,2.0,8.0,Bangalore,2.0,No,Semi-Furnished,2.5,160.04
+H0720,1359.0,3,4.0,15.0,Pune,11.0,Yes,Semi-Furnished,30.1,113.84
+H0721,584.0,1,1.0,7.0,Navi Mumbai,8.0,No,Semi-Furnished,2.6,67.7
+H0722,1092.0,2,1.0,7.0,Thane,5.0,No,Furnished,11.7,125.8
+H0723,1485.0,3,3.0,9.0,Mumbai,3.0,Yes,Unfurnished,32.5,284.67
+H0724,724.0,2,2.0,6.0,Pune,22.0,No,Semi-Furnished,33.3,56.36
+H0725,970.0,2,3.0,28.0,Mumbai,12.0,Yes,Semi-Furnished,34.7,172.24
+H0726,642.0,1,1.0,26.0,Mumbai,17.0,Yes,Semi-Furnished,17.2,118.72
+H0727,895.0,2,2.0,25.0,Delhi,3.0,Yes,Semi-Furnished,7.0,114.56
+H0728,1567.0,3,2.0,10.0,Mumbai,8.0,No,Semi-Furnished,17.6,325.77
+H0729,513.0,1,1.0,4.0,Thane,16.0,No,Unfurnished,4.5,81.04
+H0730,755.0,2,2.0,15.0,Navi Mumbai,13.0,No,Semi-Furnished,30.7,80.34
+H0731,2135.0,4,4.0,6.0,Delhi,18.0,Yes,Furnished,20.1,308.8
+H0732,441.0,1,1.0,16.0,Mumbai,17.0,No,Unfurnished,14.8,89.28
+H0733,1359.0,3,3.0,4.0,Mumbai,10.0,Yes,Unfurnished,3.7,290.15
+H0734,1062.0,2,2.0,11.0,Thane,20.0,Yes,Semi-Furnished,14.8,131.91
+H0735,1079.0,3,3.0,18.0,Mumbai,6.0,Yes,Furnished,30.5,170.61
+H0736,1185.0,3,4.0,6.0,Bangalore,2.0,No,Semi-Furnished,24.9,124.92
+H0737,1839.0,4,3.0,6.0,Delhi,23.0,Yes,Unfurnished,3.8,320.1
+H0738,913.0,2,3.0,2.0,Delhi,0.0,No,Semi-Furnished,6.4,144.85
+H0739,879.0,2,2.0,4.0,Thane,7.0,No,Semi-Furnished,14.3,119.02
+H0740,1635.0,3,2.0,10.0,Thane,2.0,Yes,Semi-Furnished,4.4,204.34
+H0741,1025.0,2,2.0,11.0,Mumbai,6.0,Yes,Unfurnished,32.8,184.25
+H0742,974.0,2,1.0,12.0,Mumbai,10.0,No,Unfurnished,23.2,209.68
+H0743,569.0,1,1.0,1.0,Pune,3.0,Yes,Unfurnished,4.2,48.42
+H0744,2199.0,4,4.0,6.0,Mumbai,12.0,Yes,Semi-Furnished,27.8,423.19
+H0745,1255.0,3,3.0,2.0,Navi Mumbai,24.0,Yes,Semi-Furnished,13.5,144.08
+H0746,1544.0,3,3.0,9.0,Thane,3.0,No,Unfurnished,9.3,224.03
+H0747,1213.0,3,3.0,1.0,Delhi,24.0,Yes,Semi-Furnished,20.4,180.62
+H0748,1012.0,2,3.0,3.0,Thane,10.0,Yes,Semi-Furnished,1.5,137.38
+H0749,1050.0,2,3.0,14.0,Bangalore,15.0,Yes,Unfurnished,16.8,94.28
+H0750,943.0,2,2.0,5.0,Pune,11.0,Yes,Semi-Furnished,29.7,73.17
+H0751,1370.0,3,3.0,20.0,Delhi,8.0,No,Semi-Furnished,32.6,154.58
+H0752,964.0,2,2.0,12.0,Delhi,2.0,Yes,Semi-Furnished,12.6,139.14
+H0753,1378.0,4,4.0,6.0,Delhi,15.0,Yes,Furnished,22.8,195.97
+H0754,1450.0,3,3.0,16.0,Thane,23.0,Yes,Furnished,8.7,215.88
+H0755,907.0,2,1.0,7.0,Bangalore,13.0,Yes,Unfurnished,20.0,85.97
+H0756,914.0,2,2.0,13.0,Delhi,15.0,Yes,Unfurnished,9.6,141.63
+H0757,607.0,1,2.0,8.0,Delhi,16.0,No,Unfurnished,20.4,78.35
+H0758,2873.0,5,4.0,16.0,Pune,10.0,Yes,Unfurnished,6.8,310.26
+H0759,1812.0,4,4.0,1.0,Mumbai,3.0,Yes,Semi-Furnished,33.0,344.76
+H0760,2064.0,4,5.0,8.0,Thane,13.0,Yes,Furnished,31.2,243.18
+H0761,927.0,2,2.0,3.0,Bangalore,22.0,No,Furnished,12.5,96.26
+H0762,567.0,1,1.0,5.0,Mumbai,8.0,No,Unfurnished,27.4,104.43
+H0763,937.0,2,3.0,10.0,Mumbai,22.0,Yes,Semi-Furnished,17.95,199.69
+H0764,629.0,1,2.0,8.0,Mumbai,22.0,Yes,Unfurnished,26.2,130.06
+H0765,487.0,1,1.0,13.0,Pune,6.0,Yes,Semi-Furnished,10.6,39.01
+H0766,571.0,1,2.0,18.0,Mumbai,14.0,Yes,Unfurnished,5.6,125.38
+H0767,3348.0,5,5.0,1.0,Delhi,19.0,Yes,Furnished,24.1,422.59
+H0768,443.0,1,1.0,19.0,Mumbai,12.0,No,Furnished,17.0,90.49
+H0769,572.0,1,1.0,7.0,Mumbai,18.0,Yes,Unfurnished,19.0,126.33
+H0770,1301.0,3,2.0,25.0,Navi Mumbai,23.0,Yes,Semi-Furnished,18.7,158.12
+H0771,879.0,2,1.0,4.0,Delhi,16.0,Yes,Semi-Furnished,3.0,131.87
+H0772,1247.0,3,3.0,1.0,Navi Mumbai,21.0,Yes,Furnished,2.7,179.91
+H0773,1371.0,3,3.0,13.0,Navi Mumbai,20.0,Yes,Semi-Furnished,21.4,148.97
+H0774,2563.0,4,4.0,12.0,Pune,21.0,Yes,Unfurnished,22.2,197.94
+H0775,1187.0,3,3.0,3.0,Mumbai,12.0,No,Semi-Furnished,2.6,281.55
+H0776,790.0,2,2.0,3.0,Pune,5.0,Yes,Unfurnished,13.9,76.97
+H0777,1181.0,3,3.0,14.0,Navi Mumbai,0.0,Yes,Semi-Furnished,21.8,127.14
+H0778,1110.0,2,1.0,10.0,Mumbai,3.0,Yes,Unfurnished,23.3,252.39
+H0779,868.0,2,2.0,6.0,Bangalore,6.0,No,Semi-Furnished,29.2,78.17
+H0780,917.0,2,2.0,11.0,Pune,17.0,No,Furnished,15.3,80.73
+H0781,532.0,1,1.0,10.0,Delhi,13.0,No,Unfurnished,19.6,64.0
+H0782,1241.0,3,2.0,3.0,Pune,12.0,Yes,Semi-Furnished,20.7,107.47
+H0783,894.0,2,1.0,15.0,Thane,0.0,No,Semi-Furnished,11.6,116.83
+H0784,725.0,1,1.0,13.0,Navi Mumbai,17.0,No,Unfurnished,2.8,74.03
+H0785,1073.0,2,2.0,8.0,Pune,9.0,Yes,Semi-Furnished,1.1,97.62
+H0786,1256.0,3,4.0,14.0,Thane,19.0,No,Semi-Furnished,29.4,141.95
+H0787,991.0,2,2.0,27.0,Bangalore,2.0,Yes,Semi-Furnished,7.8,97.38
+H0788,1260.0,3,3.0,3.0,Delhi,7.0,Yes,Furnished,17.95,200.66
+H0789,1101.0,3,2.0,6.0,Bangalore,1.0,Yes,Semi-Furnished,20.6,119.05
+H0790,628.0,1,1.0,7.0,Navi Mumbai,7.0,Yes,Semi-Furnished,14.6,77.95
+H0791,1594.0,3,2.0,14.0,Delhi,24.0,Yes,Unfurnished,29.3,193.9
+H0792,1035.0,2,2.0,5.0,Thane,12.0,Yes,Semi-Furnished,24.7,135.53
+H0793,868.0,2,2.0,13.0,Delhi,12.0,Yes,Unfurnished,1.8,121.08
+H0794,995.0,3,3.0,5.0,Mumbai,7.0,Yes,Furnished,27.4,248.46
+H0795,995.0,4,4.0,3.0,Mumbai,6.0,Yes,Furnished,18.2,523.68
+H0796,963.0,2,2.0,8.0,Thane,17.0,No,Furnished,12.8,125.99
+H0797,876.0,2,2.0,8.0,Mumbai,25.0,Yes,Unfurnished,25.7,181.35
+H0798,741.0,2,2.0,9.0,Mumbai,19.0,Yes,Semi-Furnished,24.3,157.8
+H0799,932.0,2,2.0,11.0,Bangalore,19.0,Yes,Semi-Furnished,11.6,100.41
+H0800,1581.0,3,3.0,1.0,Bangalore,12.0,Yes,Semi-Furnished,34.4,152.52
+H0801,1198.0,3,2.0,5.0,Bangalore,2.0,Yes,Unfurnished,23.1,118.25
+H0802,1507.0,3,3.0,8.0,Delhi,18.0,Yes,Furnished,21.6,217.68
+H0803,582.0,1,1.0,14.0,Pune,21.0,No,Unfurnished,3.4,48.23
+H0804,1526.0,3,3.0,8.0,Navi Mumbai,13.0,Yes,Unfurnished,10.5,182.24
+H0805,1546.0,3,3.0,4.0,Mumbai,2.0,No,Furnished,16.2,329.9
+H0806,1283.0,3,4.0,8.0,Mumbai,18.0,No,Semi-Furnished,22.4,266.19
+H0807,451.0,1,1.0,11.0,Bangalore,12.0,No,Semi-Furnished,18.4,51.68
+H0808,861.0,2,2.0,6.0,Mumbai,5.0,Yes,Semi-Furnished,26.9,177.71
+H0809,1018.0,2,2.0,4.0,Navi Mumbai,4.0,Yes,Furnished,9.9,139.17
+H0810,523.0,1,1.0,8.0,Pune,19.0,Yes,Semi-Furnished,24.9,41.56
+H0811,843.0,2,2.0,10.0,Mumbai,8.0,No,Semi-Furnished,28.8,172.59
+H0812,718.0,2,2.0,3.0,Mumbai,18.0,No,Unfurnished,27.0,152.43
+H0813,1694.0,3,3.0,12.0,Pune,12.0,No,Unfurnished,27.2,137.07
+H0814,1011.0,2,2.0,9.0,Navi Mumbai,6.0,Yes,Semi-Furnished,31.2,107.83
+H0815,1529.0,3,2.0,12.0,Mumbai,1.0,No,Semi-Furnished,3.9,372.26
+H0816,1026.0,2,2.0,7.0,Pune,14.0,Yes,Unfurnished,24.7,93.18
+H0817,1496.0,3,3.0,25.0,Pune,10.0,No,Semi-Furnished,33.9,105.29
+H0818,893.0,2,2.0,10.0,Navi Mumbai,22.0,Yes,Semi-Furnished,20.5,105.93
+H0819,901.0,2,2.0,13.0,Navi Mumbai,9.0,Yes,Semi-Furnished,8.4,118.83
+H0820,1328.0,3,3.0,12.0,Delhi,6.0,Yes,Semi-Furnished,35.0,150.28
+H0821,2763.0,4,4.0,7.0,Mumbai,22.0,No,Furnished,6.9,613.12
+H0822,981.0,2,3.0,10.0,Navi Mumbai,19.0,Yes,Semi-Furnished,12.4,123.54
+H0823,868.0,2,2.0,5.0,Delhi,16.0,Yes,Semi-Furnished,6.9,121.63
+H0824,1478.0,3,3.0,23.0,Bangalore,24.0,Yes,Semi-Furnished,16.8,147.36
+H0825,1230.0,3,3.0,11.0,Pune,20.0,Yes,Semi-Furnished,15.2,108.64
+H0826,661.0,1,1.0,4.0,Mumbai,22.0,No,Unfurnished,17.7,134.76
+H0827,847.0,2,2.0,20.0,Navi Mumbai,20.0,Yes,Unfurnished,32.6,82.4
+H0828,975.0,2,2.0,7.0,Delhi,12.0,Yes,Unfurnished,17.3,136.23
+H0829,2368.0,4,4.0,15.0,Pune,1.0,Yes,Semi-Furnished,18.5,192.54
+H0830,962.0,2,2.0,1.0,Delhi,15.0,Yes,Furnished,31.1,134.74
+H0831,930.0,2,2.0,17.0,Navi Mumbai,19.0,Yes,Semi-Furnished,28.8,98.77
+H0832,2102.0,4,4.0,11.0,Navi Mumbai,25.0,Yes,Semi-Furnished,9.2,253.32
+H0833,913.0,2,2.0,3.0,Thane,17.0,Yes,Semi-Furnished,1.4,134.77
+H0834,521.0,1,1.0,11.0,Bangalore,14.0,Yes,Semi-Furnished,22.4,54.85
+H0835,870.0,2,2.0,22.0,Bangalore,14.0,Yes,Semi-Furnished,29.7,64.64
+H0836,659.0,1,1.0,5.0,Navi Mumbai,2.0,Yes,Semi-Furnished,19.8,74.11
+H0837,552.0,1,1.0,5.0,Bangalore,0.0,No,Semi-Furnished,8.2,50.91
+H0838,833.0,2,2.0,7.0,Pune,1.0,No,Unfurnished,26.2,63.82
+H0839,1313.0,3,2.0,8.0,Thane,23.0,No,Semi-Furnished,23.8,147.13
+H0840,1584.0,3,3.0,15.0,Navi Mumbai,20.0,Yes,Semi-Furnished,20.2,171.65
+H0841,605.0,1,1.0,11.0,Mumbai,6.0,Yes,Semi-Furnished,30.4,113.68
+H0842,981.0,2,3.0,7.0,Bangalore,11.0,No,Furnished,27.7,102.07
+H0843,542.0,1,1.0,10.0,Navi Mumbai,12.0,No,Semi-Furnished,23.7,57.83
+H0844,2244.0,4,4.0,24.0,Thane,6.0,Yes,Semi-Furnished,23.6,232.07
+H0845,516.0,1,1.0,13.0,Mumbai,10.0,Yes,Unfurnished,23.5,96.63
+H0846,1356.0,3,3.0,8.0,Pune,9.0,Yes,Semi-Furnished,18.9,130.87
+H0847,1027.0,2,2.0,7.0,Thane,18.0,Yes,Furnished,16.8,133.33
+H0848,995.0,3,3.0,9.0,Bangalore,19.0,Yes,Furnished,25.1,151.62
+H0849,811.0,2,2.0,15.0,Mumbai,2.0,Yes,Furnished,17.95,168.92
+H0850,1256.0,3,2.0,4.0,Pune,12.0,No,Unfurnished,17.7,105.03
+H0851,932.0,2,1.0,14.0,Mumbai,25.0,Yes,Semi-Furnished,5.3,256.33
+H0852,2534.0,4,5.0,7.0,Delhi,22.0,Yes,Furnished,24.9,335.46
+H0853,708.0,2,2.0,8.0,Pune,20.0,Yes,Semi-Furnished,23.0,69.75
+H0854,1446.0,3,2.0,35.0,Pune,19.0,No,Semi-Furnished,12.6,104.77
+H0855,1168.0,3,4.0,13.0,Delhi,0.0,Yes,Semi-Furnished,13.1,175.3
+H0856,2679.0,5,4.0,5.0,Thane,25.0,Yes,Semi-Furnished,9.4,404.44
+H0857,879.0,2,2.0,11.0,Bangalore,19.0,Yes,Unfurnished,33.7,72.94
+H0858,873.0,2,2.0,8.0,Pune,23.0,No,Unfurnished,30.2,64.43
+H0859,861.0,2,3.0,8.0,Thane,12.0,No,Furnished,20.1,109.42
+H0860,920.0,2,2.0,0.0,Navi Mumbai,6.0,Yes,Furnished,14.7,112.74
+H0861,860.0,2,2.0,8.0,Bangalore,0.0,No,Furnished,26.1,86.74
+H0862,2391.0,5,5.0,11.0,Bangalore,17.0,Yes,Unfurnished,18.9,220.87
+H0863,3171.0,5,4.0,10.0,Bangalore,12.0,Yes,Unfurnished,34.2,216.43
+H0864,1003.0,2,3.0,5.0,Navi Mumbai,0.0,Yes,Unfurnished,2.9,145.74
+H0865,1541.0,3,3.0,13.0,Mumbai,7.0,Yes,Furnished,2.2,345.77
+H0866,1141.0,3,4.0,17.0,Pune,12.0,Yes,Semi-Furnished,20.3,103.83
+H0867,2175.0,4,4.0,1.0,Pune,9.0,Yes,Semi-Furnished,7.9,246.89
+H0868,994.0,2,1.0,1.0,Bangalore,6.0,No,Unfurnished,21.5,87.6
+H0869,806.0,2,2.0,11.0,Mumbai,17.0,Yes,Semi-Furnished,27.6,160.32
+H0870,1401.0,3,3.0,14.0,Delhi,17.0,Yes,Semi-Furnished,5.7,188.55
+H0871,907.0,2,2.0,5.0,Bangalore,8.0,Yes,Unfurnished,16.0,79.62
+H0872,1123.0,2,3.0,1.0,Mumbai,22.0,Yes,Furnished,24.4,246.7
+H0873,3569.0,5,5.0,8.0,Pune,15.0,Yes,Semi-Furnished,29.4,290.48
+H0874,2320.0,5,5.0,11.0,Thane,4.0,Yes,Semi-Furnished,17.9,302.49
+H0875,2728.0,4,4.0,6.0,Bangalore,8.0,Yes,Unfurnished,8.0,271.36
+H0876,1246.0,3,2.0,16.0,Pune,22.0,Yes,Furnished,20.9,114.89
+H0877,1028.0,2,1.0,10.0,Thane,2.0,Yes,Semi-Furnished,16.5,114.69
+H0878,1027.0,2,1.0,4.0,Delhi,0.0,Yes,Semi-Furnished,27.2,137.94
+H0879,810.0,2,2.0,5.0,Navi Mumbai,17.0,Yes,Semi-Furnished,19.9,101.19
+H0880,974.0,2,2.0,8.0,Navi Mumbai,11.0,Yes,Semi-Furnished,10.5,139.11
+H0881,908.0,2,2.0,8.0,Thane,6.0,Yes,Semi-Furnished,26.6,113.79
+H0882,1493.0,3,3.0,1.0,Navi Mumbai,12.0,Yes,Furnished,18.6,176.29
+H0883,945.0,2,2.0,9.0,Pune,4.0,No,Unfurnished,7.0,81.56
+H0884,1600.0,3,3.0,5.0,Thane,9.0,No,Semi-Furnished,20.1,200.08
+H0885,928.0,2,3.0,6.0,Delhi,6.0,No,Unfurnished,33.2,113.87
+H0886,901.0,2,2.0,3.0,Thane,15.0,No,Unfurnished,25.0,109.78
+H0887,633.0,1,1.0,22.0,Thane,17.0,Yes,Semi-Furnished,11.2,74.63
+H0888,599.0,1,1.0,12.0,Mumbai,23.0,Yes,Furnished,25.2,113.4
+H0889,1522.0,3,3.0,26.0,Mumbai,1.0,Yes,Unfurnished,10.6,308.38
+H0890,846.0,2,3.0,6.0,Bangalore,8.0,Yes,Semi-Furnished,19.5,90.69
+H0891,804.0,2,2.0,13.0,Delhi,6.0,Yes,Semi-Furnished,18.9,111.66
+H0892,1304.0,3,3.0,10.0,Pune,15.0,Yes,Unfurnished,9.4,129.59
+H0893,851.0,2,2.0,4.0,Delhi,13.0,Yes,Semi-Furnished,12.8,139.83
+H0894,612.0,1,1.0,6.0,Mumbai,22.0,Yes,Furnished,33.0,128.97
+H0895,1027.0,2,2.0,12.0,Bangalore,23.0,Yes,Semi-Furnished,9.5,99.27
+H0896,549.0,1,1.0,3.0,Pune,20.0,Yes,Unfurnished,28.2,46.61
+H0897,995.0,3,2.0,16.0,Delhi,5.0,Yes,Furnished,23.7,232.47
+H0898,1071.0,2,2.0,9.0,Delhi,1.0,No,Unfurnished,19.1,142.54
+H0899,576.0,1,2.0,15.0,Delhi,23.0,No,Unfurnished,5.7,85.87
+H0900,504.0,1,1.0,11.0,Navi Mumbai,24.0,No,Furnished,8.0,65.96
+H0901,1093.0,2,3.0,1.0,Thane,6.0,No,Semi-Furnished,7.1,161.35
+H0902,555.0,1,1.0,8.0,Delhi,1.0,Yes,Semi-Furnished,21.0,74.05
+H0903,1421.0,3,3.0,16.0,Mumbai,17.0,Yes,Semi-Furnished,34.1,256.75
+H0904,537.0,1,1.0,9.0,Thane,15.0,No,Furnished,30.8,71.87
+H0905,1250.0,3,3.0,8.0,Pune,23.0,Yes,Semi-Furnished,1.9,109.89
+H0906,757.0,2,1.0,9.0,Bangalore,14.0,Yes,Semi-Furnished,10.3,81.26
+H0907,989.0,2,3.0,1.0,Thane,19.0,No,Furnished,6.3,152.59
+H0908,507.0,1,1.0,18.0,Mumbai,20.0,No,Semi-Furnished,34.2,79.74
+H0909,1914.0,3,3.0,0.0,Delhi,0.0,Yes,Semi-Furnished,9.0,308.69
+H0910,1826.0,4,4.0,20.0,Delhi,3.0,Yes,Semi-Furnished,7.8,244.6
+H0911,475.0,1,1.0,6.0,Bangalore,20.0,Yes,Semi-Furnished,22.1,48.78
+H0912,594.0,1,1.0,11.0,Pune,4.0,No,Semi-Furnished,19.9,51.17
+H0913,2485.0,4,4.0,1.0,Pune,5.0,Yes,Semi-Furnished,8.7,257.81
+H0914,927.0,2,2.0,14.0,Pune,19.0,Yes,Semi-Furnished,23.8,84.1
+H0915,598.0,1,1.0,12.0,Pune,5.0,No,Furnished,4.3,58.99
+H0916,716.0,2,2.0,12.0,Pune,3.0,Yes,Semi-Furnished,1.7,71.4
+H0917,1286.0,3,2.0,1.0,Mumbai,0.0,Yes,Unfurnished,17.95,358.43
+H0918,1219.0,3,2.0,4.0,Mumbai,12.0,Yes,Unfurnished,13.4,291.6
+H0919,710.0,2,1.0,11.0,Delhi,16.0,Yes,Unfurnished,34.2,81.09
+H0920,2129.0,4,3.0,17.0,Navi Mumbai,19.0,Yes,Semi-Furnished,19.6,210.63
+H0921,672.0,2,2.0,3.0,Mumbai,23.0,Yes,Semi-Furnished,26.7,152.15
+H0922,774.0,2,1.0,3.0,Pune,16.0,Yes,Unfurnished,11.9,72.92
+H0923,860.0,2,3.0,10.0,Navi Mumbai,19.0,No,Furnished,25.5,91.71
+H0924,828.0,2,2.0,35.0,Navi Mumbai,5.0,Yes,Unfurnished,33.9,72.2
+H0925,963.0,2,1.0,5.0,Mumbai,8.0,No,Unfurnished,13.2,204.54
+H0926,580.0,1,2.0,6.0,Delhi,7.0,No,Furnished,35.0,77.27
+H0927,1018.0,2,2.0,5.0,Mumbai,1.0,No,Semi-Furnished,22.7,214.54
+H0928,1526.0,3,3.0,7.0,Pune,25.0,Yes,Semi-Furnished,26.5,127.41
+H0929,636.0,1,2.0,18.0,Navi Mumbai,6.0,No,Furnished,9.6,79.95
+H0930,919.0,2,3.0,7.0,Bangalore,11.0,Yes,Furnished,22.9,94.68
+H0931,1450.0,3,3.0,35.0,Delhi,9.0,Yes,Unfurnished,18.4,163.16
+H0932,1485.0,3,2.0,9.0,Thane,1.0,Yes,Semi-Furnished,33.5,161.59
+H0933,1423.0,3,3.0,19.0,Thane,12.0,Yes,Semi-Furnished,17.95,174.42
+H0934,1333.0,3,4.0,6.0,Bangalore,5.0,No,Unfurnished,14.5,128.25
+H0935,1344.0,3,4.0,2.0,Bangalore,2.0,No,Furnished,33.2,137.32
+H0936,505.0,1,1.0,7.0,Delhi,8.0,No,Semi-Furnished,31.1,67.5
+H0937,966.0,2,2.0,12.0,Pune,3.0,Yes,Furnished,21.1,83.67
+H0938,995.0,3,3.0,4.0,Mumbai,25.0,No,Semi-Furnished,3.8,269.72
+H0939,846.0,2,1.0,17.0,Pune,4.0,No,Semi-Furnished,6.5,77.23
+H0940,515.0,1,1.0,5.0,Mumbai,7.0,Yes,Unfurnished,3.6,118.76
+H0941,786.0,2,2.0,3.0,Delhi,7.0,Yes,Semi-Furnished,4.7,125.61
+H0942,1028.0,2,2.0,33.0,Pune,0.0,No,Semi-Furnished,34.2,60.71
+H0943,928.0,2,2.0,4.0,Mumbai,0.0,Yes,Unfurnished,8.2,206.91
+H0944,502.0,1,1.0,5.0,Thane,13.0,No,Unfurnished,24.5,61.89
+H0945,1535.0,3,2.0,13.0,Thane,6.0,Yes,Semi-Furnished,22.6,188.38
+H0946,1958.0,4,4.0,8.0,Delhi,2.0,Yes,Unfurnished,22.5,287.61
+H0947,764.0,2,1.0,3.0,Bangalore,7.0,Yes,Semi-Furnished,8.0,86.92
+H0948,995.0,4,5.0,5.0,Pune,7.0,Yes,Semi-Furnished,20.7,203.72
+H0949,523.0,1,1.0,27.0,Pune,11.0,No,Unfurnished,22.3,31.93
+H0950,1996.0,4,4.0,12.0,Delhi,25.0,No,Semi-Furnished,20.4,278.92
+H0951,2110.0,4,3.0,14.0,Navi Mumbai,7.0,Yes,Unfurnished,7.3,265.11
+H0952,636.0,1,1.0,10.0,Delhi,18.0,No,Furnished,25.6,92.11
+H0953,1403.0,3,3.0,11.0,Delhi,19.0,Yes,Furnished,3.5,220.96
+H0954,2482.0,5,4.0,6.0,Mumbai,1.0,Yes,Unfurnished,21.1,525.31
+H0955,2237.0,4,3.0,9.0,Pune,13.0,Yes,Semi-Furnished,15.8,207.11
+H0956,2731.0,5,5.0,1.0,Pune,11.0,Yes,Semi-Furnished,9.5,260.45
+H0957,1128.0,2,2.0,16.0,Bangalore,13.0,No,Furnished,28.5,91.74
+H0958,559.0,1,1.0,6.0,Navi Mumbai,4.0,No,Semi-Furnished,7.0,62.22
+H0959,1024.0,3,3.0,3.0,Thane,12.0,Yes,Semi-Furnished,32.7,127.03
+H0960,1460.0,3,3.0,9.0,Navi Mumbai,3.0,Yes,Furnished,31.1,161.27
+H0961,1726.0,3,3.0,7.0,Navi Mumbai,24.0,Yes,Unfurnished,13.3,227.14
+H0962,1093.0,2,2.0,15.0,Thane,15.0,Yes,Semi-Furnished,11.4,131.94
+H0963,1122.0,2,1.0,8.0,Mumbai,0.0,Yes,Unfurnished,5.7,244.79
+H0964,491.0,1,1.0,5.0,Mumbai,13.0,Yes,Semi-Furnished,32.2,95.17
+H0965,1553.0,3,3.0,8.0,Pune,24.0,Yes,Semi-Furnished,22.3,146.03
+H0966,511.0,1,2.0,21.0,Thane,19.0,No,Furnished,2.1,73.0
+H0967,1437.0,3,4.0,16.0,Pune,7.0,Yes,Semi-Furnished,18.4,121.4
+H0968,1186.0,3,4.0,12.0,Mumbai,23.0,Yes,Unfurnished,3.9,253.57
+H0969,848.0,2,2.0,16.0,Navi Mumbai,4.0,Yes,Furnished,20.5,103.67
+H0970,845.0,2,1.0,13.0,Delhi,6.0,No,Furnished,18.3,114.39
+H0971,1019.0,2,2.0,3.0,Delhi,4.0,No,Semi-Furnished,3.8,150.43
+H0972,2301.0,4,4.0,14.0,Mumbai,23.0,Yes,Semi-Furnished,28.7,429.68
+H0973,1446.0,3,2.0,18.0,Mumbai,12.0,Yes,Unfurnished,9.9,332.13
+H0974,995.0,2,1.0,18.0,Pune,13.0,Yes,Semi-Furnished,19.4,61.89
+H0975,539.0,1,1.0,3.0,Delhi,17.0,Yes,Unfurnished,22.7,69.44
+H0976,837.0,2,2.0,5.0,Navi Mumbai,6.0,Yes,Unfurnished,33.7,93.43
+H0977,1016.0,2,1.0,4.0,Thane,1.0,Yes,Furnished,17.8,140.01
+H0978,2396.0,4,4.0,6.0,Thane,21.0,Yes,Semi-Furnished,32.2,296.48
+H0979,1577.0,3,3.0,11.0,Navi Mumbai,25.0,No,Unfurnished,13.1,188.36
+H0980,836.0,2,2.0,9.0,Delhi,0.0,Yes,Unfurnished,30.2,104.0
+H0981,939.0,3,3.0,9.0,Pune,1.0,No,Furnished,9.0,92.08
+H0982,724.0,2,2.0,2.0,Bangalore,14.0,Yes,Unfurnished,25.1,75.09
+H0983,1638.0,3,2.0,5.0,Bangalore,1.0,Yes,Unfurnished,4.0,186.51
+H0984,875.0,2,2.0,19.0,Thane,18.0,No,Unfurnished,34.5,96.36
+H0985,1273.0,3,2.0,17.0,Mumbai,24.0,Yes,Unfurnished,33.4,209.51
+H0986,2513.0,4,3.0,8.0,Pune,7.0,Yes,Unfurnished,16.0,236.25
+H0987,1059.0,2,2.0,14.0,Thane,7.0,No,Furnished,18.8,130.66
+H0988,1404.0,3,3.0,10.0,Mumbai,22.0,Yes,Unfurnished,21.3,275.82
+H0989,2797.0,5,4.0,15.0,Thane,9.0,Yes,Semi-Furnished,10.4,362.96
+H0990,551.0,1,2.0,14.0,Bangalore,6.0,No,Semi-Furnished,23.9,49.77
+H0991,575.0,1,1.0,8.0,Navi Mumbai,2.0,Yes,Semi-Furnished,24.8,64.88
+H0992,1668.0,3,3.0,12.0,Bangalore,21.0,Yes,Semi-Furnished,18.9,158.82
+H0993,966.0,2,2.0,11.0,Bangalore,24.0,Yes,Semi-Furnished,6.0,113.15
+H0994,608.0,1,1.0,8.0,Delhi,2.0,No,Semi-Furnished,32.3,70.0
+H0995,1049.0,2,2.0,7.0,Pune,20.0,No,Semi-Furnished,4.9,97.26
+H0996,1203.0,3,2.0,25.0,Thane,4.0,Yes,Semi-Furnished,22.4,131.22
+H0997,1003.0,2,2.0,8.0,Navi Mumbai,3.0,Yes,Semi-Furnished,4.5,132.48
+H0998,887.0,2,2.0,13.0,Mumbai,9.0,No,Semi-Furnished,6.0,197.97
+H0999,977.0,3,2.0,23.0,Pune,11.0,No,Unfurnished,1.7,76.77
+H1000,685.0,2,2.0,12.0,Delhi,22.0,Yes,Semi-Furnished,13.4,110.84
