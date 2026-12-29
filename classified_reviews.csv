@@ -1,0 +1,101 @@
+Review_ID,Customer_Review,Rating,Sentiment
+1,"The delivery was fine, but the item had many scratches.",2,Negative
+2,The fan is fine at low speed but noisy at high speed.,3,Neutral
+3,The fabric is thin and not as good as shown in the photo.,2,Negative
+4,The headphones are okay for calls but not great for music.,3,Neutral
+5,Delivery was on time. The product is decent.,3,Neutral
+6,The power bank charges fast but is slightly heavy.,4,Positive
+7,Nice sports shoes. They are light and good for jogging.,4,Positive
+8,The blender is very noisy and struggles with ice.,2,Negative
+9,I am very happy with this watch. It looks premium.,5,Positive
+10,Lovely dinner set. All pieces arrived safe and look elegant.,5,Positive
+11,Amazing face wash. My skin feels fresh and clean.,5,Positive
+12,The chair is comfortable. Assembly took some time.,4,Positive
+13,Delivery was late and the box was damaged.,2,Negative
+14,Nice backpack with many pockets. Zips could be better.,4,Positive
+15,The watch was not working when I opened the box.,1,Negative
+16,The kids loved the story books. Printing is clear and bright.,5,Positive
+17,The color faded after the first wash.,2,Negative
+18,The bottle leaks a little from the cap.,2,Negative
+19,The bag is spacious and strong. Perfect for college.,5,Positive
+20,I like the lipstick shade. It stays for a long time.,4,Positive
+21,The notebook paper is okay. Ink shows a little on the back.,3,Neutral
+22,The phone arrived with a cracked screen. I am very upset.,1,Negative
+23,The kettle heats water quickly. The cord is a bit short.,4,Positive
+24,"The shirt is fine, but the color is a little different.",3,Neutral
+25,The product matches the description. Average experience.,3,Neutral
+26,The mixer is powerful and grinds everything in seconds.,5,Positive
+27,The product is okay. Nothing special about it.,3,Neutral
+28,The shirt was torn and dirty when it arrived.,1,Negative
+29,The blender works great and is easy to clean.,5,Positive
+30,The shoes started hurting my feet after one hour.,2,Negative
+31,Excellent headphones. The sound is clear and the bass is strong.,5,Positive
+32,It does the job. I have no strong opinion.,3,Neutral
+33,The product stopped working after two days. Very bad.,1,Negative
+34,"The earphones sound good, but the case feels a little light.",4,Positive
+35,I asked for a refund two weeks ago and got nothing.,1,Negative
+36,The shoes are very comfortable and fit perfectly. I love them!,5,Positive
+37,The clock looks as shown in the picture.,3,Neutral
+38,"The jacket is warm, but the pockets are very small.",3,Neutral
+39,Good smartwatch. Step counting is mostly correct.,4,Positive
+40,Superb bedsheet. It did not fade after washing.,5,Positive
+41,Some features are good and some need improvement.,3,Neutral
+42,The lamp gives bright light and saves space on my desk.,4,Positive
+43,This phone has an amazing camera. Totally worth the money.,5,Positive
+44,The kettle gave a burning smell and stopped heating.,1,Negative
+45,Nice jeans with good stitching. The length is slightly long.,4,Positive
+46,"The toy is safe, colorful and my nephew enjoys it daily.",5,Positive
+47,The screen guard did not stick properly at the edges.,2,Negative
+48,Good product for the price. I would buy it again.,4,Positive
+49,"The speaker is loud enough, but the bass is weak.",3,Neutral
+50,My mother loved the saree. The fabric is soft and beautiful.,5,Positive
+51,Tasty green tea and good packing. The price is a little high.,4,Positive
+52,The air fryer is easy to use and the food tastes great.,5,Positive
+53,The laptop stand is sturdy and helps my posture a lot.,5,Positive
+54,Comfortable slippers. I use them every day at home.,4,Positive
+55,Delivery was fast and the product was packed very well.,5,Positive
+56,The size chart is wrong. The kurta is too tight.,2,Negative
+57,Great quality shirt. The color looks exactly like the photo.,5,Positive
+58,Neither good nor bad. It is acceptable.,3,Neutral
+59,"The curtains look lovely, though delivery took an extra day.",4,Positive
+60,Total waste of money. Please do not buy this.,1,Negative
+61,The mouse works normally. It is similar to my old one.,3,Neutral
+62,Fake product. It looks nothing like the picture.,1,Negative
+63,"Packing was good, but the product itself is just average.",3,Neutral
+64,"It works, but I am not sure how long it will last.",3,Neutral
+65,The perfume smells nice but fades in two hours.,3,Neutral
+66,The iron heats well but the wire gets twisted easily.,3,Neutral
+67,"The size is correct, but the material is average.",3,Neutral
+68,The camera is good in daylight and weak at night.,3,Neutral
+69,It is an ordinary product at an ordinary price.,3,Neutral
+70,The fan does not rotate at all. Completely useless.,1,Negative
+71,The battery drains much faster than promised.,2,Negative
+72,"Quality is average, just as expected for this price.",3,Neutral
+73,The cream is all right. I did not see much change.,3,Neutral
+74,The phone cover fits well but looks very simple.,3,Neutral
+75,The cream gave me a rash. I will not use it again.,1,Negative
+76,Shoes look good but are not very comfortable for long walks.,3,Neutral
+77,The sound quality is poor at high volume.,2,Negative
+78,The keyboard is smooth to type on. Keys are a bit loud.,4,Positive
+79,The earphones work on only one side. Very poor.,1,Negative
+80,Battery backup is average and charging is normal.,3,Neutral
+81,The container set is fine for dry food only.,3,Neutral
+82,Not worth the price. The quality feels cheap.,2,Negative
+83,The pan is non-stick and works well. The handle gets warm.,4,Positive
+84,Good water bottle. It keeps water cold for many hours.,4,Positive
+85,The sunscreen is light and not sticky. I really like it.,5,Positive
+86,I received the item yesterday and have used it once.,3,Neutral
+87,The router gives good speed in most rooms.,4,Positive
+88,Fantastic trolley bag. The wheels move very smoothly.,5,Positive
+89,The wall shelf looks stylish. Screws could be stronger.,4,Positive
+90,Worst quality ever. It broke the first time I used it.,1,Negative
+91,The seller sent a used product. Very disappointing.,1,Negative
+92,The bag strap came loose within a week.,2,Negative
+93,I received the wrong item and nobody helped me.,1,Negative
+94,The chair feels weak and makes a creaking sound.,2,Negative
+95,Good wallet with enough card slots. The smell is a bit strong.,4,Positive
+96,"The dress is nice, but the stitching is just okay.",3,Neutral
+97,The charger works very slowly. I expected better.,2,Negative
+98,Best purchase this month. The battery lasts two full days.,5,Positive
+99,The zip broke on the first day. Terrible bag.,1,Negative
+100,"The table is usable, though the finish is ordinary.",3,Neutral

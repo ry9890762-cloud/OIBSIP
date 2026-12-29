@@ -1,0 +1,27 @@
+
+CUSTOMER SENTIMENT ANALYSIS REPORT
+
+Total Reviews: 100
+
+Positive Reviews: 40
+Negative Reviews: 30
+Neutral Reviews: 30
+
+Positive Percentage: 40.00%
+Negative Percentage: 30.00%
+Neutral Percentage: 30.00%
+
+INSIGHTS:
+- Positive reviews show customer satisfaction.
+- Negative reviews indicate areas needing improvement.
+- Neutral reviews show mixed or average customer experiences.
+
+Classification Method:
+Ratings 4-5 = Positive
+Ratings 1-2 = Negative
+Rating 3 = Neutral
+
+Note:
+Sentiment categories are assigned using star ratings.
+This is rating-based sentiment classification, not an
+independent machine-learning analysis of review text.
