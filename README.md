@@ -1,104 +1,118 @@
-\# Credit Card Fraud Detection
+\# Wine Quality Prediction Using Machine Learning
 
 
 
 \## Project Overview
 
-This project detects fraudulent credit card transactions
-
-using Machine Learning.
+This project predicts wine quality using the UCI Wine Quality dataset containing red and white wine records.
 
 
 
-\## Dataset Information
+\## Dataset
 
-\- Dataset: Credit Card Fraud Detection
+\- Red Wine Records: 1599
 
-\- Total original records: 284807
+\- White Wine Records: 4898
 
-\- Total columns: 31
+\- Combined Records: 6497
 
-\- Missing values: 0
+\- Cleaned Records: 5320
 
-\- Duplicate records removed: 1081
+\- Duplicate Records Removed: 1177
 
-\- Final records: 283726
+\- Missing Values: 0
 
-\- Fraud transactions after cleaning: 473
+
+
+\## Data Analysis
+
+\- Wine quality distribution
+
+\- Red vs White wine analysis
+
+\- Alcohol vs Quality analysis
+
+\- Correlation heatmap
 
 
 
 \## Data Preprocessing
 
-\- Checked missing values.
+\- Combined red and white datasets
 
-\- Removed duplicate records.
+\- Removed duplicate records
 
-\- Prepared data for machine learning.
+\- Checked missing values
+
+\- Created additional features
 
 
 
 \## Machine Learning Models
 
-1\. Logistic Regression
-
-2\. Random Forest
 
 
+| Model | Original Accuracy | Improved Accuracy |
 
-\## Model Evaluation
+|---|---:|---:|
 
+| Random Forest | 51.41% | 52.16% |
 
+| SGD Classifier | 51.88% | 48.78% |
 
-\### Logistic Regression
-
-\- Precision: 0.06
-
-\- Recall: 0.87
-
-\- F1-score: 0.11
-
-\- ROC-AUC: 0.9656
+| SVC | 53.57% | 54.70% |
 
 
 
-\### Random Forest
+\## Feature Engineering
 
-\- Precision: 0.97
+\- Total Acidity
 
-\- Recall: 0.71
+\- Sulfur Ratio
 
-\- F1-score: 0.82
+\- Alcohol Density Ratio
 
-\- ROC-AUC: 0.9246
+
+
+\## Feature Importance
+
+Important features include:
+
+\- Alcohol
+
+\- Density
+
+\- Chlorides
+
+\- Free Sulfur Dioxide
+
+
+
+\## Sample Prediction
+
+Predicted Wine Quality: 5
 
 
 
 \## Conclusion
 
-Logistic Regression detected more fraud cases,
-
-but generated more false alarms.
+SVC achieved the highest accuracy of 54.70% after feature engineering. Prediction performance is limited for quality classes with fewer samples.
 
 
 
-Random Forest achieved higher precision and F1-score
-
-with fewer false alarms.
-
-
-
-\## Technologies Used
+\## Tools Used
 
 \- Python
 
 \- Pandas
 
-\- Scikit-learn
+\- NumPy
 
 \- Matplotlib
 
 \- Seaborn
+
+\- Scikit-learn
 
 \- Joblib
 

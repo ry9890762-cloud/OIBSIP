@@ -1,78 +1,65 @@
 import pandas as pd
-import joblib
-
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
-from sklearn.pipeline import Pipeline
-from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import (
-    classification_report,
-    confusion_matrix,
-    roc_auc_score
-)
+from sklearn.linear_model import SGDClassifier
+from sklearn.svm import SVC
+from sklearn.pipeline import Pipeline
+from sklearn.metrics import accuracy_score, classification_report
+import joblib
+import os
 
-# Load cleaned dataset
-df = pd.read_csv("output/cleaned_creditcard.csv")
+os.makedirs("output", exist_ok=True)
 
-# Separate features and target
-X = df.drop("Class", axis=1)
-y = df["Class"]
+data = pd.read_csv("output/cleaned_wine_data.csv")
 
-# Split dataset
+X = data.drop(columns=["quality", "wine_type"])
+y = data["quality"]
+
 X_train, X_test, y_train, y_test = train_test_split(
-    X, y,
-    test_size=0.2,
-    random_state=42,
-    stratify=y
+    X, y, test_size=0.2, random_state=42, stratify=y
 )
 
-# Logistic Regression
-lr_model = Pipeline([
-    ("scaler", StandardScaler()),
-    ("classifier", LogisticRegression(
-        class_weight="balanced",
-        max_iter=1000
-    ))
-])
-
-lr_model.fit(X_train, y_train)
-
-# Random Forest
-rf_model = RandomForestClassifier(
-    n_estimators=100,
-    class_weight="balanced_subsample",
-    random_state=42,
-    n_jobs=-1
-)
-
-rf_model.fit(X_train, y_train)
-
-# Evaluate both models
 models = {
-    "Logistic Regression": lr_model,
-    "Random Forest": rf_model
+    "Random Forest": RandomForestClassifier(
+        n_estimators=100, random_state=42, class_weight="balanced"
+    ),
+    "SGD Classifier": Pipeline([
+        ("scaler", StandardScaler()),
+        ("model", SGDClassifier(random_state=42, max_iter=2000))
+    ]),
+    "SVC": Pipeline([
+        ("scaler", StandardScaler()),
+        ("model", SVC())
+    ])
 }
 
+results = []
+
 for name, model in models.items():
-    print("\n", "=" * 50)
+    print("\n" + "=" * 40)
     print(name)
-    print("=" * 50)
+    print("=" * 40)
 
+    model.fit(X_train, y_train)
     predictions = model.predict(X_test)
-    probabilities = model.predict_proba(X_test)[:, 1]
 
-    print("\nClassification Report:")
+    accuracy = accuracy_score(y_test, predictions)
+
+    print("Accuracy:", round(accuracy * 100, 2), "%")
+    print("\nClassification Report:\n")
     print(classification_report(y_test, predictions, zero_division=0))
 
-    print("\nConfusion Matrix:")
-    print(confusion_matrix(y_test, predictions))
+    results.append({
+        "Model": name,
+        "Accuracy": round(accuracy * 100, 2)
+    })
 
-    print("\nROC-AUC Score:")
-    print(roc_auc_score(y_test, probabilities))
+    joblib.dump(model, f"output/{name.replace(' ', '_').lower()}_model.pkl")
 
-# Save trained models
-joblib.dump(lr_model, "output/logistic_regression_model.pkl")
-joblib.dump(rf_model, "output/random_forest_model.pkl")
+results_df = pd.DataFrame(results)
+results_df.to_csv("output/model_comparison.csv", index=False)
 
-print("\nBoth models trained and saved successfully!")
+print("\nMODEL COMPARISON")
+print(results_df)
+print("\nModel Training Completed!")

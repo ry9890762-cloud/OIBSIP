@@ -1,0 +1,4 @@
+Model,Accuracy
+Random Forest,52.16
+SGD Classifier,48.78
+SVC,54.7
