@@ -1,52 +1,78 @@
 import pandas as pd
+import joblib
+
 from sklearn.model_selection import train_test_split
-from sklearn.linear_model import LinearRegression
-from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
-import matplotlib.pyplot as plt
+from sklearn.preprocessing import StandardScaler
+from sklearn.pipeline import Pipeline
+from sklearn.linear_model import LogisticRegression
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import (
+    classification_report,
+    confusion_matrix,
+    roc_auc_score
+)
 
 # Load cleaned dataset
-df = pd.read_csv("output/cleaned_house_price_dataset.csv")
+df = pd.read_csv("output/cleaned_creditcard.csv")
 
-# Convert categorical columns into numerical columns
-df = pd.get_dummies(
-    df,
-    columns=["Location", "Parking", "Furnishing_Status"],
-    drop_first=True
-)
+# Separate features and target
+X = df.drop("Class", axis=1)
+y = df["Class"]
 
-# Select input features and target
-X = df.drop(columns=["House_ID", "Price_in_Lakhs"])
-y = df["Price_in_Lakhs"]
-
-# Split data
+# Split dataset
 X_train, X_test, y_train, y_test = train_test_split(
-    X, y, test_size=0.2, random_state=42
+    X, y,
+    test_size=0.2,
+    random_state=42,
+    stratify=y
 )
 
-# Train model
-model = LinearRegression()
-model.fit(X_train, y_train)
+# Logistic Regression
+lr_model = Pipeline([
+    ("scaler", StandardScaler()),
+    ("classifier", LogisticRegression(
+        class_weight="balanced",
+        max_iter=1000
+    ))
+])
 
-# Predict prices
-predictions = model.predict(X_test)
+lr_model.fit(X_train, y_train)
 
-# Evaluate model
-mae = mean_absolute_error(y_test, predictions)
-mse = mean_squared_error(y_test, predictions)
-r2 = r2_score(y_test, predictions)
+# Random Forest
+rf_model = RandomForestClassifier(
+    n_estimators=100,
+    class_weight="balanced_subsample",
+    random_state=42,
+    n_jobs=-1
+)
 
-print("Model Training Completed!")
-print("Mean Absolute Error:", round(mae, 2))
-print("Mean Squared Error:", round(mse, 2))
-print("R2 Score:", round(r2, 4))
+rf_model.fit(X_train, y_train)
 
-# Save actual vs predicted graph
-plt.figure(figsize=(8, 5))
-plt.scatter(y_test, predictions)
-plt.xlabel("Actual House Price (Lakhs)")
-plt.ylabel("Predicted House Price (Lakhs)")
-plt.title("Actual vs Predicted House Prices")
-plt.savefig("graphs/actual_vs_predicted.png")
-plt.close()
+# Evaluate both models
+models = {
+    "Logistic Regression": lr_model,
+    "Random Forest": rf_model
+}
 
-print("Graph saved successfully!")
+for name, model in models.items():
+    print("\n", "=" * 50)
+    print(name)
+    print("=" * 50)
+
+    predictions = model.predict(X_test)
+    probabilities = model.predict_proba(X_test)[:, 1]
+
+    print("\nClassification Report:")
+    print(classification_report(y_test, predictions, zero_division=0))
+
+    print("\nConfusion Matrix:")
+    print(confusion_matrix(y_test, predictions))
+
+    print("\nROC-AUC Score:")
+    print(roc_auc_score(y_test, probabilities))
+
+# Save trained models
+joblib.dump(lr_model, "output/logistic_regression_model.pkl")
+joblib.dump(rf_model, "output/random_forest_model.pkl")
+
+print("\nBoth models trained and saved successfully!")

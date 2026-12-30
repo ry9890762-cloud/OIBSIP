@@ -1,0 +1,31 @@
+FRAUD DETECTION - MODEL RESULTS
+
+Dataset: Credit Card Fraud Detection
+Training Models:
+1. Logistic Regression
+2. Random Forest
+
+LOGISTIC REGRESSION:
+Precision: 0.06
+Recall: 0.87
+F1-Score: 0.11
+ROC-AUC: 0.9656
+True Fraud Detected: 83
+False Alarms: 1389
+
+RANDOM FOREST:
+Precision: 0.97
+Recall: 0.71
+F1-Score: 0.82
+ROC-AUC: 0.9246
+True Fraud Detected: 67
+False Alarms: 2
+
+CONCLUSION:
+Logistic Regression detected more fraud transactions
+but generated more false alarms.
+
+Random Forest achieved higher precision and F1-score
+with very few false alarms.
+
+Both models have different strengths.

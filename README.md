@@ -1,22 +1,90 @@
-\# House Price Prediction Using Linear Regression
+\# Credit Card Fraud Detection
 
 
 
 \## Project Overview
 
-This project predicts house prices using Machine Learning and Linear Regression.
+This project detects fraudulent credit card transactions
+
+using Machine Learning.
 
 
 
-\## Dataset
+\## Dataset Information
 
-\- 1000 house records
+\- Dataset: Credit Card Fraud Detection
 
-\- 11 columns
+\- Total original records: 284807
 
-\- AI-generated simulated Indian housing data
+\- Total columns: 31
 
-\- Target variable: Price\_in\_Lakhs
+\- Missing values: 0
+
+\- Duplicate records removed: 1081
+
+\- Final records: 283726
+
+\- Fraud transactions after cleaning: 473
+
+
+
+\## Data Preprocessing
+
+\- Checked missing values.
+
+\- Removed duplicate records.
+
+\- Prepared data for machine learning.
+
+
+
+\## Machine Learning Models
+
+1\. Logistic Regression
+
+2\. Random Forest
+
+
+
+\## Model Evaluation
+
+
+
+\### Logistic Regression
+
+\- Precision: 0.06
+
+\- Recall: 0.87
+
+\- F1-score: 0.11
+
+\- ROC-AUC: 0.9656
+
+
+
+\### Random Forest
+
+\- Precision: 0.97
+
+\- Recall: 0.71
+
+\- F1-score: 0.82
+
+\- ROC-AUC: 0.9246
+
+
+
+\## Conclusion
+
+Logistic Regression detected more fraud cases,
+
+but generated more false alarms.
+
+
+
+Random Forest achieved higher precision and F1-score
+
+with fewer false alarms.
 
 
 
@@ -26,57 +94,11 @@ This project predicts house prices using Machine Learning and Linear Regression.
 
 \- Pandas
 
-\- Matplotlib
-
 \- Scikit-learn
 
-\- Linear Regression
+\- Matplotlib
 
+\- Seaborn
 
-
-\## Data Preprocessing
-
-\- Handled missing numerical values using median.
-
-\- Handled missing categorical values using mode.
-
-\- Removed duplicate rows.
-
-
-
-\## Model Performance
-
-\- Mean Absolute Error: 18.80
-
-\- Mean Squared Error: 822.22
-
-\- R2 Score: 0.8923
-
-
-
-\## Prediction Example
-
-For a 1000 sqft house with 2 bedrooms and 2 bathrooms:
-
-
-
-Predicted Price: 247.62 Lakhs
-
-
-
-\## Project Output
-
-\- Cleaned dataset
-
-\- Trained ML model
-
-\- Actual vs Predicted graph
-
-\- House price prediction script
-
-
-
-\## Conclusion
-
-The Linear Regression model was trained to estimate house prices based on property features.
+\- Joblib
 
